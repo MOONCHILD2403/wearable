@@ -10,3 +10,5 @@ checkpoints/
 *.pth
 *.pt
 *.ckpt
+*.pth
+checkpoints/
