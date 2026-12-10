@@ -1,0 +1,1098 @@
+{
+  "checkpoint": "D:\\web projects\\wearable\\phase-a\\student\\checkpoints\\slip_multitask_distilled.pt",
+  "checkpoint_sha256": "dcfbfdfae78a6be9dac73d446411c770d4bbb67096765a8ba294d7242266a084",
+  "quantization_aware_finetune": true,
+  "qat_weights": "D:\\web projects\\wearable\\phase-a\\student\\checkpoints\\slip_multitask_distilled_qat.weights.h5",
+  "gelu_approximation": "x * sigmoid(1.702*x); replaces unsupported TFLite GELU builtin",
+  "gelu_scalar_max_abs_error_on_minus10_to10": 0.020335075554693827,
+  "representative_count": 512,
+  "representative_splits": [
+    "train"
+  ],
+  "representative_participants_by_dataset": {
+    "uci_har": [
+      "sub_01",
+      "sub_02",
+      "sub_03",
+      "sub_04",
+      "sub_05",
+      "sub_08",
+      "sub_11",
+      "sub_12",
+      "sub_14",
+      "sub_15",
+      "sub_19",
+      "sub_20",
+      "sub_21",
+      "sub_22",
+      "sub_23",
+      "sub_25",
+      "sub_26",
+      "sub_27",
+      "sub_29"
+    ],
+    "pamap2": [
+      "subject101",
+      "subject103",
+      "subject104",
+      "subject106",
+      "subject107",
+      "subject109"
+    ],
+    "bidsleep": [
+      "Bidslab00",
+      "Bidslab01",
+      "Bidslab02",
+      "Bidslab06",
+      "Bidslab08",
+      "Bidslab09",
+      "Bidslab13",
+      "Bidslab15",
+      "Bidslab17",
+      "Bidslab18",
+      "Bidslab20",
+      "Bidslab22",
+      "Bidslab30",
+      "Bidslab32",
+      "Bidslab34",
+      "Bidslab36",
+      "Bidslab39",
+      "Bidslab42",
+      "Bidslab43",
+      "Bidslab45",
+      "Bidslab47",
+      "Bidslab49",
+      "Bidslab50",
+      "Bidslab53",
+      "Bidslab55",
+      "Bidslab60",
+      "Bidslab63",
+      "Bidslab65",
+      "Bidslab66",
+      "Bidslab68"
+    ],
+    "ppg_dalia": [
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S14",
+      "S15",
+      "S3",
+      "S5",
+      "S7",
+      "S8"
+    ],
+    "wesad": [
+      "S11",
+      "S13",
+      "S14",
+      "S15",
+      "S16",
+      "S17",
+      "S3",
+      "S5",
+      "S7",
+      "S8"
+    ]
+  },
+  "train_participants_by_dataset": {
+    "uci_har": [
+      "sub_01",
+      "sub_02",
+      "sub_03",
+      "sub_04",
+      "sub_05",
+      "sub_08",
+      "sub_11",
+      "sub_12",
+      "sub_14",
+      "sub_15",
+      "sub_19",
+      "sub_20",
+      "sub_21",
+      "sub_22",
+      "sub_23",
+      "sub_25",
+      "sub_26",
+      "sub_27",
+      "sub_29"
+    ],
+    "pamap2": [
+      "subject101",
+      "subject103",
+      "subject104",
+      "subject106",
+      "subject107",
+      "subject109"
+    ],
+    "bidsleep": [
+      "Bidslab00",
+      "Bidslab01",
+      "Bidslab02",
+      "Bidslab06",
+      "Bidslab08",
+      "Bidslab09",
+      "Bidslab13",
+      "Bidslab15",
+      "Bidslab17",
+      "Bidslab18",
+      "Bidslab20",
+      "Bidslab22",
+      "Bidslab30",
+      "Bidslab32",
+      "Bidslab34",
+      "Bidslab36",
+      "Bidslab39",
+      "Bidslab42",
+      "Bidslab43",
+      "Bidslab45",
+      "Bidslab47",
+      "Bidslab49",
+      "Bidslab50",
+      "Bidslab53",
+      "Bidslab55",
+      "Bidslab60",
+      "Bidslab63",
+      "Bidslab65",
+      "Bidslab66",
+      "Bidslab68"
+    ],
+    "ppg_dalia": [
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S14",
+      "S15",
+      "S3",
+      "S5",
+      "S7",
+      "S8"
+    ],
+    "wesad": [
+      "S11",
+      "S13",
+      "S14",
+      "S15",
+      "S16",
+      "S17",
+      "S3",
+      "S5",
+      "S7",
+      "S8"
+    ]
+  },
+  "float_reference_max_abs_error": {
+    "activity_uci_har": 0.20148944854736328,
+    "activity_pamap2": 0.2364206314086914,
+    "sleep": 0.13123774528503418,
+    "heart_rate": 1.5072154998779297
+  },
+  "model_file": "D:\\web projects\\wearable\\phase-a\\student\\slip_multitask_int8.tflite",
+  "model_size_bytes": 90584,
+  "operators": [
+    "MUL",
+    "DEQUANTIZE",
+    "MUL",
+    "QUANTIZE",
+    "QUANTIZE",
+    "MUL",
+    "CONCATENATION",
+    "TRANSPOSE",
+    "PAD",
+    "EXPAND_DIMS",
+    "CONV_2D",
+    "RESHAPE",
+    "SHAPE",
+    "STRIDED_SLICE",
+    "PACK",
+    "RESHAPE",
+    "MEAN",
+    "SQUARED_DIFFERENCE",
+    "MEAN",
+    "ADD",
+    "RSQRT",
+    "SUB",
+    "MUL",
+    "RESHAPE",
+    "MUL",
+    "ADD",
+    "MUL",
+    "LOGISTIC",
+    "MUL",
+    "PAD",
+    "EXPAND_DIMS",
+    "CONV_2D",
+    "RESHAPE",
+    "SHAPE",
+    "STRIDED_SLICE",
+    "PACK",
+    "RESHAPE",
+    "MEAN",
+    "SQUARED_DIFFERENCE",
+    "MEAN",
+    "ADD",
+    "RSQRT",
+    "SUB",
+    "MUL",
+    "RESHAPE",
+    "MUL",
+    "ADD",
+    "MUL",
+    "LOGISTIC",
+    "MUL",
+    "PAD",
+    "EXPAND_DIMS",
+    "CONV_2D",
+    "RESHAPE",
+    "SHAPE",
+    "STRIDED_SLICE",
+    "PACK",
+    "RESHAPE",
+    "MEAN",
+    "SQUARED_DIFFERENCE",
+    "MEAN",
+    "ADD",
+    "RSQRT",
+    "SUB",
+    "MUL",
+    "RESHAPE",
+    "MUL",
+    "ADD",
+    "MUL",
+    "LOGISTIC",
+    "MUL",
+    "MEAN",
+    "FULLY_CONNECTED",
+    "MUL",
+    "LOGISTIC",
+    "MUL",
+    "FULLY_CONNECTED",
+    "FULLY_CONNECTED",
+    "FULLY_CONNECTED",
+    "FULLY_CONNECTED"
+  ],
+  "tensor_details": [
+    {
+      "name": "serving_default_valid:0",
+      "shape": [
+        1,
+        10,
+        256
+      ],
+      "dtype": "<class 'numpy.int8'>",
+      "scale": 0.003921568859368563,
+      "zero_point": -128
+    },
+    {
+      "name": "serving_default_signal:0",
+      "shape": [
+        1,
+        10,
+        256
+      ],
+      "dtype": "<class 'numpy.int8'>",
+      "scale": 0.1775122582912445,
+      "zero_point": -31
+    },
+    {
+      "name": "StatefulPartitionedCall_1:1",
+      "shape": [
+        1,
+        18
+      ],
+      "dtype": "<class 'numpy.int8'>",
+      "scale": 0.1953796148300171,
+      "zero_point": 0
+    },
+    {
+      "name": "StatefulPartitionedCall_1:3",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "<class 'numpy.int8'>",
+      "scale": 1.0698684453964233,
+      "zero_point": 0
+    },
+    {
+      "name": "StatefulPartitionedCall_1:0",
+      "shape": [
+        1,
+        6
+      ],
+      "dtype": "<class 'numpy.int8'>",
+      "scale": 0.16848808526992798,
+      "zero_point": -1
+    },
+    {
+      "name": "StatefulPartitionedCall_1:2",
+      "shape": [
+        1,
+        5
+      ],
+      "dtype": "<class 'numpy.int8'>",
+      "scale": 0.09721461683511734,
+      "zero_point": 0
+    }
+  ],
+  "operator_details": [
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "DEQUANTIZE",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.float32'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.float32'>"
+      ],
+      "output_types": [
+        "<class 'numpy.float32'>"
+      ]
+    },
+    {
+      "op": "QUANTIZE",
+      "input_types": [
+        "<class 'numpy.float32'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "QUANTIZE",
+      "input_types": [
+        "<class 'numpy.float32'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "CONCATENATION",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "TRANSPOSE",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "PAD",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "EXPAND_DIMS",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "CONV_2D",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "RESHAPE",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "SHAPE",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int32'>"
+      ]
+    },
+    {
+      "op": "STRIDED_SLICE",
+      "input_types": [
+        "<class 'numpy.int32'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int32'>"
+      ]
+    },
+    {
+      "op": "PACK",
+      "input_types": [
+        "<class 'numpy.int32'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int32'>"
+      ]
+    },
+    {
+      "op": "RESHAPE",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MEAN",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "SQUARED_DIFFERENCE",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MEAN",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "ADD",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "RSQRT",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "SUB",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "RESHAPE",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "ADD",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "LOGISTIC",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "PAD",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "EXPAND_DIMS",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "CONV_2D",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "RESHAPE",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "SHAPE",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int32'>"
+      ]
+    },
+    {
+      "op": "STRIDED_SLICE",
+      "input_types": [
+        "<class 'numpy.int32'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int32'>"
+      ]
+    },
+    {
+      "op": "PACK",
+      "input_types": [
+        "<class 'numpy.int32'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int32'>"
+      ]
+    },
+    {
+      "op": "RESHAPE",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MEAN",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "SQUARED_DIFFERENCE",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MEAN",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "ADD",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "RSQRT",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "SUB",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "RESHAPE",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "ADD",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "LOGISTIC",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "PAD",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "EXPAND_DIMS",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "CONV_2D",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "RESHAPE",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "SHAPE",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int32'>"
+      ]
+    },
+    {
+      "op": "STRIDED_SLICE",
+      "input_types": [
+        "<class 'numpy.int32'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int32'>"
+      ]
+    },
+    {
+      "op": "PACK",
+      "input_types": [
+        "<class 'numpy.int32'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int32'>"
+      ]
+    },
+    {
+      "op": "RESHAPE",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MEAN",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "SQUARED_DIFFERENCE",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MEAN",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "ADD",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "RSQRT",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "SUB",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "RESHAPE",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "ADD",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "LOGISTIC",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MEAN",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "FULLY_CONNECTED",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "LOGISTIC",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "MUL",
+      "input_types": [
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "FULLY_CONNECTED",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "FULLY_CONNECTED",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "FULLY_CONNECTED",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    },
+    {
+      "op": "FULLY_CONNECTED",
+      "input_types": [
+        "<class 'numpy.int32'>",
+        "<class 'numpy.int8'>"
+      ],
+      "output_types": [
+        "<class 'numpy.int8'>"
+      ]
+    }
+  ],
+  "quantized_operators": 80,
+  "float_operators": 0,
+  "trained_parameter_count": 139774,
+  "deployed_parameter_count_including_heads": 57214,
+  "macs_per_window": 2449152
+}

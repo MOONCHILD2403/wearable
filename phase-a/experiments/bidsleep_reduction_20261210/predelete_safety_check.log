@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "plan_and_manifest_read": true,
+  "proposed_path_count": 825,
+  "all_proposed_paths_exist_and_match_size_hash_and_single_link": true,
+  "proposed_missing_count": 0,
+  "proposed_identity_or_link_issue_count": 0,
+  "proposed_participant_ids_disjoint_from_subset": true,
+  "proposed_shared_metadata_count": 0,
+  "delete_retained_manifest_overlap_count": 0,
+  "retained_subset_file_count": 238,
+  "retained_subset_files_exist_and_hash_match": true,
+  "retained_source_files_exist_and_hash_match": true,
+  "errors": []
+}

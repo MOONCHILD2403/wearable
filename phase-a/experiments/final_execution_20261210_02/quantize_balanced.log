@@ -1,0 +1,188 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796880797.762468    5572 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796880801.669234    5572 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\hp\AppData\Roaming\Python\Python312\site-packages\keras\src\backend\tensorflow\core.py:233: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+Saved artifact at 'C:\Users\hp\AppData\Local\Temp\tmpu2ruajjs'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): List[TensorSpec(shape=(None, 10, 256), dtype=tf.float32, name='signal'), TensorSpec(shape=(None, 10, 256), dtype=tf.float32, name='valid')]
+Output Type:
+  List[TensorSpec(shape=(None, 6), dtype=tf.float32, name=None), TensorSpec(shape=(None, 18), dtype=tf.float32, name=None), TensorSpec(shape=(None, 5), dtype=tf.float32, name=None), TensorSpec(shape=(None, 1), dtype=tf.float32, name=None), TensorSpec(shape=(None, 16), dtype=tf.float32, name=None), TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)]
+Captures:
+  1538693974544: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693974352: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693974928: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693977040: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693977808: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693978384: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693975696: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693979344: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693980304: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693980496: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693978960: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693979536: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693979920: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693980880: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693981456: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693982224: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693982416: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693978768: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693982800: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693981840: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693981648: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693983376: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693981072: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693982608: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693984144: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693986640: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693986448: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693986256: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693986064: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693985872: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693985680: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693985488: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693985296: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693985104: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693984912: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693984528: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1538693983952: TensorSpec(shape=(), dtype=tf.resource, name=None)
+C:\Users\hp\AppData\Roaming\Python\Python312\site-packages\tensorflow\lite\python\convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\hp\AppData\Roaming\Python\Python312\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+{
+  "size": 120512,
+  "sha256": "6fa14644473e91cf3d1335e1e5e60f7f5f1cfe9448be048d984b6fd3492f63d3",
+  "inputs": [
+    {
+      "name": "serving_default_valid:0",
+      "shape": [
+        1,
+        10,
+        256
+      ],
+      "dtype": "int8",
+      "scale": 0.1408088207244873,
+      "zero_point": 53
+    },
+    {
+      "name": "serving_default_signal:0",
+      "shape": [
+        1,
+        10,
+        256
+      ],
+      "dtype": "int8",
+      "scale": 0.003921568859368563,
+      "zero_point": -128
+    }
+  ],
+  "outputs": {
+    "[1, 16]": {
+      "name": "StatefulPartitionedCall_1:4",
+      "shape": [
+        1,
+        16
+      ],
+      "dtype": "int8",
+      "scale": 0.1809988021850586,
+      "zero_point": 2
+    },
+    "[1, 18]": {
+      "name": "StatefulPartitionedCall_1:1",
+      "shape": [
+        1,
+        18
+      ],
+      "dtype": "int8",
+      "scale": 0.2916966676712036,
+      "zero_point": 94
+    },
+    "[1, 10]": {
+      "name": "StatefulPartitionedCall_1:5",
+      "shape": [
+        1,
+        10
+      ],
+      "dtype": "int8",
+      "scale": 0.00665193609893322,
+      "zero_point": -95
+    },
+    "[1, 1]": {
+      "name": "StatefulPartitionedCall_1:3",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "int8",
+      "scale": 0.3594801723957062,
+      "zero_point": -128
+    },
+    "[1, 6]": {
+      "name": "StatefulPartitionedCall_1:0",
+      "shape": [
+        1,
+        6
+      ],
+      "dtype": "int8",
+      "scale": 0.11355207860469818,
+      "zero_point": 72
+    },
+    "[1, 5]": {
+      "name": "StatefulPartitionedCall_1:2",
+      "shape": [
+        1,
+        5
+      ],
+      "dtype": "int8",
+      "scale": 0.02281860262155533,
+      "zero_point": 101
+    }
+  },
+  "ops": [
+    "ADD",
+    "BATCH_TO_SPACE_ND",
+    "CONCATENATION",
+    "CONV_2D",
+    "DELEGATE",
+    "EXPAND_DIMS",
+    "FULLY_CONNECTED",
+    "MEAN",
+    "MUL",
+    "PACK",
+    "PAD",
+    "RESHAPE",
+    "RSQRT",
+    "SHAPE",
+    "SPACE_TO_BATCH_ND",
+    "SQUARED_DIFFERENCE",
+    "STRIDED_SLICE",
+    "SUB",
+    "TRANSPOSE"
+  ],
+  "resources": {
+    "source_parameters_including_training_heads": 107340,
+    "deployment_parameters_excluding_projection_and_stats_heads": 64440,
+    "macs_per_window": 7167488,
+    "activation_bytes_cumulative_layer_outputs_upper_bound": 648160,
+    "largest_single_layer_output_bytes": 32768,
+    "activation_bytes_note": "Hook-based bound sums layer outputs; TFLM arena is the deployment peak-allocation measure."
+  },
+  "keras_parity": {
+    "activity_uci_har": 9.5367431640625e-07,
+    "activity_pamap2": 1.9073486328125e-06,
+    "sleep": 7.152557373046875e-07,
+    "heart_rate": 1.9073486328125e-06,
+    "latent": 1.430511474609375e-06,
+    "quality": 9.5367431640625e-07
+  }
+}

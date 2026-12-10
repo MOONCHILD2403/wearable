@@ -1,0 +1,25 @@
+================================================================================
+      EVENT-DRIVEN SENSING ENGINE: TRANSMISSION POLICY BENCHMARK
+   Evaluating Continuous vs Batching vs Threshold vs DSP Event Detection
+================================================================================
+
+[DATASET] Loading real human recordings from PAMAP2 (subject101)...
+  Loaded 50 continuous 2.0-second windows (~50 seconds stream).
+
+[BENCHMARK] Executing transmission policies across identical sensor window stream...
+
+================================================================================
+POLICY                         | WAKEPOINTS  | PAYLOAD      | PAYLOAD SAVINGS | RADIO SAVINGS
+--------------------------------------------------------------------------------
+Continuous Streaming           | 50 wakeups  |  449.2 KB    |   0.0%          |   0.0%      
+Periodic Batching (K=5)        | 10 wakeups  |  449.2 KB    |   0.0%          |  80.0%      
+Threshold-Triggered            | 0 wakeups   |    0.0 KB    | 100.0%          | 100.0%      
+DSP Event-Triggered (Ours)     | 1 wakeups   |   24.3 KB    |  94.6%          |  98.0%      
+================================================================================
+
+[KEY TAKEAWAY FOR MCU EMBEDDED DEPLOYMENT]
+  * Continuous streaming woke the BLE radio 50 times, consuming 449.2 KB.
+  * DSP Event-Triggered Engine reduced radio wakeups by 98.0% and payload bytes by 94.6%.
+  * Circular buffer peak RAM footprint was 89.9 KB (well within nRF52840 256 KB memory budget).
+  * Overlapping triggers were merged, preserving 5s pre-event and 2s post-event context for downstream analysis.
+================================================================================

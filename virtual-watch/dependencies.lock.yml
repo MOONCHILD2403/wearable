@@ -1,0 +1,27 @@
+schema_version: 1
+target: nrf52840dk/nrf52840
+zephyr:
+  repository: https://github.com/zephyrproject-rtos/zephyr.git
+  revision: 41d10b59730406bbab4ca9f1fbbe9e96aafb4966
+  release: 4.5.0
+tflite_micro:
+  repository: https://github.com/zephyrproject-rtos/tflite-micro.git
+  revision: 43b2a106a391dd8a099ac47f2ae858630a397264
+  ref: zephyr-v4.5.0
+cmsis_nn:
+  repository: https://github.com/zephyrproject-rtos/cmsis-nn.git
+  revision: 73591f72850bfebe95c6f30f6e75a773abb711cd
+  source: imported by Zephyr v4.5.0 west manifest
+cmsis_dsp:
+  repository: https://github.com/zephyrproject-rtos/cmsis-dsp.git
+  revision: 45d23287f5b41be49612281a5e7c802c6a415388
+  source: imported by Zephyr v4.5.0 west manifest; selected by CMSIS-NN on Cortex-M
+docker:
+  zephyr_build_image: zephyrprojectrtos/zephyr-build:v0.29.2-amd64
+  zephyr_build_digest: sha256:50ce3376451c0d2fd7944de580381908af9502a606db37030ac2b129c85e73fc
+  renode_image: antmicro/renode:1.16.1
+  renode_digest: sha256:fc2a8c1bad2296a6d7cbc852bbf5540b22b778bdeb0ad42a45b8c54ea1e6a24c
+toolchain:
+  zephyr_sdk: 1.0.1
+  compiler: arm-zephyr-eabi-gcc from the pinned Zephyr SDK
+  # The image digest pins all contents; the runtime report records the exact compiler string.

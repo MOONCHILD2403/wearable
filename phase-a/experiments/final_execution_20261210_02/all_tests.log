@@ -1,0 +1,25 @@
+.....sss.......................................................          [100%]
+============================== warnings summary ===============================
+C:\Python312\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Python312\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+phase-a/tests/test_multitask_quantized_deployment.py::TestMultitaskQuantizedDeployment::test_int8_tflite_inputs_outputs_and_heldout_inference
+phase-a/tests/test_student_quantization.py::TestStudentQuantization::test_full_integer_converter_path
+phase-a/tests/test_student_quantization.py::TestStudentQuantization::test_saved_tflite_runs_int8_inference
+  C:\Users\hp\AppData\Roaming\Python\Python312\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+      TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+      See the [migration guide](https://ai.google.dev/edge/litert/migration)
+      for details.
+      
+    warnings.warn(_INTERPRETER_DELETION_WARNING)
+
+phase-a/tests/test_student_quantization.py::TestStudentQuantization::test_full_integer_converter_path
+  C:\Users\hp\AppData\Roaming\Python\Python312\site-packages\tensorflow\lite\python\convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+60 passed, 3 skipped, 5 warnings in 39.45s

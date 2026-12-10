@@ -1,0 +1,8 @@
+SKIP complete variant=A_supervised
+SKIP complete variant=B_slip
+C_combined epoch=2/8 val_score=0.3146 uci=0.6103 pamap=0.0131 sleep=0.1052 hr_mae=20.75 t=17.3s
+C_combined epoch=3/8 val_score=0.3082 uci=0.5230 pamap=0.0130 sleep=0.1052 hr_mae=16.14 t=17.4s
+C_combined epoch=4/8 val_score=0.2883 uci=0.4908 pamap=0.0114 sleep=0.1052 hr_mae=19.48 t=17.5s
+C_combined epoch=5/8 val_score=0.3776 uci=0.7014 pamap=0.0308 sleep=0.1055 hr_mae=11.38 t=17.2s
+C_combined epoch=6/8 val_score=0.3692 uci=0.6490 pamap=0.0474 sleep=0.1658 hr_mae=14.66 t=17.6s
+C_combined epoch=7/8 val_score=0.3822 uci=0.7599 pamap=0.0508 sleep=0.1057 hr_mae=14.79 t=17.5s

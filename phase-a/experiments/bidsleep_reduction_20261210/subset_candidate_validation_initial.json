@@ -1,0 +1,335 @@
+{
+  "dataset_root": "D:\\Datasets\\BIDSleep_subset_10",
+  "participants": {
+    "Bidslab55": {
+      "split": "train",
+      "nights": 4,
+      "epochs": 3280,
+      "labeled_stage_counts": {
+        "WAKE": 314,
+        "N1": 193,
+        "N2": 1261,
+        "N3": 513,
+        "REM": 904
+      },
+      "missing_accelerometer_epochs": 4,
+      "missing_hr_epochs": 52,
+      "quality": {
+        "accel_samples": 5774207,
+        "accel_valid": 17322621,
+        "accel_dropped": 0,
+        "accel_nonfinite": 0,
+        "accel_nonmonotonic_intervals": 0,
+        "hr_samples": 19199,
+        "hr_valid": 19199,
+        "hr_dropped": 0,
+        "hr_nonfinite": 0,
+        "hr_nonmonotonic_intervals": 0
+      },
+      "accelerometer_median_effective_hz": 61.54428876935418,
+      "heart_rate_median_effective_hz": 0.20833333333333334
+    },
+    "Bidslab49": {
+      "split": "train",
+      "nights": 3,
+      "epochs": 2369,
+      "labeled_stage_counts": {
+        "WAKE": 258,
+        "N1": 152,
+        "N2": 806,
+        "N3": 599,
+        "REM": 554
+      },
+      "missing_accelerometer_epochs": 737,
+      "missing_hr_epochs": 1,
+      "quality": {
+        "accel_samples": 2453834,
+        "accel_valid": 7361502,
+        "accel_dropped": 0,
+        "accel_nonfinite": 0,
+        "accel_nonmonotonic_intervals": 0,
+        "hr_samples": 14179,
+        "hr_valid": 14179,
+        "hr_dropped": 0,
+        "hr_nonfinite": 0,
+        "hr_nonmonotonic_intervals": 0
+      },
+      "accelerometer_median_effective_hz": 50.15479434570355,
+      "heart_rate_median_effective_hz": 0.20833333333333334
+    },
+    "Bidslab06": {
+      "split": "train",
+      "nights": 4,
+      "epochs": 3317,
+      "labeled_stage_counts": {
+        "WAKE": 335,
+        "N1": 284,
+        "N2": 1339,
+        "N3": 485,
+        "REM": 874
+      },
+      "missing_accelerometer_epochs": 0,
+      "missing_hr_epochs": 0,
+      "quality": {
+        "accel_samples": 4967998,
+        "accel_valid": 14903994,
+        "accel_dropped": 0,
+        "accel_nonfinite": 0,
+        "accel_nonmonotonic_intervals": 0,
+        "hr_samples": 25016,
+        "hr_valid": 25016,
+        "hr_dropped": 0,
+        "hr_nonfinite": 0,
+        "hr_nonmonotonic_intervals": 0
+      },
+      "accelerometer_median_effective_hz": 50.15257520468687,
+      "heart_rate_median_effective_hz": 0.2222222222222222
+    },
+    "Bidslab18": {
+      "split": "train",
+      "nights": 6,
+      "epochs": 4793,
+      "labeled_stage_counts": {
+        "WAKE": 541,
+        "N1": 263,
+        "N2": 1616,
+        "N3": 862,
+        "REM": 1382
+      },
+      "missing_accelerometer_epochs": 317,
+      "missing_hr_epochs": 325,
+      "quality": {
+        "accel_samples": 6717465,
+        "accel_valid": 20152395,
+        "accel_dropped": 0,
+        "accel_nonfinite": 0,
+        "accel_nonmonotonic_intervals": 0,
+        "hr_samples": 26497,
+        "hr_valid": 26497,
+        "hr_dropped": 0,
+        "hr_nonfinite": 0,
+        "hr_nonmonotonic_intervals": 0
+      },
+      "accelerometer_median_effective_hz": 49.946135719574585,
+      "heart_rate_median_effective_hz": 0.20833333333333334
+    },
+    "Bidslab13": {
+      "split": "train",
+      "nights": 7,
+      "epochs": 6392,
+      "labeled_stage_counts": {
+        "WAKE": 820,
+        "N1": 361,
+        "N2": 2526,
+        "N3": 1283,
+        "REM": 1402
+      },
+      "missing_accelerometer_epochs": 66,
+      "missing_hr_epochs": 100,
+      "quality": {
+        "accel_samples": 9482905,
+        "accel_valid": 28448715,
+        "accel_dropped": 0,
+        "accel_nonfinite": 0,
+        "accel_nonmonotonic_intervals": 0,
+        "hr_samples": 37726,
+        "hr_valid": 37726,
+        "hr_dropped": 0,
+        "hr_nonfinite": 0,
+        "hr_nonmonotonic_intervals": 0
+      },
+      "accelerometer_median_effective_hz": 50.01173942230045,
+      "heart_rate_median_effective_hz": 0.21428571428571427
+    },
+    "Bidslab30": {
+      "split": "train",
+      "nights": 7,
+      "epochs": 6060,
+      "labeled_stage_counts": {
+        "WAKE": 589,
+        "N1": 505,
+        "N2": 2167,
+        "N3": 968,
+        "REM": 1782
+      },
+      "missing_accelerometer_epochs": 62,
+      "missing_hr_epochs": 26,
+      "quality": {
+        "accel_samples": 9003686,
+        "accel_valid": 27011058,
+        "accel_dropped": 0,
+        "accel_nonfinite": 0,
+        "accel_nonmonotonic_intervals": 0,
+        "hr_samples": 35747,
+        "hr_valid": 35747,
+        "hr_dropped": 0,
+        "hr_nonfinite": 0,
+        "hr_nonmonotonic_intervals": 0
+      },
+      "accelerometer_median_effective_hz": 50.13751205089129,
+      "heart_rate_median_effective_hz": 0.20833333333333334
+    },
+    "Bidslab11": {
+      "split": "validation",
+      "nights": 5,
+      "epochs": 4926,
+      "labeled_stage_counts": {
+        "WAKE": 447,
+        "N1": 498,
+        "N2": 1889,
+        "N3": 826,
+        "REM": 1201
+      },
+      "missing_accelerometer_epochs": 8,
+      "missing_hr_epochs": 1,
+      "quality": {
+        "accel_samples": 7440310,
+        "accel_valid": 22320930,
+        "accel_dropped": 0,
+        "accel_nonfinite": 0,
+        "accel_nonmonotonic_intervals": 0,
+        "hr_samples": 29490,
+        "hr_valid": 29490,
+        "hr_dropped": 0,
+        "hr_nonfinite": 0,
+        "hr_nonmonotonic_intervals": 0
+      },
+      "accelerometer_median_effective_hz": 61.69593311186613,
+      "heart_rate_median_effective_hz": 0.20833333333333334
+    },
+    "Bidslab14": {
+      "split": "validation",
+      "nights": 7,
+      "epochs": 6205,
+      "labeled_stage_counts": {
+        "WAKE": 663,
+        "N1": 479,
+        "N2": 2158,
+        "N3": 1291,
+        "REM": 1614
+      },
+      "missing_accelerometer_epochs": 251,
+      "missing_hr_epochs": 249,
+      "quality": {
+        "accel_samples": 8900421,
+        "accel_valid": 26701263,
+        "accel_dropped": 0,
+        "accel_nonfinite": 0,
+        "accel_nonmonotonic_intervals": 0,
+        "hr_samples": 33770,
+        "hr_valid": 33770,
+        "hr_dropped": 0,
+        "hr_nonfinite": 0,
+        "hr_nonmonotonic_intervals": 0
+      },
+      "accelerometer_median_effective_hz": 49.89150183532314,
+      "heart_rate_median_effective_hz": 0.20689655172413793
+    },
+    "Bidslab07": {
+      "split": "test",
+      "nights": 7,
+      "epochs": 6155,
+      "labeled_stage_counts": {
+        "WAKE": 642,
+        "N1": 568,
+        "N2": 2335,
+        "N3": 1134,
+        "REM": 1472
+      },
+      "missing_accelerometer_epochs": 2,
+      "missing_hr_epochs": 7,
+      "quality": {
+        "accel_samples": 9503778,
+        "accel_valid": 28511334,
+        "accel_dropped": 0,
+        "accel_nonfinite": 0,
+        "accel_nonmonotonic_intervals": 0,
+        "hr_samples": 36793,
+        "hr_valid": 36793,
+        "hr_dropped": 0,
+        "hr_nonfinite": 0,
+        "hr_nonmonotonic_intervals": 0
+      },
+      "accelerometer_median_effective_hz": 50.154018522372574,
+      "heart_rate_median_effective_hz": 0.20833333333333334
+    },
+    "Bidslab56": {
+      "split": "test",
+      "nights": 5,
+      "epochs": 4049,
+      "labeled_stage_counts": {
+        "WAKE": 583,
+        "N1": 314,
+        "N2": 1367,
+        "N3": 768,
+        "REM": 1005
+      },
+      "missing_accelerometer_epochs": 164,
+      "missing_hr_epochs": 1,
+      "quality": {
+        "accel_samples": 6856958,
+        "accel_valid": 20570874,
+        "accel_dropped": 0,
+        "accel_nonfinite": 0,
+        "accel_nonmonotonic_intervals": 0,
+        "hr_samples": 24241,
+        "hr_valid": 24241,
+        "hr_dropped": 0,
+        "hr_nonfinite": 0,
+        "hr_nonmonotonic_intervals": 0
+      },
+      "accelerometer_median_effective_hz": 61.47051889923278,
+      "heart_rate_median_effective_hz": 0.20833333333333334
+    }
+  },
+  "selected": {
+    "train": [
+      "Bidslab55",
+      "Bidslab49",
+      "Bidslab06",
+      "Bidslab18",
+      "Bidslab13",
+      "Bidslab30"
+    ],
+    "validation": [
+      "Bidslab11",
+      "Bidslab14"
+    ],
+    "test": [
+      "Bidslab07",
+      "Bidslab56"
+    ]
+  },
+  "errors": [],
+  "all_supported_stages_per_split": {
+    "train": {
+      "WAKE": 2857,
+      "N1": 1758,
+      "N2": 9715,
+      "N3": 4710,
+      "REM": 6898
+    },
+    "validation": {
+      "WAKE": 1110,
+      "N1": 977,
+      "N2": 4047,
+      "N3": 2117,
+      "REM": 2815
+    },
+    "test": {
+      "WAKE": 1225,
+      "N1": 882,
+      "N2": 3702,
+      "N3": 1902,
+      "REM": 2477
+    }
+  },
+  "elapsed_seconds": 287.929088900004,
+  "process_peak_working_set_bytes": 103555072,
+  "adapter_audit_counts": {
+    "nights_seen": 55,
+    "nights_without_label_file": 0,
+    "malformed_csv_rows": 0
+  },
+  "status": "passed"
+}

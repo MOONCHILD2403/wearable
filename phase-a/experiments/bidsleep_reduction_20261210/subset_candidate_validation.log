@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "participants": 10,
+  "windows": 47546,
+  "per_split_label_counts": {
+    "train": {
+      "WAKE": 2857,
+      "N1": 1758,
+      "N2": 9715,
+      "N3": 4710,
+      "REM": 6898
+    },
+    "validation": {
+      "WAKE": 1110,
+      "N1": 977,
+      "N2": 4047,
+      "N3": 2117,
+      "REM": 2815
+    },
+    "test": {
+      "WAKE": 1225,
+      "N1": 882,
+      "N2": 3702,
+      "N3": 1902,
+      "REM": 2477
+    }
+  },
+  "elapsed_seconds": 287.579084099998,
+  "peak_working_set_bytes": 103280640,
+  "errors": []
+}

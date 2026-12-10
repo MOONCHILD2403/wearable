@@ -1,0 +1,13 @@
+# Isolated multitask student firmware; the original watch.resc is unchanged.
+using sysbus
+mach create "virtual_watch_multitask"
+machine LoadPlatformDescription @platforms/cpus/nrf52840.repl
+$bin = @/workspace/virtual-watch/firmware_multitask/build/zephyr/zephyr.elf
+sysbus.uart0 CreateFileBackend @/workspace/virtual-watch/firmware_multitask/build/uart_output.txt true
+
+macro reset
+"""
+    sysbus LoadELF $bin
+    cpu PC `sysbus GetSymbolAddress "__start"`
+"""
+runMacro $reset

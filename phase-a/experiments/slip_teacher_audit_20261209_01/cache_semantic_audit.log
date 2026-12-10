@@ -1,0 +1,10 @@
+{
+  "shards_checked": 3173,
+  "windows_checked": 399716,
+  "finite_embeddings": true,
+  "metadata_aligned": true,
+  "labels_in_range": true,
+  "quality_masks_present": true,
+  "sample_ids_unique_within_dataset": true,
+  "errors": []
+}

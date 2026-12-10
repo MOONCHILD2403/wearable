@@ -1,0 +1,120 @@
+{"teacher": "sleep", "epoch": 1, "train_loss": {"sleep": 1.5766250919550657}, "val_score": 0.12703578508938362, "best_epoch": 1, "seconds": 31.954359299998032, "rss": 1362956288, "gpu_peak": 44861440}
+{"teacher": "sleep", "epoch": 2, "train_loss": {"sleep": 1.5437211319804192}, "val_score": 0.14498206030715832, "best_epoch": 2, "seconds": 30.809502399992198, "rss": 1373868032, "gpu_peak": 44861440}
+{"teacher": "sleep", "epoch": 3, "train_loss": {"sleep": 1.5382077526301146}, "val_score": 0.14181681037812074, "best_epoch": 2, "seconds": 30.250883900007466, "rss": 1377427456, "gpu_peak": 44861440}
+{"teacher": "sleep", "epoch": 4, "train_loss": {"sleep": 1.528870802372694}, "val_score": 0.14292256199935724, "best_epoch": 2, "seconds": 30.303651099995477, "rss": 1377570816, "gpu_peak": 44861440}
+{"teacher": "sleep", "epoch": 5, "train_loss": {"sleep": 1.5441222470253706}, "val_score": 0.17444986752613134, "best_epoch": 5, "seconds": 30.432365900021978, "rss": 1377640448, "gpu_peak": 44861440}
+{"teacher": "sleep", "epoch": 6, "train_loss": {"sleep": 1.5392814464867115}, "val_score": 0.19739399568717694, "best_epoch": 6, "seconds": 30.250857200007886, "rss": 1377640448, "gpu_peak": 44861440}
+{"teacher": "sleep", "epoch": 7, "train_loss": {"sleep": 1.5264010839164257}, "val_score": 0.16803757116011545, "best_epoch": 6, "seconds": 30.269839899992803, "rss": 1377640448, "gpu_peak": 44861440}
+{"teacher": "sleep", "epoch": 8, "train_loss": {"sleep": 1.518780704587698}, "val_score": 0.17507995085531947, "best_epoch": 6, "seconds": 30.4936951000127, "rss": 1377644544, "gpu_peak": 44861440}
+{"teacher": "sleep", "epoch": 9, "train_loss": {"sleep": 1.5260522179305553}, "val_score": 0.13238352604925333, "best_epoch": 6, "seconds": 30.252190800005337, "rss": 1376260096, "gpu_peak": 44861440}
+{"teacher": "sleep", "epoch": 10, "train_loss": {"sleep": 1.5270741134881973}, "val_score": 0.1762088516104671, "best_epoch": 6, "seconds": 30.468788700003643, "rss": 1375186944, "gpu_peak": 44861440}
+{
+  "teacher": "sleep",
+  "selected_epoch": 6,
+  "validation": {
+    "sleep": {
+      "accuracy": 0.32905193125115506,
+      "macro_f1": 0.19739399568717694,
+      "per_class": [
+        {
+          "class": "WAKE",
+          "precision": 0.36486486486486486,
+          "recall": 0.24861878453038674,
+          "f1": 0.29572836801752467,
+          "support": 1086
+        },
+        {
+          "class": "N1",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 958
+        },
+        {
+          "class": "N2",
+          "precision": 0.3546537939357369,
+          "recall": 0.5948886639676113,
+          "f1": 0.4443814384273698,
+          "support": 3952
+        },
+        {
+          "class": "N3",
+          "precision": 0.21437823834196892,
+          "recall": 0.16013546202225448,
+          "f1": 0.18332871780670176,
+          "support": 2067
+        },
+        {
+          "class": "REM",
+          "precision": 0.31901519119958094,
+          "recall": 0.2207321493294672,
+          "f1": 0.2609254498714653,
+          "support": 2759
+        },
+        {
+          "class": "UNKNOWN",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      ],
+      "confusion_matrix": [
+        [
+          270,
+          0,
+          539,
+          137,
+          140,
+          0
+        ],
+        [
+          96,
+          0,
+          587,
+          139,
+          136,
+          0
+        ],
+        [
+          169,
+          0,
+          2351,
+          683,
+          749,
+          0
+        ],
+        [
+          58,
+          0,
+          1403,
+          331,
+          275,
+          0
+        ],
+        [
+          147,
+          0,
+          1749,
+          254,
+          609,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "samples": 10822,
+      "sample_id_sha256": "89bcf36d01c9018b5a416fe08251d15315b85e38954a6dc11e2178947d56bb5d"
+    },
+    "selection_score": 0.19739399568717694
+  },
+  "test_evaluated": false,
+  "trained_from_random_init": true,
+  "test_split_opened": false
+}

@@ -1,0 +1,38 @@
+{
+  "seed": 20261210,
+  "variants": [
+    "A_supervised",
+    "B_slip",
+    "C_combined"
+  ],
+  "batch_size": 64,
+  "steps_per_task_per_epoch": 100,
+  "max_epochs": 8,
+  "tasks": [
+    "uci_har",
+    "pamap2",
+    "sleep",
+    "heart_rate",
+    "representation_only"
+  ],
+  "task_schedule": "equal steps per task; same row order across A/B/C; cap each stream to steps*batch windows per epoch",
+  "architecture": "mask-aware residual temporal CNN with dilation rates 1/2/4, 16-dimensional latent",
+  "early_stopping_patience_epochs": 3,
+  "loss_weights": {
+    "quality_aux": 0.05,
+    "stats_aux": 0.02,
+    "slip_representation": 0.1,
+    "uci_cnn_kl": 0.2
+  },
+  "cnn_teacher_temperature": 2.0,
+  "optimizer": "AdamW(lr=8e-4,weight_decay=1e-4)",
+  "scheduler": "CosineAnnealingLR",
+  "hr_target_scaler": "train participant PPG-DaLiA only",
+  "class_weights": "sqrt inverse-frequency computed from train split only",
+  "mask_policy": "loss only on target-valid samples with at least one valid signal value",
+  "device": "cuda:0 fp32 (no AMP)",
+  "splits_manifest": "D:\\web projects\\wearable\\phase-a\\artifacts\\participant_split_manifests.json",
+  "cache_root": "D:\\web projects\\wearable\\cache\\slip_emb",
+  "test_read_by_trainer": false,
+  "config_hash": "2804e71970d3c1fa5d768e8c5225b882e5e7bc5fca4654e6f99ab97d2ce5829a"
+}

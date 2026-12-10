@@ -1,0 +1,203 @@
+# Wearable Sensor Schema Specification
+# Target Architecture: Fitbit / Whoop style multi-sensor wearable device
+# Compliant with Phase A specification (phase.md)
+
+version: "1.0.0"
+device_profile: "idealized_wearable_v1"
+description: "Locked sensor schema with heterogeneous acquisition rates and missing-data validity masks"
+
+# Quality & Missing Data State Definitions
+# Stored as integer bitmasks/enums in per-sample validity masks
+quality_states:
+  VALID: 0        # Sensor present and measurement within valid calibrated range
+  CLIPPED: 1      # Signal reached/exceeded dynamic range limits (saturation)
+  DEGRADED: 2     # High noise, severe motion artifact, or low optical SNR
+  DROPPED: 3      # Data dropped due to bus/transport packet loss or buffer overrun
+  SENSOR_OFF: 4   # Hardware present but unpowered / on-demand stream inactive
+  UNAVAILABLE: 5  # Sensor hardware not present in dataset or on device
+
+# Timebase constraints
+timebase:
+  unit: "microseconds"     # Monotonic microsecond timestamp (uint64)
+  epoch: "device_boot"     # Device boot relative timestamp
+  max_jitter_percent: 15.0 # Max allowable interval jitter before flag as DEGRADED/DROPPED
+
+# Idealized Sensor Modalities Specification
+modalities:
+  accelerometer:
+    description: "Tri-axial linear acceleration"
+    sampling_rate_hz: 50.0
+    nominal_interval_us: 20000 # 20 ms
+    on_demand: false
+    contextual: false
+    channels:
+      - name: "accel_x"
+        unit: "g"
+        min_value: -16.0
+        max_value: 16.0
+        dtype: "float32"
+      - name: "accel_y"
+        unit: "g"
+        min_value: -16.0
+        max_value: 16.0
+        dtype: "float32"
+      - name: "accel_z"
+        unit: "g"
+        min_value: -16.0
+        max_value: 16.0
+        dtype: "float32"
+
+  gyroscope:
+    description: "Tri-axial angular velocity"
+    sampling_rate_hz: 50.0
+    nominal_interval_us: 20000 # 20 ms
+    on_demand: false
+    contextual: false
+    channels:
+      - name: "gyro_x"
+        unit: "deg/s"
+        min_value: -2000.0
+        max_value: 2000.0
+        dtype: "float32"
+      - name: "gyro_y"
+        unit: "deg/s"
+        min_value: -2000.0
+        max_value: 2000.0
+        dtype: "float32"
+      - name: "gyro_z"
+        unit: "deg/s"
+        min_value: -2000.0
+        max_value: 2000.0
+        dtype: "float32"
+
+  ppg:
+    description: "Photoplethysmography multi-wavelength optical receiver channels"
+    sampling_rate_hz: 50.0
+    nominal_interval_us: 20000 # 20 ms
+    on_demand: false
+    contextual: false
+    optical_metadata:
+      wavelengths_nm: [525, 525, 660, 940] # green1, green2, red, infrared
+    channels:
+      - name: "ppg_green1"
+        unit: "counts"
+        min_value: 0.0
+        max_value: 262143.0 # 18-bit ADC range typical of wearable optical front-ends
+        dtype: "float32"
+      - name: "ppg_green2"
+        unit: "counts"
+        min_value: 0.0
+        max_value: 262143.0
+        dtype: "float32"
+      - name: "ppg_red"
+        unit: "counts"
+        min_value: 0.0
+        max_value: 262143.0
+        dtype: "float32"
+      - name: "ppg_ir"
+        unit: "counts"
+        min_value: 0.0
+        max_value: 262143.0
+        dtype: "float32"
+
+  ecg:
+    description: "Single-lead electrocardiogram for spot-checks / arrhythmias"
+    sampling_rate_hz: 250.0
+    nominal_interval_us: 4000 # 4 ms
+    on_demand: true # Spot check only, not active in routine continuous windows
+    contextual: false
+    channels:
+      - name: "ecg"
+        unit: "mV"
+        min_value: -5.0
+        max_value: 5.0
+        dtype: "float32"
+
+  eda:
+    description: "Electrodermal activity / galvanic skin response"
+    sampling_rate_hz: 4.0
+    nominal_interval_us: 250000 # 250 ms
+    on_demand: false
+    contextual: false
+    channels:
+      - name: "eda"
+        unit: "uS"
+        min_value: 0.01
+        max_value: 100.0
+        dtype: "float32"
+
+  temperature:
+    description: "Skin contact temperature sensor"
+    sampling_rate_hz: 1.0
+    nominal_interval_us: 1000000 # 1000 ms
+    on_demand: false
+    contextual: false
+    channels:
+      - name: "skin_temperature"
+        unit: "degC"
+        min_value: 20.0
+        max_value: 45.0
+        dtype: "float32"
+
+  barometer:
+    description: "Barometric atmospheric pressure / altimetry"
+    sampling_rate_hz: 1.0
+    nominal_interval_us: 1000000 # 1000 ms
+    on_demand: false
+    contextual: false
+    channels:
+      - name: "pressure"
+        unit: "hPa"
+        min_value: 300.0
+        max_value: 1100.0
+        dtype: "float32"
+
+  ambient_light:
+    description: "Ambient light level for optical compensation"
+    sampling_rate_hz: 1.0
+    nominal_interval_us: 1000000 # 1000 ms
+    on_demand: false
+    contextual: false
+    channels:
+      - name: "ambient_lux"
+        unit: "lux"
+        min_value: 0.0
+        max_value: 100000.0
+        dtype: "float32"
+
+  gps:
+    description: "Contextual location and velocity stream"
+    sampling_rate_hz: 1.0
+    nominal_interval_us: 1000000 # 1000 ms
+    on_demand: true
+    contextual: true
+    channels:
+      - name: "latitude"
+        unit: "degrees"
+        min_value: -90.0
+        max_value: 90.0
+        dtype: "float64"
+      - name: "longitude"
+        unit: "degrees"
+        min_value: -180.0
+        max_value: 180.0
+        dtype: "float64"
+      - name: "altitude"
+        unit: "m"
+        min_value: -500.0
+        max_value: 9000.0
+        dtype: "float32"
+      - name: "speed"
+        unit: "m/s"
+        min_value: 0.0
+        max_value: 100.0
+        dtype: "float32"
+
+# Windowing parameters for 2-second nominal windows
+windowing:
+  nominal_duration_seconds: 2.0
+  overlap_ratio: 0.5 # 50% window overlap
+  target_imu_samples: 100 # 50 Hz * 2.0s
+  target_ppg_samples: 100 # 50 Hz * 2.0s
+  target_eda_samples: 8   # 4 Hz * 2.0s
+  target_temp_samples: 2  # 1 Hz * 2.0s

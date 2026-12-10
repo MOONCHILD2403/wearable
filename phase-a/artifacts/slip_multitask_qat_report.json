@@ -1,0 +1,29 @@
+{
+  "source_checkpoint": "D:\\web projects\\wearable\\phase-a\\student\\checkpoints\\slip_multitask_distilled.pt",
+  "qat_weights": "D:\\web projects\\wearable\\phase-a\\student\\checkpoints\\slip_multitask_distilled_qat.weights.h5",
+  "train_split_only": true,
+  "calibration_window_count": 512,
+  "calibration_split": "train",
+  "training_window_limit": 20000,
+  "training_split": "train",
+  "epochs": 1,
+  "steps": 1563,
+  "batch_size": 128,
+  "training_seconds": 143.87905640000827,
+  "mean_training_loss": 3.1008227254363563,
+  "validation_sample_limit": 20000,
+  "validation_loss_before": {
+    "uci_har": 0.921543630816517,
+    "pamap2": 2.2821086565190085,
+    "bidsleep": 1.4549632977059417,
+    "ppg_dalia": 8.949711940438474
+  },
+  "validation_loss_after": {
+    "uci_har": 0.8616483419489122,
+    "pamap2": 2.079070072479915,
+    "bidsleep": 1.4522107371946622,
+    "ppg_dalia": 8.775196151629526
+  },
+  "qat_selected_by_validation": true,
+  "activation_ranges": "D:\\web projects\\wearable\\phase-a\\artifacts\\slip_multitask_qat_ranges.json"
+}

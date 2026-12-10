@@ -1,0 +1,184 @@
+WARNING:tensorflow:From C:\Users\hp\AppData\Roaming\Python\Python312\site-packages\keras\src\backend\tensorflow\core.py:233: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+Saved artifact at 'C:\Users\hp\AppData\Local\Temp\tmp0izgznsa'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): List[TensorSpec(shape=(None, 10, 256), dtype=tf.float32, name='signal'), TensorSpec(shape=(None, 10, 256), dtype=tf.float32, name='valid')]
+Output Type:
+  List[TensorSpec(shape=(None, 6), dtype=tf.float32, name=None), TensorSpec(shape=(None, 18), dtype=tf.float32, name=None), TensorSpec(shape=(None, 5), dtype=tf.float32, name=None), TensorSpec(shape=(None, 1), dtype=tf.float32, name=None), TensorSpec(shape=(None, 16), dtype=tf.float32, name=None), TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)]
+Captures:
+  2279908133584: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908133392: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908133968: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908136080: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908136848: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908137424: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908134736: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908138384: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908139344: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908139536: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908138000: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908138576: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908138960: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908139920: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908140496: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908141264: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908141456: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908137808: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908141840: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908140880: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908140688: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908142416: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908140112: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908141648: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908143184: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908145680: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908145488: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908145296: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908145104: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908144912: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908144720: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908144528: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908144336: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908144144: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908143952: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908143568: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2279908142992: TensorSpec(shape=(), dtype=tf.resource, name=None)
+C:\Users\hp\AppData\Roaming\Python\Python312\site-packages\tensorflow\lite\python\convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\hp\AppData\Roaming\Python\Python312\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+{
+  "size": 120512,
+  "sha256": "186f40e895b50c943aac6c38cfd9edc1e8db7773af269278a36bb667d3215b16",
+  "inputs": [
+    {
+      "name": "serving_default_valid:0",
+      "shape": [
+        1,
+        10,
+        256
+      ],
+      "dtype": "int8",
+      "scale": 0.09044117480516434,
+      "zero_point": 14
+    },
+    {
+      "name": "serving_default_signal:0",
+      "shape": [
+        1,
+        10,
+        256
+      ],
+      "dtype": "int8",
+      "scale": 0.003921568859368563,
+      "zero_point": -128
+    }
+  ],
+  "outputs": {
+    "[1, 16]": {
+      "name": "StatefulPartitionedCall_1:4",
+      "shape": [
+        1,
+        16
+      ],
+      "dtype": "int8",
+      "scale": 0.18130740523338318,
+      "zero_point": 2
+    },
+    "[1, 18]": {
+      "name": "StatefulPartitionedCall_1:1",
+      "shape": [
+        1,
+        18
+      ],
+      "dtype": "int8",
+      "scale": 0.29221677780151367,
+      "zero_point": 94
+    },
+    "[1, 10]": {
+      "name": "StatefulPartitionedCall_1:5",
+      "shape": [
+        1,
+        10
+      ],
+      "dtype": "int8",
+      "scale": 0.006483703851699829,
+      "zero_point": -93
+    },
+    "[1, 1]": {
+      "name": "StatefulPartitionedCall_1:3",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "int8",
+      "scale": 0.3601584732532501,
+      "zero_point": -128
+    },
+    "[1, 6]": {
+      "name": "StatefulPartitionedCall_1:0",
+      "shape": [
+        1,
+        6
+      ],
+      "dtype": "int8",
+      "scale": 0.11386696249246597,
+      "zero_point": 72
+    },
+    "[1, 5]": {
+      "name": "StatefulPartitionedCall_1:2",
+      "shape": [
+        1,
+        5
+      ],
+      "dtype": "int8",
+      "scale": 0.022879932075738907,
+      "zero_point": 101
+    }
+  },
+  "ops": [
+    "ADD",
+    "BATCH_TO_SPACE_ND",
+    "CONCATENATION",
+    "CONV_2D",
+    "DELEGATE",
+    "EXPAND_DIMS",
+    "FULLY_CONNECTED",
+    "MEAN",
+    "MUL",
+    "PACK",
+    "PAD",
+    "RESHAPE",
+    "RSQRT",
+    "SHAPE",
+    "SPACE_TO_BATCH_ND",
+    "SQUARED_DIFFERENCE",
+    "STRIDED_SLICE",
+    "SUB",
+    "TRANSPOSE"
+  ],
+  "resources": {
+    "source_parameters_including_training_heads": 107340,
+    "deployment_parameters_excluding_projection_and_stats_heads": 64440,
+    "macs_per_window": 7167488,
+    "activation_bytes_cumulative_layer_outputs_upper_bound": 648160,
+    "largest_single_layer_output_bytes": 32768,
+    "activation_bytes_note": "Hook-based bound sums layer outputs; TFLM arena is the deployment peak-allocation measure."
+  },
+  "keras_parity": {
+    "activity_uci_har": 2.980232238769531e-07,
+    "activity_pamap2": 7.152557373046875e-07,
+    "sleep": 1.1920928955078125e-07,
+    "heart_rate": 2.384185791015625e-07,
+    "latent": 2.384185791015625e-07,
+    "quality": 1.7881393432617188e-07
+  }
+}

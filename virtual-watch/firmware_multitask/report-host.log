@@ -1,0 +1,104 @@
+{
+  "target": "nRF52840 / Cortex-M4F; Zephyr pinned by virtual-watch/dependencies.lock.yml",
+  "build_status": true,
+  "flash_limit_bytes": 1048576,
+  "sram_limit_bytes": 262144,
+  "firmware_flash_bytes": 391008,
+  "firmware_sram_bytes": 145152,
+  "fits_flash": true,
+  "fits_sram": true,
+  "elf_file_bytes": 9268900,
+  "hex_file_bytes": 1099857,
+  "model_file_bytes": 90584,
+  "model_parameter_count_deployed": 57214,
+  "macs_per_window": 2449152,
+  "operators": [
+    "ADD",
+    "CONCATENATION",
+    "CONV_2D",
+    "DEQUANTIZE",
+    "EXPAND_DIMS",
+    "FULLY_CONNECTED",
+    "LOGISTIC",
+    "MEAN",
+    "MUL",
+    "PACK",
+    "PAD",
+    "QUANTIZE",
+    "RESHAPE",
+    "RSQRT",
+    "SHAPE",
+    "SQUARED_DIFFERENCE",
+    "STRIDED_SLICE",
+    "SUB",
+    "TRANSPOSE"
+  ],
+  "operator_coverage_float_operators": 0,
+  "cmsis_nn_kernels_enabled_in_zephyr": true,
+  "tensor_quantization_validated_by_firmware": true,
+  "tensor_arena": {
+    "used_bytes_renode": 35840,
+    "reserved_bytes": 131072
+  },
+  "stack_renode": {
+    "configured_bytes": 8192,
+    "minimum_unused_bytes": 5368,
+    "peak_used_bytes": 2824
+  },
+  "heldout_vectors": {
+    "count": 26,
+    "source_split": "test participants only",
+    "all_head_exact_output_match_count": 1,
+    "relevant_task_output_exact_match_count": 7,
+    "task_prediction_or_hr_tolerance_match_count": 25,
+    "prediction_agreement_fraction": 0.9615384615384616,
+    "exact_output_mismatch_mask_hex": "0x03f7ffff",
+    "task_prediction_mismatch_mask_hex": "0x00000008",
+    "max_heart_rate_quantized_output_delta_lsb": 1,
+    "task_class_coverage": {
+      "uci_har": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pamap2": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        17
+      ],
+      "sleep": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "known_mismatch": "UCI HAR vector 3: Python has tied top logits (class 0 and 2, value 7); Renode TFLM yields class 2 one LSB above class 0, so argmax IDs differ."
+  },
+  "renode_timing": {
+    "configured_cycle_counter_hz": 32768,
+    "invoke_ticks_min_mean_max": [
+      10991,
+      11044,
+      11062
+    ],
+    "mean_invoke_ms_as_configured": 337.0361328125,
+    "scope": "Renode simulated timing from k_cycle_get_32; not physical MCU latency"
+  },
+  "physical_board_latency_or_energy": null,
+  "renode_uart_capture": "D:\\web projects\\wearable\\virtual-watch\\firmware_multitask\\build\\uart_output.txt",
+  "deployment_build_memory_status": true
+}

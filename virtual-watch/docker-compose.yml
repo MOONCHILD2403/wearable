@@ -1,0 +1,95 @@
+services:
+  firmware-multitask-build:
+    build:
+      context: ..
+      dockerfile: virtual-watch/Dockerfile
+    image: virtual-watch-zephyr-build:zephyr-4.5.0
+    working_dir: /workspace
+    volumes:
+      - ..:/workspace
+    command:
+      - bash
+      - -lc
+      - >-
+        set -euo pipefail;
+        mkdir -p /workspace/virtual-watch/firmware_multitask/build;
+        cd /opt/zephyr-workspace;
+        export ZEPHYR_SDK_INSTALL_DIR=/opt/toolchains/zephyr-sdk-1.0.1;
+        export PATH=/opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin:$$PATH;
+        west build -b nrf52840dk/nrf52840 /workspace/virtual-watch/firmware_multitask
+        -d /workspace/virtual-watch/firmware_multitask/build 2>&1 | tee /workspace/virtual-watch/firmware_multitask/build/zephyr-build.log;
+        arm-zephyr-eabi-size -A /workspace/virtual-watch/firmware_multitask/build/zephyr/zephyr.elf
+        > /workspace/virtual-watch/firmware_multitask/build/section_sizes.txt
+  renode-multitask-test:
+    image: antmicro/renode:1.16.1@sha256:fc2a8c1bad2296a6d7cbc852bbf5540b22b778bdeb0ad42a45b8c54ea1e6a24c
+    working_dir: /workspace/virtual-watch
+    volumes:
+      - ..:/workspace:ro
+      - ./firmware_multitask/build:/workspace/virtual-watch/firmware_multitask/build
+    command:
+      - /bin/bash
+      - -lc
+      - >-
+        set -euo pipefail;
+        rm -f firmware_multitask/build/uart_output.txt;
+        renode-test --show-log
+        --results-dir firmware_multitask/build/renode-results renode/multitask.robot
+        2>&1 | tee firmware_multitask/build/renode_uart.log
+  firmware-final-build:
+    build:
+      context: ..
+      dockerfile: virtual-watch/Dockerfile
+    image: virtual-watch-zephyr-build:zephyr-4.5.0
+    working_dir: /workspace
+    volumes:
+      - ..:/workspace
+    command:
+      - bash
+      - -lc
+      - >-
+        set -euo pipefail;
+        mkdir -p /workspace/virtual-watch/firmware_final/build;
+        cd /opt/zephyr-workspace;
+        export ZEPHYR_SDK_INSTALL_DIR=/opt/toolchains/zephyr-sdk-1.0.1;
+        export PATH=/opt/toolchains/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin:$$PATH;
+        west build -b nrf52840dk/nrf52840 /workspace/virtual-watch/firmware_final
+        -d /workspace/virtual-watch/firmware_final/build 2>&1 | tee /workspace/virtual-watch/firmware_final/build/zephyr-build.log;
+        arm-zephyr-eabi-size -A /workspace/virtual-watch/firmware_final/build/zephyr/zephyr.elf
+        > /workspace/virtual-watch/firmware_final/build/section_sizes.txt
+  renode-final-test:
+    image: antmicro/renode:1.16.1@sha256:fc2a8c1bad2296a6d7cbc852bbf5540b22b778bdeb0ad42a45b8c54ea1e6a24c
+    working_dir: /workspace/virtual-watch
+    volumes:
+      - ..:/workspace:ro
+      - ./firmware_final/build:/workspace/virtual-watch/firmware_final/build
+    command:
+      - /bin/bash
+      - -lc
+      - >-
+        set -euo pipefail;
+        renode-test --show-log --results-dir firmware_final/build/renode-results
+        renode/final_pipeline.robot 2>&1 | tee firmware_final/build/renode_uart.log
+  firmware-build:
+    build:
+      context: ..
+      dockerfile: virtual-watch/Dockerfile
+    image: virtual-watch-zephyr-build:zephyr-4.5.0
+    working_dir: /workspace
+    volumes:
+      - ..:/workspace
+    command: ["bash", "virtual-watch/scripts/build_firmware.sh"]
+
+  renode-test:
+    image: antmicro/renode:1.16.1@sha256:fc2a8c1bad2296a6d7cbc852bbf5540b22b778bdeb0ad42a45b8c54ea1e6a24c
+    working_dir: /workspace/virtual-watch
+    volumes:
+      - ..:/workspace:ro
+      - ./firmware/build:/workspace/virtual-watch/firmware/build
+    command:
+      - /bin/bash
+      - -lc
+      - >-
+        set -euo pipefail;
+        mkdir -p firmware/build/renode-results;
+        renode-test --show-log --results-dir firmware/build/renode-results renode/integration.robot 2>&1 | tee firmware/build/renode_uart.log;
+        python3 scripts/record_arena_usage.py firmware/build/renode_uart.log firmware/build/memory_report.json

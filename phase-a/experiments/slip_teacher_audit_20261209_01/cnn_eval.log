@@ -1,0 +1,208 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796838011.117632   21948 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796838019.322136   21948 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796838047.956315   21948 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+{
+  "validation": {
+    "samples": 1711,
+    "accuracy": 0.9251899473991818,
+    "macro_f1": 0.9228091429804652,
+    "per_class": [
+      {
+        "class": "WALKING",
+        "precision": 0.9545454545454546,
+        "recall": 0.98989898989899,
+        "f1": 0.971900826446281,
+        "support": 297
+      },
+      {
+        "class": "WALKING_UPSTAIRS",
+        "precision": 0.9955947136563876,
+        "recall": 0.837037037037037,
+        "f1": 0.909456740442656,
+        "support": 270
+      },
+      {
+        "class": "WALKING_DOWNSTAIRS",
+        "precision": 0.8683274021352313,
+        "recall": 0.976,
+        "f1": 0.9190207156308852,
+        "support": 250
+      },
+      {
+        "class": "SITTING",
+        "precision": 0.9353448275862069,
+        "recall": 0.7805755395683454,
+        "f1": 0.8509803921568627,
+        "support": 278
+      },
+      {
+        "class": "STANDING",
+        "precision": 0.8262108262108262,
+        "recall": 0.9539473684210527,
+        "f1": 0.8854961832061069,
+        "support": 304
+      },
+      {
+        "class": "LAYING",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 312
+      }
+    ],
+    "confusion_matrix": [
+      [
+        294,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        8,
+        226,
+        36,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        244,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        217,
+        61,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        14,
+        290,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        312
+      ]
+    ]
+  },
+  "test": {
+    "samples": 2075,
+    "accuracy": 0.7951807228915663,
+    "macro_f1": 0.7957336793721049,
+    "per_class": [
+      {
+        "class": "WALKING",
+        "precision": 0.9603174603174603,
+        "recall": 0.7469135802469136,
+        "f1": 0.8402777777777779,
+        "support": 324
+      },
+      {
+        "class": "WALKING_UPSTAIRS",
+        "precision": 0.8546099290780141,
+        "recall": 0.765079365079365,
+        "f1": 0.8073701842546063,
+        "support": 315
+      },
+      {
+        "class": "WALKING_DOWNSTAIRS",
+        "precision": 0.6408450704225352,
+        "recall": 0.9646643109540636,
+        "f1": 0.770098730606488,
+        "support": 283
+      },
+      {
+        "class": "SITTING",
+        "precision": 0.7206349206349206,
+        "recall": 0.6135135135135135,
+        "f1": 0.6627737226277373,
+        "support": 370
+      },
+      {
+        "class": "STANDING",
+        "precision": 0.6921296296296297,
+        "recall": 0.770618556701031,
+        "f1": 0.7292682926829268,
+        "support": 388
+      },
+      {
+        "class": "LAYING",
+        "precision": 1.0,
+        "recall": 0.9316455696202531,
+        "f1": 0.964613368283093,
+        "support": 395
+      }
+    ],
+    "confusion_matrix": [
+      [
+        242,
+        2,
+        80,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        241,
+        73,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        2,
+        273,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        227,
+        133,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        88,
+        299,
+        0
+      ],
+      [
+        0,
+        27,
+        0,
+        0,
+        0,
+        368
+      ]
+    ]
+  }
+}
+seconds 25.278618299998925 peak_rss 463331328

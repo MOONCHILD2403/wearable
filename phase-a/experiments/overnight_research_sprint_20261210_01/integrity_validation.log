@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "checks": [
+    "wesad: participant split assignments match locked manifest",
+    "wesad: sample IDs are unique across partitions",
+    "wesad: feature arrays finite and shaped/aligned",
+    "wesad: NormWear/SLIP test ID digests match",
+    "pamap2: participant split assignments match locked manifest",
+    "pamap2: sample IDs are unique across partitions",
+    "pamap2: feature arrays finite and shaped/aligned",
+    "pamap2: NormWear/SLIP test ID digests match",
+    "NormWear extraction config uses only finite, all-valid accelerometer windows; three real axes; no imputation or fabricated modalities"
+  ],
+  "datasets": {
+    "wesad": {
+      "splits": {
+        "train": {
+          "participants": [
+            "S11",
+            "S13",
+            "S14",
+            "S15",
+            "S16",
+            "S17",
+            "S3",
+            "S5",
+            "S7",
+            "S8"
+          ],
+          "windows": 160,
+          "unique_ids": 160
+        },
+        "validation": {
+          "participants": [
+            "S2",
+            "S9"
+          ],
+          "windows": 32,
+          "unique_ids": 32
+        },
+        "test": {
+          "participants": [
+            "S10",
+            "S4",
+            "S6"
+          ],
+          "windows": 48,
+          "unique_ids": 48
+        }
+      },
+      "total_unique_window_ids": 240,
+      "test_id_digest_normwear": "051b00216e6584c6b7068f6c5a40b83110f4a914388de47cac1a64c2765ebeee",
+      "test_id_digest_slip": "051b00216e6584c6b7068f6c5a40b83110f4a914388de47cac1a64c2765ebeee",
+      "test_ids_identical": true
+    },
+    "pamap2": {
+      "splits": {
+        "train": {
+          "participants": [
+            "subject101",
+            "subject103",
+            "subject104",
+            "subject106",
+            "subject107",
+            "subject109"
+          ],
+          "windows": 214,
+          "unique_ids": 214
+        },
+        "validation": {
+          "participants": [
+            "subject105"
+          ],
+          "windows": 48,
+          "unique_ids": 48
+        },
+        "test": {
+          "participants": [
+            "subject102",
+            "subject108"
+          ],
+          "windows": 96,
+          "unique_ids": 96
+        }
+      },
+      "total_unique_window_ids": 358,
+      "test_id_digest_normwear": "7f7a8f9e51b1ad04657fda0c953475627e197f3fceeb5452b3912e884737a06b",
+      "test_id_digest_slip": "7f7a8f9e51b1ad04657fda0c953475627e197f3fceeb5452b3912e884737a06b",
+      "test_ids_identical": true
+    }
+  }
+}

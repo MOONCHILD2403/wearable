@@ -1,0 +1,76 @@
+{
+  "splits": [
+    "train",
+    "validation"
+  ],
+  "checkpoint_sha256": {
+    "activity": "a8678a6fe67150d4a626162aabaf1279649fdd4d6498a133b19f213a8805e0e1",
+    "sleep": "f3e05dc03c395298bebb80945616411dd45c5e008d9da1dd9836e0d5c725c7a7",
+    "hr": "f0063784670a6fdc512fc09ce4d38699625af53f1c423f4e4b68a8231795047e",
+    "wesad": "ac3b21d10882879e72042142f81b62e042b9b6fc29124e5968fc6a3ce2807a54"
+  },
+  "teacher_models": "random-init custom temporal CNN/TCNs",
+  "slip_embedding_used": false,
+  "datasets": {
+    "uci_har": {
+      "train": {
+        "shards": 60,
+        "windows": 6513,
+        "eligible_targets": 6513
+      },
+      "validation": {
+        "shards": 15,
+        "windows": 1711,
+        "eligible_targets": 1711
+      }
+    },
+    "pamap2": {
+      "train": {
+        "shards": 93,
+        "windows": 11546,
+        "eligible_targets": 11546
+      },
+      "validation": {
+        "shards": 22,
+        "windows": 2744,
+        "eligible_targets": 2744
+      }
+    },
+    "bidsleep": {
+      "train": {
+        "shards": 216,
+        "windows": 27316,
+        "eligible_targets": 26523
+      },
+      "validation": {
+        "shards": 88,
+        "windows": 11131,
+        "eligible_targets": 10822
+      }
+    },
+    "ppg_dalia": {
+      "train": {
+        "shards": 352,
+        "windows": 44524,
+        "eligible_targets": 44524
+      },
+      "validation": {
+        "shards": 67,
+        "windows": 8376,
+        "eligible_targets": 8376
+      }
+    },
+    "wesad": {
+      "train": {
+        "shards": 446,
+        "windows": 56566,
+        "eligible_targets": 30147
+      },
+      "validation": {
+        "shards": 89,
+        "windows": 11300,
+        "eligible_targets": 5899
+      }
+    }
+  }
+}

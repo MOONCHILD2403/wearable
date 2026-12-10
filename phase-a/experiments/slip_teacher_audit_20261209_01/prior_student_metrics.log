@@ -1,0 +1,28 @@
+supervised UCI 0.2742168674698795 0.1751847530458559 PAMAP 0.2069811320754717 0.0853945481232215 Sleep 0.37250421510338094 0.10886244725246527
+HR top {
+  "samples": 11797,
+  "mae_bpm": 11.353776487302122,
+  "rmse_bpm": 16.413613938207583,
+  "by_dataset": {
+    "ppg_dalia": {
+      "samples": 11797,
+      "mae_bpm": 11.353776487302122,
+      "rmse_bpm": 16.413613938207583
+    }
+  }
+}
+distilled UCI 0.48096385542168674 0.39692992511070085 PAMAP 0.15056603773584906 0.08481033286437382 Sleep 0.3769633507853403 0.1490902391549212
+HR top {
+  "samples": 11797,
+  "mae_bpm": 9.48344358719233,
+  "rmse_bpm": 13.913061365560763,
+  "by_dataset": {
+    "ppg_dalia": {
+      "samples": 11797,
+      "mae_bpm": 9.48344358719233,
+      "rmse_bpm": 13.913061365560763
+    }
+  }
+}
+split windows {"uci_har": {"train": 6513, "validation": 1711, "test": 2075}, "pamap2": {"train": 11546, "validation": 2744, "test": 5300}, "wesad": {"train": 56566, "validation": 11300, "test": 18987}, "bidsleep": {"train": 133813, "validation": 39221, "test": 45243}, "ppg_dalia": {"train": 44524, "validation": 8376, "test": 11797}}
+training {'teacher_extraction_seconds': 76374.0, 'teacher_extraction_peak_working_set_bytes': 2327412736, 'student_training_seconds': {'supervised': 606.7634964000026, 'distilled': 540.7365119000024}, 'student_training_peak_working_set_bytes': 710082560, 'evaluation_peak_working_set_bytes': 358469632, 'overall_peak_working_set_bytes': 2327412736}

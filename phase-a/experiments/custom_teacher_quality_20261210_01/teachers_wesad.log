@@ -1,0 +1,93 @@
+{"teacher": "wesad", "epoch": 1, "train_loss": {"wesad": 1.2878974862396717}, "val_score": 0.38698252884997886, "best_epoch": 1, "seconds": 6.2355474999931175, "rss": 1798774784, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 2, "train_loss": {"wesad": 1.153191183693707}, "val_score": 0.4539819548217393, "best_epoch": 2, "seconds": 6.940810699976282, "rss": 1802690560, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 3, "train_loss": {"wesad": 1.0926266079768538}, "val_score": 0.48957978355802934, "best_epoch": 3, "seconds": 6.897964600007981, "rss": 1804279808, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 4, "train_loss": {"wesad": 1.0730648506432772}, "val_score": 0.45275033489120226, "best_epoch": 3, "seconds": 7.1277842999843415, "rss": 1804550144, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 5, "train_loss": {"wesad": 1.023506429977715}, "val_score": 0.48833301378234406, "best_epoch": 3, "seconds": 6.749850199994398, "rss": 1803907072, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 6, "train_loss": {"wesad": 1.000400229357183}, "val_score": 0.5222739038016131, "best_epoch": 6, "seconds": 7.181751399999484, "rss": 1804316672, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 7, "train_loss": {"wesad": 0.9535582773387432}, "val_score": 0.5066911055318181, "best_epoch": 6, "seconds": 6.795148800010793, "rss": 1804570624, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 8, "train_loss": {"wesad": 0.9340583961457014}, "val_score": 0.49682787174738496, "best_epoch": 6, "seconds": 6.4415171000000555, "rss": 1804181504, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 9, "train_loss": {"wesad": 0.8661362426355481}, "val_score": 0.5184799652244136, "best_epoch": 6, "seconds": 6.8618930999946315, "rss": 1805815808, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 10, "train_loss": {"wesad": 0.8887026524171233}, "val_score": 0.5084987009453092, "best_epoch": 6, "seconds": 6.960720600007335, "rss": 1805426688, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 11, "train_loss": {"wesad": 0.8904429012909532}, "val_score": 0.5018256156070962, "best_epoch": 6, "seconds": 6.821225599996978, "rss": 1805176832, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 12, "train_loss": {"wesad": 0.8325049951672554}, "val_score": 0.515024015314088, "best_epoch": 6, "seconds": 6.582302900002105, "rss": 1805635584, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 13, "train_loss": {"wesad": 0.8211081027984619}, "val_score": 0.5457354505699462, "best_epoch": 13, "seconds": 7.074853800004348, "rss": 1805307904, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 14, "train_loss": {"wesad": 0.794094005599618}, "val_score": 0.5269454640310148, "best_epoch": 13, "seconds": 6.867030700028408, "rss": 1804484608, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 15, "train_loss": {"wesad": 0.7930136900395155}, "val_score": 0.5051562219437278, "best_epoch": 13, "seconds": 6.928014700009953, "rss": 1805287424, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 16, "train_loss": {"wesad": 0.7733822860755026}, "val_score": 0.5368802512938695, "best_epoch": 13, "seconds": 7.068950799992308, "rss": 1805520896, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 17, "train_loss": {"wesad": 0.7469316478818655}, "val_score": 0.5256571158447365, "best_epoch": 13, "seconds": 7.001331199979177, "rss": 1805598720, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 18, "train_loss": {"wesad": 0.7470677644014359}, "val_score": 0.48808249937866977, "best_epoch": 13, "seconds": 6.7963353999948595, "rss": 1805475840, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 19, "train_loss": {"wesad": 0.7140690148808062}, "val_score": 0.5176927648993275, "best_epoch": 13, "seconds": 6.710621399979573, "rss": 1805045760, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 20, "train_loss": {"wesad": 0.6719988216646016}, "val_score": 0.5004096975392629, "best_epoch": 13, "seconds": 6.902728999993997, "rss": 1804480512, "gpu_peak": 44858880}
+{"teacher": "wesad", "epoch": 21, "train_loss": {"wesad": 0.7157781845889986}, "val_score": 0.5327573159512009, "best_epoch": 13, "seconds": 7.410480700025801, "rss": 1804562432, "gpu_peak": 44858880}
+{
+  "teacher": "wesad",
+  "selected_epoch": 13,
+  "validation": {
+    "wesad": {
+      "accuracy": 0.5870486523139515,
+      "macro_f1": 0.5457354505699462,
+      "per_class": [
+        {
+          "class": "BASELINE",
+          "precision": 0.7193585337915235,
+          "recall": 0.5395189003436426,
+          "f1": 0.616593028964163,
+          "support": 2328
+        },
+        {
+          "class": "STRESS",
+          "precision": 0.783609576427256,
+          "recall": 0.6732594936708861,
+          "f1": 0.7242553191489363,
+          "support": 1264
+        },
+        {
+          "class": "AMUSEMENT",
+          "precision": 0.28619528619528617,
+          "recall": 0.23035230352303523,
+          "f1": 0.2552552552552553,
+          "support": 738
+        },
+        {
+          "class": "MEDITATION",
+          "precision": 0.4795794581479984,
+          "recall": 0.7558954748247291,
+          "f1": 0.5868381989114301,
+          "support": 1569
+        }
+      ],
+      "confusion_matrix": [
+        [
+          1256,
+          126,
+          148,
+          798
+        ],
+        [
+          165,
+          851,
+          100,
+          148
+        ],
+        [
+          121,
+          106,
+          170,
+          341
+        ],
+        [
+          204,
+          3,
+          176,
+          1186
+        ]
+      ],
+      "samples": 5899,
+      "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+    },
+    "selection_score": 0.5457354505699462
+  },
+  "test_evaluated": false,
+  "trained_from_random_init": true,
+  "test_split_opened": false
+}

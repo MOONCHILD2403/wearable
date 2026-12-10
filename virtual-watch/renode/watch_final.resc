@@ -1,0 +1,12 @@
+# Isolated two-component firmware run; the original Renode watch is unchanged.
+using sysbus
+mach create "virtual_watch_final"
+machine LoadPlatformDescription @platforms/cpus/nrf52840.repl
+$bin = @/workspace/virtual-watch/firmware_final/build/zephyr/zephyr.elf
+sysbus.uart0 CreateFileBackend @/workspace/virtual-watch/firmware_final/build/uart_output.txt true
+macro reset
+"""
+    sysbus LoadELF $bin
+    cpu PC `sysbus GetSymbolAddress "__start"`
+"""
+runMacro $reset

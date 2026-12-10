@@ -1,0 +1,1403 @@
+{
+  "seed": 1042,
+  "probe": "frozen linear probe; train-only standardization; val macro-F1 checkpoint selection",
+  "normwear": {
+    "source_commit": "ae87d940d907e1a0d104d313bde968aa8ce23099",
+    "checkpoint_sha256": "36d0bca18356ccfc8e8916058bf838f26f1212a646f5780b487ad78581a92561",
+    "checkpoint_loaded_strictly": true,
+    "checkpoint_tensor_count": 261,
+    "parameter_count": 136112328,
+    "device": "NVIDIA GeForce GTX 1650"
+  },
+  "datasets": {
+    "wesad": {
+      "classes": [
+        "BASELINE",
+        "STRESS",
+        "AMUSEMENT",
+        "MEDITATION"
+      ],
+      "normwear": {
+        "accuracy": 0.3125,
+        "macro_f1": 0.28409409664669133,
+        "per_class": [
+          {
+            "class": "BASELINE",
+            "precision": 0.2,
+            "recall": 0.16666666666666666,
+            "support": 12
+          },
+          {
+            "class": "STRESS",
+            "precision": 0.25,
+            "recall": 0.16666666666666666,
+            "support": 12
+          },
+          {
+            "class": "AMUSEMENT",
+            "precision": 0.18181818181818182,
+            "recall": 0.16666666666666666,
+            "support": 12
+          },
+          {
+            "class": "MEDITATION",
+            "precision": 0.47368421052631576,
+            "recall": 0.75,
+            "support": 12
+          }
+        ],
+        "confusion_matrix": [
+          [
+            2,
+            3,
+            4,
+            3
+          ],
+          [
+            3,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            2,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            9
+          ]
+        ],
+        "test_ids_sha256": "051b00216e6584c6b7068f6c5a40b83110f4a914388de47cac1a64c2765ebeee",
+        "test_sample_count": 48,
+        "train_validation_test_counts": {
+          "train": 160,
+          "validation": 32,
+          "test": 48
+        },
+        "selected_epoch": 4,
+        "probe_training_seconds": 0.21905830000468995,
+        "history": [
+          {
+            "epoch": 1,
+            "validation_macro_f1": 0.32597574838954146,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\normwear\\epoch_01.pt",
+            "selected": true
+          },
+          {
+            "epoch": 2,
+            "validation_macro_f1": 0.303030303030303,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\normwear\\epoch_02.pt",
+            "selected": false
+          },
+          {
+            "epoch": 3,
+            "validation_macro_f1": 0.3522727272727273,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\normwear\\epoch_03.pt",
+            "selected": true
+          },
+          {
+            "epoch": 4,
+            "validation_macro_f1": 0.47205882352941175,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\normwear\\epoch_04.pt",
+            "selected": true
+          },
+          {
+            "epoch": 5,
+            "validation_macro_f1": 0.21333838575217887,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\normwear\\epoch_05.pt",
+            "selected": false
+          },
+          {
+            "epoch": 6,
+            "validation_macro_f1": 0.3554439166971136,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\normwear\\epoch_06.pt",
+            "selected": false
+          },
+          {
+            "epoch": 7,
+            "validation_macro_f1": 0.2388042991491267,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\normwear\\epoch_07.pt",
+            "selected": false
+          },
+          {
+            "epoch": 8,
+            "validation_macro_f1": 0.2782734506872438,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\normwear\\epoch_08.pt",
+            "selected": false
+          },
+          {
+            "epoch": 9,
+            "validation_macro_f1": 0.32556207233626583,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\normwear\\epoch_09.pt",
+            "selected": false
+          }
+        ]
+      },
+      "slip": {
+        "accuracy": 0.25,
+        "macro_f1": 0.24576029445594666,
+        "per_class": [
+          {
+            "class": "BASELINE",
+            "precision": 0.09090909090909091,
+            "recall": 0.08333333333333333,
+            "support": 12
+          },
+          {
+            "class": "STRESS",
+            "precision": 0.23076923076923078,
+            "recall": 0.25,
+            "support": 12
+          },
+          {
+            "class": "AMUSEMENT",
+            "precision": 0.3333333333333333,
+            "recall": 0.25,
+            "support": 12
+          },
+          {
+            "class": "MEDITATION",
+            "precision": 0.3333333333333333,
+            "recall": 0.4166666666666667,
+            "support": 12
+          }
+        ],
+        "confusion_matrix": [
+          [
+            1,
+            8,
+            2,
+            1
+          ],
+          [
+            5,
+            3,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            3,
+            7
+          ],
+          [
+            4,
+            1,
+            2,
+            5
+          ]
+        ],
+        "test_ids_sha256": "051b00216e6584c6b7068f6c5a40b83110f4a914388de47cac1a64c2765ebeee",
+        "test_sample_count": 48,
+        "train_validation_test_counts": {
+          "train": 160,
+          "validation": 32,
+          "test": 48
+        },
+        "selected_epoch": 13,
+        "probe_training_seconds": 0.15303070000663865,
+        "history": [
+          {
+            "epoch": 1,
+            "validation_macro_f1": 0.24168356997971605,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_01.pt",
+            "selected": true
+          },
+          {
+            "epoch": 2,
+            "validation_macro_f1": 0.3020833333333333,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_02.pt",
+            "selected": true
+          },
+          {
+            "epoch": 3,
+            "validation_macro_f1": 0.2391917293233083,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_03.pt",
+            "selected": false
+          },
+          {
+            "epoch": 4,
+            "validation_macro_f1": 0.21287593984962408,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_04.pt",
+            "selected": false
+          },
+          {
+            "epoch": 5,
+            "validation_macro_f1": 0.2721611721611722,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_05.pt",
+            "selected": false
+          },
+          {
+            "epoch": 6,
+            "validation_macro_f1": 0.3378623188405797,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_06.pt",
+            "selected": true
+          },
+          {
+            "epoch": 7,
+            "validation_macro_f1": 0.3246047430830039,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_07.pt",
+            "selected": false
+          },
+          {
+            "epoch": 8,
+            "validation_macro_f1": 0.3628079436902966,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_08.pt",
+            "selected": true
+          },
+          {
+            "epoch": 9,
+            "validation_macro_f1": 0.3329059829059829,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_09.pt",
+            "selected": false
+          },
+          {
+            "epoch": 10,
+            "validation_macro_f1": 0.31249999999999994,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_10.pt",
+            "selected": false
+          },
+          {
+            "epoch": 11,
+            "validation_macro_f1": 0.3773634453781513,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_11.pt",
+            "selected": true
+          },
+          {
+            "epoch": 12,
+            "validation_macro_f1": 0.31039915966386555,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_12.pt",
+            "selected": false
+          },
+          {
+            "epoch": 13,
+            "validation_macro_f1": 0.4051470588235294,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_13.pt",
+            "selected": true
+          },
+          {
+            "epoch": 14,
+            "validation_macro_f1": 0.3757810816634346,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_14.pt",
+            "selected": false
+          },
+          {
+            "epoch": 15,
+            "validation_macro_f1": 0.26553030303030306,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_15.pt",
+            "selected": false
+          },
+          {
+            "epoch": 16,
+            "validation_macro_f1": 0.3014852472089314,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_16.pt",
+            "selected": false
+          },
+          {
+            "epoch": 17,
+            "validation_macro_f1": 0.34240196078431373,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_17.pt",
+            "selected": false
+          },
+          {
+            "epoch": 18,
+            "validation_macro_f1": 0.37003968253968256,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\wesad\\slip\\epoch_18.pt",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "pamap2": {
+      "classes": [
+        "LYING",
+        "SITTING",
+        "STANDING",
+        "WALKING",
+        "RUNNING",
+        "CYCLING",
+        "NORDIC_WALKING",
+        "WATCHING_TV",
+        "COMPUTER_WORK",
+        "CAR_DRIVING",
+        "ASCENDING_STAIRS",
+        "DESCENDING_STAIRS",
+        "VACUUM_CLEANING",
+        "IRONING",
+        "FOLDING_LAUNDRY",
+        "HOUSE_CLEANING",
+        "PLAYING_SOCCER",
+        "ROPE_JUMPING"
+      ],
+      "normwear": {
+        "accuracy": 0.21875,
+        "macro_f1": 0.10544532627865962,
+        "per_class": [
+          {
+            "class": "LYING",
+            "precision": 0.175,
+            "recall": 0.875,
+            "support": 8
+          },
+          {
+            "class": "SITTING",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 8
+          },
+          {
+            "class": "STANDING",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 8
+          },
+          {
+            "class": "WALKING",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 8
+          },
+          {
+            "class": "RUNNING",
+            "precision": 1.0,
+            "recall": 0.25,
+            "support": 8
+          },
+          {
+            "class": "CYCLING",
+            "precision": 0.3076923076923077,
+            "recall": 0.5,
+            "support": 8
+          },
+          {
+            "class": "NORDIC_WALKING",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 8
+          },
+          {
+            "class": "WATCHING_TV",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 0
+          },
+          {
+            "class": "COMPUTER_WORK",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 0
+          },
+          {
+            "class": "CAR_DRIVING",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 0
+          },
+          {
+            "class": "ASCENDING_STAIRS",
+            "precision": 0.3076923076923077,
+            "recall": 0.5,
+            "support": 8
+          },
+          {
+            "class": "DESCENDING_STAIRS",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 8
+          },
+          {
+            "class": "VACUUM_CLEANING",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 8
+          },
+          {
+            "class": "IRONING",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 8
+          },
+          {
+            "class": "FOLDING_LAUNDRY",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 0
+          },
+          {
+            "class": "HOUSE_CLEANING",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 0
+          },
+          {
+            "class": "PLAYING_SOCCER",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 0
+          },
+          {
+            "class": "ROPE_JUMPING",
+            "precision": 0.4,
+            "recall": 0.5,
+            "support": 8
+          }
+        ],
+        "confusion_matrix": [
+          [
+            7,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            2,
+            2,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            0,
+            1,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        ],
+        "test_ids_sha256": "7f7a8f9e51b1ad04657fda0c953475627e197f3fceeb5452b3912e884737a06b",
+        "test_sample_count": 96,
+        "train_validation_test_counts": {
+          "train": 214,
+          "validation": 48,
+          "test": 96
+        },
+        "selected_epoch": 1,
+        "probe_training_seconds": 0.08044210000662133,
+        "history": [
+          {
+            "epoch": 1,
+            "validation_macro_f1": 0.13147941698666335,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\pamap2\\normwear\\epoch_01.pt",
+            "selected": true
+          },
+          {
+            "epoch": 2,
+            "validation_macro_f1": 0.09999999999999999,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\pamap2\\normwear\\epoch_02.pt",
+            "selected": false
+          },
+          {
+            "epoch": 3,
+            "validation_macro_f1": 0.10931372549019606,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\pamap2\\normwear\\epoch_03.pt",
+            "selected": false
+          },
+          {
+            "epoch": 4,
+            "validation_macro_f1": 0.10796055796055797,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\pamap2\\normwear\\epoch_04.pt",
+            "selected": false
+          },
+          {
+            "epoch": 5,
+            "validation_macro_f1": 0.09657009657009658,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\pamap2\\normwear\\epoch_05.pt",
+            "selected": false
+          },
+          {
+            "epoch": 6,
+            "validation_macro_f1": 0.05753968253968254,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\pamap2\\normwear\\epoch_06.pt",
+            "selected": false
+          }
+        ]
+      },
+      "slip": {
+        "accuracy": 0.2604166666666667,
+        "macro_f1": 0.16916020774716425,
+        "per_class": [
+          {
+            "class": "LYING",
+            "precision": 0.25,
+            "recall": 0.25,
+            "support": 8
+          },
+          {
+            "class": "SITTING",
+            "precision": 0.23076923076923078,
+            "recall": 0.375,
+            "support": 8
+          },
+          {
+            "class": "STANDING",
+            "precision": 0.14285714285714285,
+            "recall": 0.125,
+            "support": 8
+          },
+          {
+            "class": "WALKING",
+            "precision": 0.25,
+            "recall": 0.5,
+            "support": 8
+          },
+          {
+            "class": "RUNNING",
+            "precision": 0.4,
+            "recall": 0.25,
+            "support": 8
+          },
+          {
+            "class": "CYCLING",
+            "precision": 0.8,
+            "recall": 0.5,
+            "support": 8
+          },
+          {
+            "class": "NORDIC_WALKING",
+            "precision": 0.7142857142857143,
+            "recall": 0.625,
+            "support": 8
+          },
+          {
+            "class": "WATCHING_TV",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 0
+          },
+          {
+            "class": "COMPUTER_WORK",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 0
+          },
+          {
+            "class": "CAR_DRIVING",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 0
+          },
+          {
+            "class": "ASCENDING_STAIRS",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 8
+          },
+          {
+            "class": "DESCENDING_STAIRS",
+            "precision": 0.13333333333333333,
+            "recall": 0.25,
+            "support": 8
+          },
+          {
+            "class": "VACUUM_CLEANING",
+            "precision": 0.2,
+            "recall": 0.125,
+            "support": 8
+          },
+          {
+            "class": "IRONING",
+            "precision": 0.125,
+            "recall": 0.125,
+            "support": 8
+          },
+          {
+            "class": "FOLDING_LAUNDRY",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 0
+          },
+          {
+            "class": "HOUSE_CLEANING",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 0
+          },
+          {
+            "class": "PLAYING_SOCCER",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 0
+          },
+          {
+            "class": "ROPE_JUMPING",
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 8
+          }
+        ],
+        "confusion_matrix": [
+          [
+            2,
+            2,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            3,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            3,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "test_ids_sha256": "7f7a8f9e51b1ad04657fda0c953475627e197f3fceeb5452b3912e884737a06b",
+        "test_sample_count": 96,
+        "train_validation_test_counts": {
+          "train": 214,
+          "validation": 48,
+          "test": 96
+        },
+        "selected_epoch": 2,
+        "probe_training_seconds": 0.09603749999951106,
+        "history": [
+          {
+            "epoch": 1,
+            "validation_macro_f1": 0.17676366843033509,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\pamap2\\slip\\epoch_01.pt",
+            "selected": true
+          },
+          {
+            "epoch": 2,
+            "validation_macro_f1": 0.18067426400759734,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\pamap2\\slip\\epoch_02.pt",
+            "selected": true
+          },
+          {
+            "epoch": 3,
+            "validation_macro_f1": 0.17019400352733688,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\pamap2\\slip\\epoch_03.pt",
+            "selected": false
+          },
+          {
+            "epoch": 4,
+            "validation_macro_f1": 0.15801235801235802,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\pamap2\\slip\\epoch_04.pt",
+            "selected": false
+          },
+          {
+            "epoch": 5,
+            "validation_macro_f1": 0.14888414055080723,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\pamap2\\slip\\epoch_05.pt",
+            "selected": false
+          },
+          {
+            "epoch": 6,
+            "validation_macro_f1": 0.1566137566137566,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\pamap2\\slip\\epoch_06.pt",
+            "selected": false
+          },
+          {
+            "epoch": 7,
+            "validation_macro_f1": 0.14355582688916024,
+            "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\probe_checkpoints\\pamap2\\slip\\epoch_07.pt",
+            "selected": false
+          }
+        ]
+      }
+    }
+  },
+  "extraction_seconds": 0.01985630000126548,
+  "peak_gpu_allocated_bytes": 546318848,
+  "peak_gpu_reserved_bytes": 614465536,
+  "process_current_working_set_bytes": 1339453440,
+  "process_peak_working_set_bytes": 1339453440,
+  "initial_process_rss_bytes": 1339346944,
+  "first_pass_extraction_seconds": 181.625599,
+  "first_pass_peak_gpu_allocated_bytes": 598405632,
+  "first_pass_peak_gpu_reserved_bytes": 673185792,
+  "sampled_in_run_max_working_set_bytes": 2280771584,
+  "initial_cache_hit_rerun_seconds": 0.01985630000126548
+}

@@ -1,0 +1,589 @@
+{
+  "cache_root": "D:\\web projects\\wearable\\cache\\slip_emb",
+  "bidsleep_subset": {
+    "participants": {
+      "Bidslab55": {
+        "split": "train",
+        "nights": 4,
+        "epochs": 3280,
+        "labeled_stage_counts": {
+          "WAKE": 314,
+          "N1": 193,
+          "N2": 1261,
+          "N3": 513,
+          "REM": 904
+        },
+        "missing_accelerometer_epochs": 4,
+        "missing_hr_epochs": 52,
+        "quality": {
+          "accel_samples": 5774207,
+          "accel_valid": 17322621,
+          "accel_dropped": 0,
+          "accel_nonfinite": 0,
+          "accel_nonmonotonic_intervals": 0,
+          "hr_samples": 19199,
+          "hr_valid": 19199,
+          "hr_dropped": 0,
+          "hr_nonfinite": 0,
+          "hr_nonmonotonic_intervals": 0
+        },
+        "accelerometer_median_effective_hz": 61.54428876935418,
+        "heart_rate_median_effective_hz": 0.20833333333333334
+      },
+      "Bidslab06": {
+        "split": "train",
+        "nights": 4,
+        "epochs": 3317,
+        "labeled_stage_counts": {
+          "WAKE": 335,
+          "N1": 284,
+          "N2": 1339,
+          "N3": 485,
+          "REM": 874
+        },
+        "missing_accelerometer_epochs": 0,
+        "missing_hr_epochs": 0,
+        "quality": {
+          "accel_samples": 4967998,
+          "accel_valid": 14903994,
+          "accel_dropped": 0,
+          "accel_nonfinite": 0,
+          "accel_nonmonotonic_intervals": 0,
+          "hr_samples": 25016,
+          "hr_valid": 25016,
+          "hr_dropped": 0,
+          "hr_nonfinite": 0,
+          "hr_nonmonotonic_intervals": 0
+        },
+        "accelerometer_median_effective_hz": 50.15257520468687,
+        "heart_rate_median_effective_hz": 0.2222222222222222
+      },
+      "Bidslab18": {
+        "split": "train",
+        "nights": 6,
+        "epochs": 4793,
+        "labeled_stage_counts": {
+          "WAKE": 541,
+          "N1": 263,
+          "N2": 1616,
+          "N3": 862,
+          "REM": 1382
+        },
+        "missing_accelerometer_epochs": 317,
+        "missing_hr_epochs": 325,
+        "quality": {
+          "accel_samples": 6717465,
+          "accel_valid": 20152395,
+          "accel_dropped": 0,
+          "accel_nonfinite": 0,
+          "accel_nonmonotonic_intervals": 0,
+          "hr_samples": 26497,
+          "hr_valid": 26497,
+          "hr_dropped": 0,
+          "hr_nonfinite": 0,
+          "hr_nonmonotonic_intervals": 0
+        },
+        "accelerometer_median_effective_hz": 49.946135719574585,
+        "heart_rate_median_effective_hz": 0.20833333333333334
+      },
+      "Bidslab13": {
+        "split": "train",
+        "nights": 7,
+        "epochs": 6392,
+        "labeled_stage_counts": {
+          "WAKE": 820,
+          "N1": 361,
+          "N2": 2526,
+          "N3": 1283,
+          "REM": 1402
+        },
+        "missing_accelerometer_epochs": 66,
+        "missing_hr_epochs": 100,
+        "quality": {
+          "accel_samples": 9482905,
+          "accel_valid": 28448715,
+          "accel_dropped": 0,
+          "accel_nonfinite": 0,
+          "accel_nonmonotonic_intervals": 0,
+          "hr_samples": 37726,
+          "hr_valid": 37726,
+          "hr_dropped": 0,
+          "hr_nonfinite": 0,
+          "hr_nonmonotonic_intervals": 0
+        },
+        "accelerometer_median_effective_hz": 50.01173942230045,
+        "heart_rate_median_effective_hz": 0.21428571428571427
+      },
+      "Bidslab30": {
+        "split": "train",
+        "nights": 7,
+        "epochs": 6060,
+        "labeled_stage_counts": {
+          "WAKE": 589,
+          "N1": 505,
+          "N2": 2167,
+          "N3": 968,
+          "REM": 1782
+        },
+        "missing_accelerometer_epochs": 62,
+        "missing_hr_epochs": 26,
+        "quality": {
+          "accel_samples": 9003686,
+          "accel_valid": 27011058,
+          "accel_dropped": 0,
+          "accel_nonfinite": 0,
+          "accel_nonmonotonic_intervals": 0,
+          "hr_samples": 35747,
+          "hr_valid": 35747,
+          "hr_dropped": 0,
+          "hr_nonfinite": 0,
+          "hr_nonmonotonic_intervals": 0
+        },
+        "accelerometer_median_effective_hz": 50.13751205089129,
+        "heart_rate_median_effective_hz": 0.20833333333333334
+      },
+      "Bidslab11": {
+        "split": "validation",
+        "nights": 5,
+        "epochs": 4926,
+        "labeled_stage_counts": {
+          "WAKE": 447,
+          "N1": 498,
+          "N2": 1889,
+          "N3": 826,
+          "REM": 1201
+        },
+        "missing_accelerometer_epochs": 8,
+        "missing_hr_epochs": 1,
+        "quality": {
+          "accel_samples": 7440310,
+          "accel_valid": 22320930,
+          "accel_dropped": 0,
+          "accel_nonfinite": 0,
+          "accel_nonmonotonic_intervals": 0,
+          "hr_samples": 29490,
+          "hr_valid": 29490,
+          "hr_dropped": 0,
+          "hr_nonfinite": 0,
+          "hr_nonmonotonic_intervals": 0
+        },
+        "accelerometer_median_effective_hz": 61.69593311186613,
+        "heart_rate_median_effective_hz": 0.20833333333333334
+      },
+      "Bidslab14": {
+        "split": "validation",
+        "nights": 7,
+        "epochs": 6205,
+        "labeled_stage_counts": {
+          "WAKE": 663,
+          "N1": 479,
+          "N2": 2158,
+          "N3": 1291,
+          "REM": 1614
+        },
+        "missing_accelerometer_epochs": 251,
+        "missing_hr_epochs": 249,
+        "quality": {
+          "accel_samples": 8900421,
+          "accel_valid": 26701263,
+          "accel_dropped": 0,
+          "accel_nonfinite": 0,
+          "accel_nonmonotonic_intervals": 0,
+          "hr_samples": 33770,
+          "hr_valid": 33770,
+          "hr_dropped": 0,
+          "hr_nonfinite": 0,
+          "hr_nonmonotonic_intervals": 0
+        },
+        "accelerometer_median_effective_hz": 49.89150183532314,
+        "heart_rate_median_effective_hz": 0.20689655172413793
+      },
+      "Bidslab07": {
+        "split": "test",
+        "nights": 7,
+        "epochs": 6155,
+        "labeled_stage_counts": {
+          "WAKE": 642,
+          "N1": 568,
+          "N2": 2335,
+          "N3": 1134,
+          "REM": 1472
+        },
+        "missing_accelerometer_epochs": 2,
+        "missing_hr_epochs": 7,
+        "quality": {
+          "accel_samples": 9503778,
+          "accel_valid": 28511334,
+          "accel_dropped": 0,
+          "accel_nonfinite": 0,
+          "accel_nonmonotonic_intervals": 0,
+          "hr_samples": 36793,
+          "hr_valid": 36793,
+          "hr_dropped": 0,
+          "hr_nonfinite": 0,
+          "hr_nonmonotonic_intervals": 0
+        },
+        "accelerometer_median_effective_hz": 50.154018522372574,
+        "heart_rate_median_effective_hz": 0.20833333333333334
+      },
+      "Bidslab56": {
+        "split": "test",
+        "nights": 5,
+        "epochs": 4049,
+        "labeled_stage_counts": {
+          "WAKE": 583,
+          "N1": 314,
+          "N2": 1367,
+          "N3": 768,
+          "REM": 1005
+        },
+        "missing_accelerometer_epochs": 164,
+        "missing_hr_epochs": 1,
+        "quality": {
+          "accel_samples": 6856958,
+          "accel_valid": 20570874,
+          "accel_dropped": 0,
+          "accel_nonfinite": 0,
+          "accel_nonmonotonic_intervals": 0,
+          "hr_samples": 24241,
+          "hr_valid": 24241,
+          "hr_dropped": 0,
+          "hr_nonfinite": 0,
+          "hr_nonmonotonic_intervals": 0
+        },
+        "accelerometer_median_effective_hz": 61.47051889923278,
+        "heart_rate_median_effective_hz": 0.20833333333333334
+      },
+      "Bidslab50": {
+        "split": "train",
+        "nights": 4,
+        "epochs": 3474,
+        "labeled_stage_counts": {
+          "WAKE": 672,
+          "N1": 210,
+          "N2": 1039,
+          "N3": 672,
+          "REM": 765
+        },
+        "missing_accelerometer_epochs": 8,
+        "missing_hr_epochs": 4,
+        "quality": {
+          "accel_samples": 5208649,
+          "accel_valid": 15625947,
+          "accel_dropped": 0,
+          "accel_nonfinite": 0,
+          "accel_nonmonotonic_intervals": 0,
+          "hr_samples": 20764,
+          "hr_valid": 20764,
+          "hr_dropped": 0,
+          "hr_nonfinite": 0,
+          "hr_nonmonotonic_intervals": 0
+        },
+        "accelerometer_median_effective_hz": 50.139444701146445,
+        "heart_rate_median_effective_hz": 0.20833333333333334
+      }
+    },
+    "splits": {
+      "train": [
+        "Bidslab06",
+        "Bidslab13",
+        "Bidslab18",
+        "Bidslab30",
+        "Bidslab50",
+        "Bidslab55"
+      ],
+      "validation": [
+        "Bidslab11",
+        "Bidslab14"
+      ],
+      "test": [
+        "Bidslab07",
+        "Bidslab56"
+      ]
+    }
+  },
+  "datasets": {
+    "uci_har": {
+      "train": {
+        "participants": [
+          "sub_01",
+          "sub_02",
+          "sub_03",
+          "sub_04",
+          "sub_05",
+          "sub_08",
+          "sub_11",
+          "sub_12",
+          "sub_14",
+          "sub_15",
+          "sub_19",
+          "sub_20",
+          "sub_21",
+          "sub_22",
+          "sub_23",
+          "sub_25",
+          "sub_26",
+          "sub_27",
+          "sub_29"
+        ],
+        "shards": 60,
+        "windows": 6513,
+        "valid_windows": 6513,
+        "label_counts": {
+          "0": 1101,
+          "2": 873,
+          "3": 1129,
+          "4": 1214,
+          "5": 1237,
+          "1": 959
+        },
+        "valid_hr_count": 0,
+        "invalid_hr_count": 0
+      },
+      "validation": {
+        "participants": [
+          "sub_06",
+          "sub_07",
+          "sub_13",
+          "sub_17",
+          "sub_30"
+        ],
+        "shards": 15,
+        "windows": 1711,
+        "valid_windows": 1711,
+        "label_counts": {
+          "0": 297,
+          "2": 250,
+          "3": 278,
+          "4": 304,
+          "5": 312,
+          "1": 270
+        },
+        "valid_hr_count": 0,
+        "invalid_hr_count": 0
+      },
+      "test": {
+        "participants": [
+          "sub_09",
+          "sub_10",
+          "sub_16",
+          "sub_18",
+          "sub_24",
+          "sub_28"
+        ],
+        "shards": 18,
+        "windows": -1,
+        "note": "test shard contents intentionally unopened before checkpoint selection"
+      }
+    },
+    "pamap2": {
+      "train": {
+        "participants": [
+          "subject101",
+          "subject103",
+          "subject104",
+          "subject106",
+          "subject107",
+          "subject109"
+        ],
+        "shards": 93,
+        "windows": 11546,
+        "valid_windows": 11546,
+        "label_counts": {
+          "0": 1222,
+          "1": 1135,
+          "2": 1172,
+          "13": 1445,
+          "12": 1069,
+          "10": 754,
+          "11": 688,
+          "3": 1436,
+          "6": 1041,
+          "5": 903,
+          "4": 481,
+          "17": 200
+        },
+        "valid_hr_count": 0,
+        "invalid_hr_count": 0
+      },
+      "validation": {
+        "participants": [
+          "subject105"
+        ],
+        "shards": 22,
+        "windows": 2744,
+        "valid_windows": 2744,
+        "label_counts": {
+          "0": 239,
+          "1": 269,
+          "2": 222,
+          "13": 331,
+          "12": 247,
+          "10": 145,
+          "11": 130,
+          "3": 323,
+          "6": 264,
+          "5": 248,
+          "4": 249,
+          "17": 77
+        },
+        "valid_hr_count": 0,
+        "invalid_hr_count": 0
+      },
+      "test": {
+        "participants": [
+          "subject102",
+          "subject108"
+        ],
+        "shards": 42,
+        "windows": -1,
+        "note": "test shard contents intentionally unopened before checkpoint selection"
+      }
+    },
+    "bidsleep": {
+      "train": {
+        "participants": [
+          "Bidslab06",
+          "Bidslab13",
+          "Bidslab18",
+          "Bidslab30",
+          "Bidslab50",
+          "Bidslab55"
+        ],
+        "shards": 216,
+        "windows": 27316,
+        "valid_windows": 26909,
+        "label_counts": {
+          "0": 3271,
+          "1": 1816,
+          "2": 9948,
+          "3": 4783,
+          "4": 7109
+        },
+        "valid_hr_count": 0,
+        "invalid_hr_count": 0
+      },
+      "validation": {
+        "participants": [
+          "Bidslab11",
+          "Bidslab14"
+        ],
+        "shards": 88,
+        "windows": 11131,
+        "valid_windows": 10887,
+        "label_counts": {
+          "0": 1110,
+          "1": 977,
+          "3": 2117,
+          "2": 4047,
+          "4": 2815
+        },
+        "valid_hr_count": 0,
+        "invalid_hr_count": 0
+      },
+      "test": {
+        "participants": [
+          "Bidslab07",
+          "Bidslab56"
+        ],
+        "shards": 81,
+        "windows": -1,
+        "note": "test shard contents intentionally unopened before checkpoint selection"
+      }
+    },
+    "ppg_dalia": {
+      "train": {
+        "participants": [
+          "S10",
+          "S11",
+          "S12",
+          "S13",
+          "S14",
+          "S15",
+          "S3",
+          "S5",
+          "S7",
+          "S8"
+        ],
+        "shards": 352,
+        "windows": 44524,
+        "valid_windows": 44524,
+        "label_counts": {},
+        "valid_hr_count": 44524,
+        "invalid_hr_count": 0,
+        "hr_train_mean_bpm": 90.17094230137792,
+        "hr_train_std_bpm": 23.38857902809899
+      },
+      "validation": {
+        "participants": [
+          "S2",
+          "S9"
+        ],
+        "shards": 67,
+        "windows": 8376,
+        "valid_windows": 8376,
+        "label_counts": {},
+        "valid_hr_count": 8376,
+        "invalid_hr_count": 0,
+        "hr_train_mean_bpm": 84.92541334849943,
+        "hr_train_std_bpm": 17.359057169842348
+      },
+      "test": {
+        "participants": [
+          "S1",
+          "S4",
+          "S6"
+        ],
+        "shards": 93,
+        "windows": -1,
+        "note": "test shard contents intentionally unopened before checkpoint selection"
+      }
+    },
+    "wesad": {
+      "train": {
+        "participants": [
+          "S11",
+          "S13",
+          "S14",
+          "S15",
+          "S16",
+          "S17",
+          "S3",
+          "S5",
+          "S7",
+          "S8"
+        ],
+        "shards": 446,
+        "windows": 56566,
+        "valid_windows": 56566,
+        "label_counts": {},
+        "valid_hr_count": 0,
+        "invalid_hr_count": 0,
+        "affect_label_source": "not stored in cache; attach from existing adapter by exact window_id; WESAD-derived HR supervision excluded"
+      },
+      "validation": {
+        "participants": [
+          "S2",
+          "S9"
+        ],
+        "shards": 89,
+        "windows": 11300,
+        "valid_windows": 11300,
+        "label_counts": {},
+        "valid_hr_count": 0,
+        "invalid_hr_count": 0,
+        "affect_label_source": "not stored in cache; attach from existing adapter by exact window_id; WESAD-derived HR supervision excluded"
+      },
+      "test": {
+        "participants": [
+          "S10",
+          "S4",
+          "S6"
+        ],
+        "shards": 150,
+        "windows": -1,
+        "note": "test shard contents intentionally unopened before checkpoint selection"
+      }
+    }
+  }
+}

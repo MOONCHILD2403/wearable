@@ -1,0 +1,89 @@
+{
+  "count": 10,
+  "held_out_test_only": true,
+  "sample_ids": [
+    "uci_har_sub_28_w00142",
+    "uci_har_sub_10_w00273",
+    "uci_har_sub_10_w00254",
+    "uci_har_sub_18_w00050",
+    "uci_har_sub_24_w00021",
+    "uci_har_sub_16_w00084",
+    "pamap2_subject102_w01838",
+    "bidsleep_Bidslab07_n2_e0382",
+    "ppg_dalia_S1_w00281",
+    "uci_har_sub_09_w00000"
+  ],
+  "sample_id_sha256": "1e4a2ba4df74e679787d9ce1e2cc2821128dda5caeea1ded28be1e5d26a41c68",
+  "vectors": [
+    {
+      "task": "uci_har",
+      "label": "WALKING",
+      "y": 0,
+      "id": "uci_har_sub_28_w00142",
+      "valid_fraction": 0.592968761920929
+    },
+    {
+      "task": "uci_har",
+      "label": "WALKING_UPSTAIRS",
+      "y": 1,
+      "id": "uci_har_sub_10_w00273",
+      "valid_fraction": 0.592968761920929
+    },
+    {
+      "task": "uci_har",
+      "label": "WALKING_DOWNSTAIRS",
+      "y": 2,
+      "id": "uci_har_sub_10_w00254",
+      "valid_fraction": 0.592968761920929
+    },
+    {
+      "task": "uci_har",
+      "label": "SITTING",
+      "y": 3,
+      "id": "uci_har_sub_18_w00050",
+      "valid_fraction": 0.592968761920929
+    },
+    {
+      "task": "uci_har",
+      "label": "STANDING",
+      "y": 4,
+      "id": "uci_har_sub_24_w00021",
+      "valid_fraction": 0.592968761920929
+    },
+    {
+      "task": "uci_har",
+      "label": "LAYING",
+      "y": 5,
+      "id": "uci_har_sub_16_w00084",
+      "valid_fraction": 0.592968761920929
+    },
+    {
+      "task": "pamap2",
+      "label": "WALKING",
+      "y": 3,
+      "id": "pamap2_subject102_w01838",
+      "valid_fraction": 0.5859375
+    },
+    {
+      "task": "sleep",
+      "label": "N2",
+      "y": 2,
+      "id": "bidsleep_Bidslab07_n2_e0382",
+      "valid_fraction": 0.38671875
+    },
+    {
+      "task": "heart_rate",
+      "label": "HR",
+      "y": -1,
+      "id": "ppg_dalia_S1_w00281",
+      "valid_fraction": 0.592578113079071
+    },
+    {
+      "task": "missing_mask",
+      "label": "lowest_valid_fraction",
+      "y": 4,
+      "id": "uci_har_sub_09_w00000",
+      "valid_fraction": 0.592968761920929
+    }
+  ]
+}

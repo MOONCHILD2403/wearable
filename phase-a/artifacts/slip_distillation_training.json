@@ -1,0 +1,275 @@
+{
+  "seed": 2026,
+  "device": "cpu",
+  "torch_version": "2.11.0+cpu",
+  "started_utc": "2026-12-08T16:52:11Z",
+  "variants": [
+    {
+      "name": "supervised",
+      "distilled": false,
+      "epochs": 8,
+      "batch_size": 128,
+      "training_seconds": 606.7634964000026,
+      "peak_working_set_bytes": 694599680,
+      "parameter_count": 139774,
+      "checkpoint": "D:\\web projects\\wearable\\phase-a\\student\\checkpoints\\slip_multitask_supervised.pt",
+      "checkpoint_size_bytes": 567242,
+      "history": [
+        {
+          "epoch": 1,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 5.690229223906668,
+            "distillation_loss": 0.0,
+            "loss": 5.690229223906668
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.7025290015670986,
+            "distillation_loss": 0.0,
+            "loss": 2.7025290015670986
+          }
+        },
+        {
+          "epoch": 2,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 3.9790338863775823,
+            "distillation_loss": 0.0,
+            "loss": 3.9790338863775823
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.446242590449632,
+            "distillation_loss": 0.0,
+            "loss": 2.446242590449632
+          }
+        },
+        {
+          "epoch": 3,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 3.87374696671043,
+            "distillation_loss": 0.0,
+            "loss": 3.87374696671043
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.290820022897115,
+            "distillation_loss": 0.0,
+            "loss": 2.290820022897115
+          }
+        },
+        {
+          "epoch": 4,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 3.806991471764815,
+            "distillation_loss": 0.0,
+            "loss": 3.806991471764815
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.480562229951223,
+            "distillation_loss": 0.0,
+            "loss": 2.480562229951223
+          }
+        },
+        {
+          "epoch": 5,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 3.7493862793361328,
+            "distillation_loss": 0.0,
+            "loss": 3.7493862793361328
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.699025655076617,
+            "distillation_loss": 0.0,
+            "loss": 2.699025655076617
+          }
+        },
+        {
+          "epoch": 6,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 3.341671553400988,
+            "distillation_loss": 0.0,
+            "loss": 3.341671553400988
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.148269066498393,
+            "distillation_loss": 0.0,
+            "loss": 2.148269066498393
+          }
+        },
+        {
+          "epoch": 7,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 2.730690506992944,
+            "distillation_loss": 0.0,
+            "loss": 2.730690506992944
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.290287663066198,
+            "distillation_loss": 0.0,
+            "loss": 2.290287663066198
+          }
+        },
+        {
+          "epoch": 8,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 2.57378907613141,
+            "distillation_loss": 0.0,
+            "loss": 2.57378907613141
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.174980941864233,
+            "distillation_loss": 0.0,
+            "loss": 2.174980941864233
+          }
+        }
+      ]
+    },
+    {
+      "name": "distilled",
+      "distilled": true,
+      "epochs": 8,
+      "batch_size": 128,
+      "training_seconds": 540.7365119000024,
+      "peak_working_set_bytes": 710082560,
+      "parameter_count": 139774,
+      "checkpoint": "D:\\web projects\\wearable\\phase-a\\student\\checkpoints\\slip_multitask_distilled.pt",
+      "checkpoint_size_bytes": 567215,
+      "history": [
+        {
+          "epoch": 1,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 5.62170185328954,
+            "distillation_loss": 0.3081482601787333,
+            "loss": 5.77577597624912
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.507348690714155,
+            "distillation_loss": 0.2979562530027969,
+            "loss": 2.6563268166390204
+          }
+        },
+        {
+          "epoch": 2,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 3.8841817579262288,
+            "distillation_loss": 0.24939583646269833,
+            "loss": 4.008879681527169
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.3590043530104654,
+            "distillation_loss": 0.2245071026540938,
+            "loss": 2.471257904204466
+          }
+        },
+        {
+          "epoch": 3,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 3.7795194377645207,
+            "distillation_loss": 0.2363604657931903,
+            "loss": 3.897699674499634
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.367715251469423,
+            "distillation_loss": 0.20741192892282492,
+            "loss": 2.4714212210641966
+          }
+        },
+        {
+          "epoch": 4,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 3.3458190870083286,
+            "distillation_loss": 0.2162219660283396,
+            "loss": 3.453930065966679
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.639712529049979,
+            "distillation_loss": 0.19921775894712598,
+            "loss": 2.739321409990745
+          }
+        },
+        {
+          "epoch": 5,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 2.999670831821284,
+            "distillation_loss": 0.20979047821155083,
+            "loss": 3.104566066025679
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.340121498834046,
+            "distillation_loss": 0.19572646701560606,
+            "loss": 2.437984736488452
+          }
+        },
+        {
+          "epoch": 6,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 2.836589958246161,
+            "distillation_loss": 0.20637711153480176,
+            "loss": 2.93977850638126
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.2376204444065926,
+            "distillation_loss": 0.1929456623093713,
+            "loss": 2.3340932777269727
+          }
+        },
+        {
+          "epoch": 7,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 2.6989871131181125,
+            "distillation_loss": 0.20521896190439745,
+            "loss": 2.801596593621686
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.319500251658379,
+            "distillation_loss": 0.19225969987492714,
+            "loss": 2.4156300915878206
+          }
+        },
+        {
+          "epoch": 8,
+          "train": {
+            "batches": 2009,
+            "supervised_loss": 2.6079012256184284,
+            "distillation_loss": 0.2022273847267714,
+            "loss": 2.7090149123857663
+          },
+          "validation": {
+            "batches": 504,
+            "supervised_loss": 2.1500203212102256,
+            "distillation_loss": 0.19263565667446644,
+            "loss": 2.246338152400558
+          }
+        }
+      ]
+    }
+  ],
+  "finished_utc": "2026-12-08T17:11:21Z"
+}

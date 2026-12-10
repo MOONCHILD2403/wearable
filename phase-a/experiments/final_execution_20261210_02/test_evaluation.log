@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\web projects\wearable\phase-a\experiments\final_execution_20261210_02\evaluate_selected.py", line 66, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "D:\web projects\wearable\phase-a\experiments\final_execution_20261210_02\evaluate_selected.py", line 65, in main
+    print(json.dumps({k:{t:{m:v.get(m) for m in ("samples","accuracy","macro_f1","mae","rmse")} for t,v in out[k].items()} for k in ("test_metrics","existing_slip_multitask_same_test_windows")},indent=2))
+                              ^^^^^
+AttributeError: 'float' object has no attribute 'get'

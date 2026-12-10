@@ -1,0 +1,1 @@
+{"run": "{\"predictions\": 1, \"selected_variant\": \"A_supervised\", \"output\": \"C:\\\\Users\\\\hp\\\\AppData\\\\Local\\\\Temp\\\\student1-infer-rklqm0lq\\\\out.json\"}", "sample_id": "uci_har_sub_09_w00000", "heads": ["activity_pamap", "activity_uci", "sleep", "wesad"], "hr_bpm": 53.106285095214844, "quality_channels": 10}

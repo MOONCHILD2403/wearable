@@ -1,0 +1,17 @@
+{
+  "teacher": "sleep",
+  "tasks": [
+    "sleep"
+  ],
+  "seed": 20261212,
+  "batch_size": 64,
+  "steps_per_task_per_epoch": 64,
+  "max_epochs": 20,
+  "patience": 4,
+  "input_shape": [
+    10,
+    256
+  ],
+  "split_policy": "existing participant manifests; BIDSleep 6/2/2 subset",
+  "initialization": "random"
+}

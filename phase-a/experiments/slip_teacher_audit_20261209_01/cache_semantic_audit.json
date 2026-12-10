@@ -1,0 +1,72 @@
+{
+  "shards_checked": 3173,
+  "windows_checked": 399716,
+  "finite_embeddings": true,
+  "metadata_aligned": true,
+  "labels_in_range": true,
+  "quality_masks_present": true,
+  "sample_ids_unique_within_dataset": true,
+  "errors": [],
+  "datasets": {
+    "bidsleep": {
+      "shards": 1726,
+      "windows": 218277,
+      "active_labels": 0,
+      "valid_sleep_targets": 215914,
+      "valid_hr_targets": 0,
+      "participants_by_split": {
+        "test": 9,
+        "train": 30,
+        "validation": 8
+      }
+    },
+    "pamap2": {
+      "shards": 157,
+      "windows": 19590,
+      "active_labels": 19590,
+      "valid_sleep_targets": 0,
+      "valid_hr_targets": 0,
+      "participants_by_split": {
+        "test": 2,
+        "train": 6,
+        "validation": 1
+      }
+    },
+    "ppg_dalia": {
+      "shards": 512,
+      "windows": 64697,
+      "active_labels": 0,
+      "valid_sleep_targets": 0,
+      "valid_hr_targets": 64697,
+      "participants_by_split": {
+        "test": 3,
+        "train": 10,
+        "validation": 2
+      }
+    },
+    "uci_har": {
+      "shards": 93,
+      "windows": 10299,
+      "active_labels": 10299,
+      "valid_sleep_targets": 0,
+      "valid_hr_targets": 0,
+      "participants_by_split": {
+        "test": 6,
+        "train": 19,
+        "validation": 5
+      }
+    },
+    "wesad": {
+      "shards": 685,
+      "windows": 86853,
+      "active_labels": 0,
+      "valid_sleep_targets": 0,
+      "valid_hr_targets": 0,
+      "participants_by_split": {
+        "test": 3,
+        "train": 10,
+        "validation": 2
+      }
+    }
+  }
+}

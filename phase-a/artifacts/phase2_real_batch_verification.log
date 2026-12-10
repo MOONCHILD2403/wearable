@@ -1,0 +1,98 @@
+{
+  "patch_size": 32,
+  "preprocessing_version": "aligned10x256-validmask-v1",
+  "device": "cpu",
+  "torch_version": "2.11.0+cpu",
+  "datasets": {
+    "uci_har": {
+      "participant_id": "sub_01",
+      "split": "train",
+      "windows": 8,
+      "input_shape": [
+        8,
+        10,
+        256
+      ],
+      "valid_sample_values": 12144,
+      "embedding_shape": [
+        8,
+        640
+      ],
+      "embedding_finite": true,
+      "sleep_targets": 0,
+      "hr_targets": 0
+    },
+    "pamap2": {
+      "participant_id": "subject101",
+      "split": "train",
+      "windows": 8,
+      "input_shape": [
+        8,
+        10,
+        256
+      ],
+      "valid_sample_values": 12240,
+      "embedding_shape": [
+        8,
+        640
+      ],
+      "embedding_finite": true,
+      "sleep_targets": 0,
+      "hr_targets": 0
+    },
+    "wesad": {
+      "participant_id": "S11",
+      "split": "train",
+      "windows": 8,
+      "input_shape": [
+        8,
+        10,
+        256
+      ],
+      "valid_sample_values": 11664,
+      "embedding_shape": [
+        8,
+        640
+      ],
+      "embedding_finite": true,
+      "sleep_targets": 0,
+      "hr_targets": 0
+    },
+    "ppg_dalia": {
+      "participant_id": "S10",
+      "split": "train",
+      "windows": 8,
+      "input_shape": [
+        8,
+        10,
+        256
+      ],
+      "valid_sample_values": 12136,
+      "embedding_shape": [
+        8,
+        640
+      ],
+      "embedding_finite": true,
+      "sleep_targets": 0,
+      "hr_targets": 8
+    },
+    "bidsleep": {
+      "participant_id": "Bidslab00",
+      "split": "train",
+      "windows": 8,
+      "input_shape": [
+        8,
+        10,
+        256
+      ],
+      "valid_sample_values": 7367,
+      "embedding_shape": [
+        8,
+        640
+      ],
+      "embedding_finite": true,
+      "sleep_targets": 8,
+      "hr_targets": 0
+    }
+  }
+}

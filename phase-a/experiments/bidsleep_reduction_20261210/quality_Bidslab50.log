@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "participants": 1,
+  "windows": 3474,
+  "per_split_label_counts": {
+    "train": {
+      "WAKE": 672,
+      "N1": 210,
+      "N2": 1039,
+      "N3": 672,
+      "REM": 765
+    }
+  },
+  "elapsed_seconds": 21.63743630000681,
+  "peak_working_set_bytes": 102682624,
+  "errors": []
+}

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "approved_manifest": "D:\\web projects\\wearable\\phase-a\\experiments\\bidsleep_reduction_20261210\\proposed_deletion_manifest.csv",
+  "deleted_path_count": 825,
+  "deleted_paths_sha256": "38052d3f1c4cc0e45abc42e3fd4bbc273e9570bc84798c7b14691ef15726af5e",
+  "failure": [],
+  "logical_bytes_removed": 23570516380,
+  "manifest_allocated_bytes_for_deleted_paths": 23570516380,
+  "volume_free_bytes_before": 4544585728,
+  "volume_free_bytes_after": 28115779584,
+  "observed_free_space_increase_bytes": 23571193856,
+  "elapsed_seconds": 0.3816064999991795,
+  "subset_root_preserved": true
+}

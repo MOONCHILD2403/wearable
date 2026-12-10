@@ -1,0 +1,1732 @@
+{
+  "config": {
+    "teacher": "wesad",
+    "tasks": [
+      "wesad"
+    ],
+    "seed": 20261218,
+    "batch_size": 64,
+    "steps_per_task_per_epoch": 64,
+    "max_epochs": 40,
+    "patience": 8,
+    "input_shape": [
+      10,
+      256
+    ],
+    "split_policy": "existing participant manifests; BIDSleep 6/2/2 subset",
+    "initialization": "random",
+    "architecture": {
+      "activity": "UCI HAR baseline-inspired Conv1D 16/32, max-pool, Conv1D 32; other domains dilated TCN; domain dropout"
+    },
+    "class_weight_power": {
+      "wesad": 1.0
+    },
+    "batch_sampler": "same participant-uniform policy; within-batch shard grouping; lazy cache capacity 256",
+    "scheduler": "ReduceLROnPlateau on validation selection score"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": {
+        "wesad": 1.2878974862396717
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.4373622647906425,
+          "macro_f1": 0.38698252884997886,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.717037037037037,
+              "recall": 0.20790378006872853,
+              "f1": 0.3223443223443223,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.6628216503992902,
+              "recall": 0.5909810126582279,
+              "f1": 0.6248431618569636,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.06994818652849741,
+              "recall": 0.07317073170731707,
+              "f1": 0.07152317880794702,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.3894736842105263,
+              "recall": 0.8253664754620778,
+              "f1": 0.5292194523906824,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              484,
+              143,
+              221,
+              1480
+            ],
+            [
+              66,
+              747,
+              357,
+              94
+            ],
+            [
+              69,
+              159,
+              54,
+              456
+            ],
+            [
+              56,
+              78,
+              140,
+              1295
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.38698252884997886
+      },
+      "best_score": 0.38698252884997886,
+      "best_epoch": 1,
+      "seconds": 6.2355474999931175,
+      "train_seconds": 5.1691740000096615,
+      "examples_per_second": 792,
+      "gpu_utilization_mean_pct": 9.666666666666666,
+      "gpu_utilization_samples": 12,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1798774784
+    },
+    {
+      "epoch": 2,
+      "train_loss": {
+        "wesad": 1.153191183693707
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.5439905068655705,
+          "macro_f1": 0.4539819548217393,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.6499678869621066,
+              "recall": 0.43470790378006874,
+              "f1": 0.520978120978121,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.6680642907058001,
+              "recall": 0.7563291139240507,
+              "f1": 0.7094619666048237,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.07894736842105263,
+              "recall": 0.012195121951219513,
+              "f1": 0.02112676056338028,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.4404719342152306,
+              "recall": 0.7852135117909497,
+              "f1": 0.5643609711406322,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1012,
+              159,
+              33,
+              1124
+            ],
+            [
+              215,
+              956,
+              60,
+              33
+            ],
+            [
+              166,
+              155,
+              9,
+              408
+            ],
+            [
+              164,
+              161,
+              12,
+              1232
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.4539819548217393
+      },
+      "best_score": 0.4539819548217393,
+      "best_epoch": 2,
+      "seconds": 6.940810699976282,
+      "train_seconds": 5.992612399975769,
+      "examples_per_second": 683,
+      "gpu_utilization_mean_pct": 28.166666666666668,
+      "gpu_utilization_samples": 12,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1802690560
+    },
+    {
+      "epoch": 3,
+      "train_loss": {
+        "wesad": 1.0926266079768538
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.554161722325818,
+          "macro_f1": 0.48957978355802934,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.7858166189111748,
+              "recall": 0.47121993127147765,
+              "f1": 0.5891514500537056,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.6992840095465394,
+              "recall": 0.6954113924050633,
+              "f1": 0.6973423244744149,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.165,
+              "recall": 0.08943089430894309,
+              "f1": 0.11599297012302284,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.4311314125087843,
+              "recall": 0.7820267686424475,
+              "f1": 0.555832389580974,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1097,
+              92,
+              98,
+              1041
+            ],
+            [
+              7,
+              879,
+              199,
+              179
+            ],
+            [
+              90,
+              183,
+              66,
+              399
+            ],
+            [
+              202,
+              103,
+              37,
+              1227
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.48957978355802934
+      },
+      "best_score": 0.48957978355802934,
+      "best_epoch": 3,
+      "seconds": 6.897964600007981,
+      "train_seconds": 5.821527799998876,
+      "examples_per_second": 703,
+      "gpu_utilization_mean_pct": 30.846153846153847,
+      "gpu_utilization_samples": 13,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1804279808
+    },
+    {
+      "epoch": 4,
+      "train_loss": {
+        "wesad": 1.0730648506432772
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.5111035768774369,
+          "macro_f1": 0.45275033489120226,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.8742857142857143,
+              "recall": 0.3286082474226804,
+              "f1": 0.47767717764595696,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.6508474576271186,
+              "recall": 0.759493670886076,
+              "f1": 0.7009857612267251,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.08409785932721713,
+              "recall": 0.07452574525745258,
+              "f1": 0.07902298850574713,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.4265975820379965,
+              "recall": 0.787125557680051,
+              "f1": 0.5533154121863799,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              765,
+              248,
+              199,
+              1116
+            ],
+            [
+              13,
+              960,
+              169,
+              122
+            ],
+            [
+              45,
+              216,
+              55,
+              422
+            ],
+            [
+              52,
+              51,
+              231,
+              1235
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.45275033489120226
+      },
+      "best_score": 0.48957978355802934,
+      "best_epoch": 3,
+      "seconds": 7.1277842999843415,
+      "train_seconds": 6.239069300005212,
+      "examples_per_second": 656,
+      "gpu_utilization_mean_pct": 27.166666666666668,
+      "gpu_utilization_samples": 12,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1804550144
+    },
+    {
+      "epoch": 5,
+      "train_loss": {
+        "wesad": 1.023506429977715
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.5244956772334294,
+          "macro_f1": 0.48833301378234406,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.7192575406032483,
+              "recall": 0.39948453608247425,
+              "f1": 0.5136702568351285,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.7837837837837838,
+              "recall": 0.6653481012658228,
+              "f1": 0.7197261446298675,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.11746680286006128,
+              "recall": 0.15582655826558264,
+              "f1": 0.13395457192778099,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.4729835552075176,
+              "recall": 0.769917144678139,
+              "f1": 0.5859810817365995,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              930,
+              78,
+              369,
+              951
+            ],
+            [
+              140,
+              841,
+              245,
+              38
+            ],
+            [
+              129,
+              137,
+              115,
+              357
+            ],
+            [
+              94,
+              17,
+              250,
+              1208
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.48833301378234406
+      },
+      "best_score": 0.48957978355802934,
+      "best_epoch": 3,
+      "seconds": 6.749850199994398,
+      "train_seconds": 5.786120999982813,
+      "examples_per_second": 707,
+      "gpu_utilization_mean_pct": 29.153846153846153,
+      "gpu_utilization_samples": 13,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1803907072
+    },
+    {
+      "epoch": 6,
+      "train_loss": {
+        "wesad": 1.000400229357183
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.5563654856755382,
+          "macro_f1": 0.5222739038016131,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.8898467432950191,
+              "recall": 0.39905498281786944,
+              "f1": 0.5510083036773428,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.7513307984790875,
+              "recall": 0.7816455696202531,
+              "f1": 0.7661884451337728,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.18013100436681223,
+              "recall": 0.22357723577235772,
+              "f1": 0.19951632406287786,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.4573170731707317,
+              "recall": 0.7648183556405354,
+              "f1": 0.5723825423324589,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              929,
+              136,
+              257,
+              1006
+            ],
+            [
+              6,
+              988,
+              223,
+              47
+            ],
+            [
+              54,
+              148,
+              165,
+              371
+            ],
+            [
+              55,
+              43,
+              271,
+              1200
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.5222739038016131
+      },
+      "best_score": 0.5222739038016131,
+      "best_epoch": 6,
+      "seconds": 7.181751399999484,
+      "train_seconds": 6.091313600016292,
+      "examples_per_second": 672,
+      "gpu_utilization_mean_pct": 27.75,
+      "gpu_utilization_samples": 12,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1804316672
+    },
+    {
+      "epoch": 7,
+      "train_loss": {
+        "wesad": 0.9535582773387432
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.5400915409391422,
+          "macro_f1": 0.5066911055318181,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.7056424201223658,
+              "recall": 0.44587628865979384,
+              "f1": 0.5464595946301658,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.8178879310344828,
+              "recall": 0.6004746835443038,
+              "f1": 0.6925182481751825,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.2551834130781499,
+              "recall": 0.21680216802168023,
+              "f1": 0.23443223443223443,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.42777584406543684,
+              "recall": 0.7833014659018483,
+              "f1": 0.5533543448896894,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1038,
+              68,
+              97,
+              1125
+            ],
+            [
+              249,
+              759,
+              107,
+              149
+            ],
+            [
+              118,
+              90,
+              160,
+              370
+            ],
+            [
+              66,
+              11,
+              263,
+              1229
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.5066911055318181
+      },
+      "best_score": 0.5222739038016131,
+      "best_epoch": 6,
+      "seconds": 6.795148800010793,
+      "train_seconds": 5.843851399986306,
+      "examples_per_second": 700,
+      "gpu_utilization_mean_pct": 29.153846153846153,
+      "gpu_utilization_samples": 13,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1804570624
+    },
+    {
+      "epoch": 8,
+      "train_loss": {
+        "wesad": 0.9340583961457014
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.568740464485506,
+          "macro_f1": 0.49682787174738496,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.6795415959252971,
+              "recall": 0.6877147766323024,
+              "f1": 0.683603757472246,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.69,
+              "recall": 0.6004746835443038,
+              "f1": 0.6421319796954315,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.1543859649122807,
+              "recall": 0.11924119241192412,
+              "f1": 0.1345565749235474,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.4842498665242926,
+              "recall": 0.5780752071383046,
+              "f1": 0.527019174898315,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1601,
+              157,
+              58,
+              512
+            ],
+            [
+              98,
+              759,
+              288,
+              119
+            ],
+            [
+              157,
+              158,
+              88,
+              335
+            ],
+            [
+              500,
+              26,
+              136,
+              907
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.49682787174738496
+      },
+      "best_score": 0.5222739038016131,
+      "best_epoch": 6,
+      "seconds": 6.4415171000000555,
+      "train_seconds": 5.538459099974716,
+      "examples_per_second": 739,
+      "gpu_utilization_mean_pct": 27.0,
+      "gpu_utilization_samples": 11,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1804181504
+    },
+    {
+      "epoch": 9,
+      "train_loss": {
+        "wesad": 0.8661362426355481
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.5500932361417189,
+          "macro_f1": 0.5184799652244136,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.8326908249807248,
+              "recall": 0.4639175257731959,
+              "f1": 0.5958620689655173,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.7495219885277247,
+              "recall": 0.620253164556962,
+              "f1": 0.6787878787878788,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.19877675840978593,
+              "recall": 0.26422764227642276,
+              "f1": 0.2268760907504363,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.46058252427184465,
+              "recall": 0.7558954748247291,
+              "f1": 0.5723938223938223,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1080,
+              130,
+              238,
+              880
+            ],
+            [
+              28,
+              784,
+              292,
+              160
+            ],
+            [
+              91,
+              103,
+              195,
+              349
+            ],
+            [
+              98,
+              29,
+              256,
+              1186
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.5184799652244136
+      },
+      "best_score": 0.5222739038016131,
+      "best_epoch": 6,
+      "seconds": 6.8618930999946315,
+      "train_seconds": 5.815018399996916,
+      "examples_per_second": 704,
+      "gpu_utilization_mean_pct": 30.384615384615383,
+      "gpu_utilization_samples": 13,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1805815808
+    },
+    {
+      "epoch": 10,
+      "train_loss": {
+        "wesad": 0.8887026524171233
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.532971690116969,
+          "macro_f1": 0.5084987009453092,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.7304133251079581,
+              "recall": 0.5085910652920962,
+              "f1": 0.5996454798683211,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.8533834586466166,
+              "recall": 0.5387658227848101,
+              "f1": 0.6605237633365665,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.18470790378006874,
+              "recall": 0.29132791327913277,
+              "f1": 0.22607781282860148,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.459412780656304,
+              "recall": 0.6781389420012747,
+              "f1": 0.5477477477477478,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1184,
+              31,
+              338,
+              775
+            ],
+            [
+              176,
+              681,
+              277,
+              130
+            ],
+            [
+              90,
+              86,
+              215,
+              347
+            ],
+            [
+              171,
+              0,
+              334,
+              1064
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.5084987009453092
+      },
+      "best_score": 0.5222739038016131,
+      "best_epoch": 6,
+      "seconds": 6.960720600007335,
+      "train_seconds": 5.831411199993454,
+      "examples_per_second": 702,
+      "gpu_utilization_mean_pct": 28.75,
+      "gpu_utilization_samples": 12,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1805426688
+    },
+    {
+      "epoch": 11,
+      "train_loss": {
+        "wesad": 0.8904429012909532
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.5563654856755382,
+          "macro_f1": 0.5018256156070962,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.7752721617418351,
+              "recall": 0.42826460481099654,
+              "f1": 0.551743220807969,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.664364640883978,
+              "recall": 0.7610759493670886,
+              "f1": 0.7094395280235988,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.21285140562248997,
+              "recall": 0.14363143631436315,
+              "f1": 0.17152103559870552,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.4563179602549681,
+              "recall": 0.775653282345443,
+              "f1": 0.5745986779981114,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              997,
+              256,
+              112,
+              963
+            ],
+            [
+              66,
+              962,
+              109,
+              127
+            ],
+            [
+              62,
+              210,
+              106,
+              360
+            ],
+            [
+              161,
+              20,
+              171,
+              1217
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.5018256156070962
+      },
+      "best_score": 0.5222739038016131,
+      "best_epoch": 6,
+      "seconds": 6.821225599996978,
+      "train_seconds": 5.867185899987817,
+      "examples_per_second": 698,
+      "gpu_utilization_mean_pct": 28.25,
+      "gpu_utilization_samples": 12,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1805176832
+    },
+    {
+      "epoch": 12,
+      "train_loss": {
+        "wesad": 0.8325049951672554
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.5468723512459739,
+          "macro_f1": 0.515024015314088,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.7701863354037267,
+              "recall": 0.4793814432989691,
+              "f1": 0.5909451945988881,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.8163265306122449,
+              "recall": 0.569620253164557,
+              "f1": 0.6710158434296366,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.28298887122416533,
+              "recall": 0.24119241192411925,
+              "f1": 0.260424286759327,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.41238516502211636,
+              "recall": 0.7724665391969407,
+              "f1": 0.5377107364685004,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1116,
+              65,
+              175,
+              972
+            ],
+            [
+              76,
+              720,
+              82,
+              386
+            ],
+            [
+              94,
+              97,
+              178,
+              369
+            ],
+            [
+              163,
+              0,
+              194,
+              1212
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.515024015314088
+      },
+      "best_score": 0.5222739038016131,
+      "best_epoch": 6,
+      "seconds": 6.582302900002105,
+      "train_seconds": 5.643286900012754,
+      "examples_per_second": 725,
+      "gpu_utilization_mean_pct": 29.636363636363637,
+      "gpu_utilization_samples": 11,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1805635584
+    },
+    {
+      "epoch": 13,
+      "train_loss": {
+        "wesad": 0.8211081027984619
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.5870486523139515,
+          "macro_f1": 0.5457354505699462,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.7193585337915235,
+              "recall": 0.5395189003436426,
+              "f1": 0.616593028964163,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.783609576427256,
+              "recall": 0.6732594936708861,
+              "f1": 0.7242553191489363,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.28619528619528617,
+              "recall": 0.23035230352303523,
+              "f1": 0.2552552552552553,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.4795794581479984,
+              "recall": 0.7558954748247291,
+              "f1": 0.5868381989114301,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1256,
+              126,
+              148,
+              798
+            ],
+            [
+              165,
+              851,
+              100,
+              148
+            ],
+            [
+              121,
+              106,
+              170,
+              341
+            ],
+            [
+              204,
+              3,
+              176,
+              1186
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.5457354505699462
+      },
+      "best_score": 0.5457354505699462,
+      "best_epoch": 13,
+      "seconds": 7.074853800004348,
+      "train_seconds": 6.139027600002009,
+      "examples_per_second": 667,
+      "gpu_utilization_mean_pct": 28.0,
+      "gpu_utilization_samples": 13,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1805307904
+    },
+    {
+      "epoch": 14,
+      "train_loss": {
+        "wesad": 0.794094005599618
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.5431429055772165,
+          "macro_f1": 0.5269454640310148,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.8048780487804879,
+              "recall": 0.4677835051546392,
+              "f1": 0.5916870415647922,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.7954309449636553,
+              "recall": 0.6060126582278481,
+              "f1": 0.6879209699146834,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.1787899388171312,
+              "recall": 0.35636856368563685,
+              "f1": 0.2381167949298325,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.5142045454545454,
+              "recall": 0.6921606118546845,
+              "f1": 0.5900570497147514,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1089,
+              112,
+              466,
+              661
+            ],
+            [
+              45,
+              766,
+              406,
+              47
+            ],
+            [
+              72,
+              85,
+              263,
+              318
+            ],
+            [
+              147,
+              0,
+              336,
+              1086
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.5269454640310148
+      },
+      "best_score": 0.5457354505699462,
+      "best_epoch": 13,
+      "seconds": 6.867030700028408,
+      "train_seconds": 5.877024200017331,
+      "examples_per_second": 696,
+      "gpu_utilization_mean_pct": 25.416666666666668,
+      "gpu_utilization_samples": 12,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1804484608
+    },
+    {
+      "epoch": 15,
+      "train_loss": {
+        "wesad": 0.7930136900395155
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.547550432276657,
+          "macro_f1": 0.5051562219437278,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.7346521145975443,
+              "recall": 0.46262886597938147,
+              "f1": 0.5677385345282024,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.6672051696284329,
+              "recall": 0.6534810126582279,
+              "f1": 0.6602717825739409,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.18689320388349515,
+              "recall": 0.2086720867208672,
+              "f1": 0.1971830985915493,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.4947279628848587,
+              "recall": 0.7476099426386233,
+              "f1": 0.5954314720812183,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1077,
+              248,
+              213,
+              790
+            ],
+            [
+              119,
+              826,
+              249,
+              70
+            ],
+            [
+              96,
+              150,
+              154,
+              338
+            ],
+            [
+              174,
+              14,
+              208,
+              1173
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.5051562219437278
+      },
+      "best_score": 0.5457354505699462,
+      "best_epoch": 13,
+      "seconds": 6.928014700009953,
+      "train_seconds": 6.046218300005421,
+      "examples_per_second": 677,
+      "gpu_utilization_mean_pct": 29.53846153846154,
+      "gpu_utilization_samples": 13,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1805287424
+    },
+    {
+      "epoch": 16,
+      "train_loss": {
+        "wesad": 0.7733822860755026
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.5829801661298525,
+          "macro_f1": 0.5368802512938695,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.7064622124863089,
+              "recall": 0.5541237113402062,
+              "f1": 0.6210881078478575,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.7900188323917138,
+              "recall": 0.6637658227848101,
+              "f1": 0.7214101461736887,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.24382207578253706,
+              "recall": 0.2005420054200542,
+              "f1": 0.22007434944237916,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.48336106489184694,
+              "recall": 0.7405991077119184,
+              "f1": 0.5849484017115529,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1290,
+              108,
+              143,
+              787
+            ],
+            [
+              216,
+              839,
+              98,
+              111
+            ],
+            [
+              133,
+              113,
+              148,
+              344
+            ],
+            [
+              187,
+              2,
+              218,
+              1162
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.5368802512938695
+      },
+      "best_score": 0.5457354505699462,
+      "best_epoch": 13,
+      "seconds": 7.068950799992308,
+      "train_seconds": 5.959509599982994,
+      "examples_per_second": 687,
+      "gpu_utilization_mean_pct": 27.583333333333332,
+      "gpu_utilization_samples": 12,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1805520896
+    },
+    {
+      "epoch": 17,
+      "train_loss": {
+        "wesad": 0.7469316478818655
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.5522969994914392,
+          "macro_f1": 0.5256571158447365,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.7259675405742821,
+              "recall": 0.4995704467353952,
+              "f1": 0.5918575063613233,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.8515228426395939,
+              "recall": 0.5308544303797469,
+              "f1": 0.6539961013645224,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.2521186440677966,
+              "recall": 0.3224932249322493,
+              "f1": 0.28299643281807374,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.46237816764132555,
+              "recall": 0.7558954748247291,
+              "f1": 0.5737784228350267,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1163,
+              67,
+              190,
+              908
+            ],
+            [
+              239,
+              671,
+              236,
+              118
+            ],
+            [
+              97,
+              50,
+              238,
+              353
+            ],
+            [
+              103,
+              0,
+              280,
+              1186
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.5256571158447365
+      },
+      "best_score": 0.5457354505699462,
+      "best_epoch": 13,
+      "seconds": 7.001331199979177,
+      "train_seconds": 5.908402199973352,
+      "examples_per_second": 693,
+      "gpu_utilization_mean_pct": 30.307692307692307,
+      "gpu_utilization_samples": 13,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1805598720
+    },
+    {
+      "epoch": 18,
+      "train_loss": {
+        "wesad": 0.7470677644014359
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.5233090354297338,
+          "macro_f1": 0.48808249937866977,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.7088050314465408,
+              "recall": 0.484106529209622,
+              "f1": 0.5752935171005614,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.7444196428571429,
+              "recall": 0.5276898734177216,
+              "f1": 0.6175925925925926,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.15348837209302327,
+              "recall": 0.22357723577235772,
+              "f1": 0.18201875344732488,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.48246364414029086,
+              "recall": 0.7189292543021033,
+              "f1": 0.5774251343742002,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1127,
+              106,
+              290,
+              805
+            ],
+            [
+              183,
+              667,
+              357,
+              57
+            ],
+            [
+              102,
+              123,
+              165,
+              348
+            ],
+            [
+              178,
+              0,
+              263,
+              1128
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.48808249937866977
+      },
+      "best_score": 0.5457354505699462,
+      "best_epoch": 13,
+      "seconds": 6.7963353999948595,
+      "train_seconds": 5.822145299986005,
+      "examples_per_second": 703,
+      "gpu_utilization_mean_pct": 27.083333333333332,
+      "gpu_utilization_samples": 12,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1805475840
+    },
+    {
+      "epoch": 19,
+      "train_loss": {
+        "wesad": 0.7140690148808062
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.559755890828954,
+          "macro_f1": 0.5176927648993275,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.7080459770114943,
+              "recall": 0.5292096219931272,
+              "f1": 0.6057030481809242,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.7409133271202236,
+              "recall": 0.6289556962025317,
+              "f1": 0.6803594351732991,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.2020460358056266,
+              "recall": 0.2140921409214092,
+              "f1": 0.20789473684210527,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.4848090277777778,
+              "recall": 0.7119184193753983,
+              "f1": 0.5768138394009812,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1232,
+              148,
+              189,
+              759
+            ],
+            [
+              125,
+              795,
+              254,
+              90
+            ],
+            [
+              113,
+              129,
+              158,
+              338
+            ],
+            [
+              270,
+              1,
+              181,
+              1117
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.5176927648993275
+      },
+      "best_score": 0.5457354505699462,
+      "best_epoch": 13,
+      "seconds": 6.710621399979573,
+      "train_seconds": 5.749438700004248,
+      "examples_per_second": 712,
+      "gpu_utilization_mean_pct": 27.416666666666668,
+      "gpu_utilization_samples": 12,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1805045760
+    },
+    {
+      "epoch": 20,
+      "train_loss": {
+        "wesad": 0.6719988216646016
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.5429733853195456,
+          "macro_f1": 0.5004096975392629,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.7358991373589914,
+              "recall": 0.47637457044673537,
+              "f1": 0.5783572359843547,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.7109375,
+              "recall": 0.6479430379746836,
+              "f1": 0.6779801324503312,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.1767741935483871,
+              "recall": 0.1856368563685637,
+              "f1": 0.1810971579643093,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.4616632860040568,
+              "recall": 0.7253027405991077,
+              "f1": 0.5642042637580565,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1109,
+              181,
+              137,
+              901
+            ],
+            [
+              117,
+              819,
+              258,
+              70
+            ],
+            [
+              96,
+              149,
+              137,
+              356
+            ],
+            [
+              185,
+              3,
+              243,
+              1138
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.5004096975392629
+      },
+      "best_score": 0.5457354505699462,
+      "best_epoch": 13,
+      "seconds": 6.902728999993997,
+      "train_seconds": 5.778053200017894,
+      "examples_per_second": 708,
+      "gpu_utilization_mean_pct": 28.615384615384617,
+      "gpu_utilization_samples": 13,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1804480512
+    },
+    {
+      "epoch": 21,
+      "train_loss": {
+        "wesad": 0.7157781845889986
+      },
+      "validation": {
+        "wesad": {
+          "accuracy": 0.5704356670622139,
+          "macro_f1": 0.5327573159512009,
+          "per_class": [
+            {
+              "class": "BASELINE",
+              "precision": 0.7433353998760074,
+              "recall": 0.5150343642611683,
+              "f1": 0.6084750063435674,
+              "support": 2328
+            },
+            {
+              "class": "STRESS",
+              "precision": 0.7755474452554745,
+              "recall": 0.6724683544303798,
+              "f1": 0.7203389830508475,
+              "support": 1264
+            },
+            {
+              "class": "AMUSEMENT",
+              "precision": 0.2356164383561644,
+              "recall": 0.23306233062330622,
+              "f1": 0.23433242506811988,
+              "support": 738
+            },
+            {
+              "class": "MEDITATION",
+              "precision": 0.46504065040650405,
+              "recall": 0.7291268323773104,
+              "f1": 0.5678828493422685,
+              "support": 1569
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1199,
+              140,
+              116,
+              873
+            ],
+            [
+              118,
+              850,
+              202,
+              94
+            ],
+            [
+              112,
+              105,
+              172,
+              349
+            ],
+            [
+              184,
+              1,
+              240,
+              1144
+            ]
+          ],
+          "samples": 5899,
+          "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+        },
+        "selection_score": 0.5327573159512009
+      },
+      "best_score": 0.5457354505699462,
+      "best_epoch": 13,
+      "seconds": 7.410480700025801,
+      "train_seconds": 6.4254095000214875,
+      "examples_per_second": 637,
+      "gpu_utilization_mean_pct": 29.46153846153846,
+      "gpu_utilization_samples": 13,
+      "peak_gpu_allocated_bytes": 44858880,
+      "peak_gpu_reserved_bytes": 75497472,
+      "process_rss_bytes": 1804562432
+    }
+  ],
+  "best_epoch": 13,
+  "best_validation_score": 0.5457354505699462
+}

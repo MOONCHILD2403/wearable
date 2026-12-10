@@ -1,0 +1,36 @@
+D:\venvs\wearable-torch-cu128\Lib\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+{
+  "status": "passed",
+  "checkpoint_loaded_strictly": true,
+  "checkpoint_tensor_count": 261,
+  "source_tag": "v1.0.0-alpha",
+  "source_commit": "ae87d940d907e1a0d104d313bde968aa8ce23099",
+  "checkpoint_path": "D:\\web projects\\wearable\\phase-a\\experiments\\overnight_research_sprint_20261210_01\\checkpoints\\normwear_pretrain_ckpt.pth",
+  "checkpoint_size_bytes": 544579503,
+  "checkpoint_sha256": "36d0bca18356ccfc8e8916058bf838f26f1212a646f5780b487ad78581a92561",
+  "torch_version": "2.11.0+cu128",
+  "cuda_runtime": "12.8",
+  "device": "NVIDIA GeForce GTX 1650",
+  "device_capability": [
+    7,
+    5
+  ],
+  "dummy_input_shape": [
+    1,
+    3,
+    128
+  ],
+  "sampling_rate_hz": 64,
+  "output_shape": [
+    1,
+    3,
+    183,
+    768
+  ],
+  "finite_output": true,
+  "model_load_seconds": 1.5855424999899697,
+  "single_window_inference_seconds": 0.289235500007635,
+  "peak_gpu_allocated_bytes": 576585728,
+  "peak_gpu_reserved_bytes": 637534208
+}

@@ -1,0 +1,12 @@
+# Zephyr nRF52840 platform for the virtual wearable smoke test.
+using sysbus
+mach create "virtual_watch"
+machine LoadPlatformDescription @platforms/cpus/nrf52840.repl
+$bin = @/workspace/virtual-watch/firmware/build/zephyr/zephyr.elf
+
+macro reset
+"""
+    sysbus LoadELF $bin
+    cpu PC `sysbus GetSymbolAddress "__start"`
+"""
+runMacro $reset

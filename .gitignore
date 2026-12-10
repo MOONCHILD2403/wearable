@@ -1,0 +1,7 @@
+# Local pretrained model weights and generated teacher embeddings.
+/checkpoints/slip_official/
+/cache/slip_emb/
+/phase-a/artifacts/slip_smoke/
+
+datasets/
+build/

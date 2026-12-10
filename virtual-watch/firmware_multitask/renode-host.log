@@ -1,0 +1,57 @@
+Preparing suites
+19:44:36.4626 [INFO] Loaded monitor commands from: /opt/renode/scripts/monitor.py
+19:44:36.5052 [INFO] Robot Framework remote server is listening on port 49152
+Starting suites
+Running suite on Renode pid 18 using port 49152: renode/multitask.robot
++++++ Starting test 'multitask.Quantized multitask inference matches Python held-out vectors'
+19:44:37.0988 [INFO] Including script(s): /workspace/virtual-watch/renode/watch_multitask.resc
+19:44:37.1269 [INFO] System bus created.
+19:44:37.8838 [INFO] Downloading https://dl.antmicro.com/projects/renode/svd/NRF52840.svd.gz.
+19:44:39.1969 [INFO] Download done.
+19:44:39.1976 [INFO] Decompressing file
+19:44:39.2044 [INFO] Decompression done
+19:44:39.5093 [INFO] sysbus: Loaded SVD: /tmp/renode-18/4401a43b-62cf-45d2-8fa3-cc07f386e1d2.tmp. Name: nrf52840. Description: nRF52840 reference description for radio MCU with ARM 32-bit Cortex-M4 Microcontroller .
+19:44:39.7014 [INFO] sysbus: Loading block of 390684 bytes length at 0x0.
+19:44:39.7177 [INFO] sysbus: Loading block of 312 bytes length at 0x5F61C.
+19:44:39.7178 [INFO] sysbus: Loading block of 12 bytes length at 0x5F754.
+19:44:39.7178 [INFO] sysbus: Loading block of 144832 bytes length at 0x20000140.
+19:44:40.5790 [WARNING] cpu: Patching PC 0x3A84 for Thumb mode.
+19:44:40.6041 [INFO] cpu: Guessing VectorTableOffset value to be 0x0.
+19:44:40.6203 [INFO] virtual_watch_multitask: Machine started.
+19:44:40.6538 [WARNING] sysbus: [cpu: 0x177B2] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:44:40.6542 [WARNING] sysbus: [cpu: 0x220B8] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:44:40.6542 [WARNING] sysbus: [cpu: 0x220B8] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000. (3)
+19:44:40.6543 [WARNING] sysbus: [cpu: 0x178A6] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:44:40.6543 [WARNING] sysbus: [cpu: 0x178E2] (tag: 'PSELRESET') ReadDoubleWord from non existing peripheral at 0x10001200, returning 0x00000000.
+19:44:40.6548 [WARNING] sysbus: [cpu: 0x178EA] ReadDoubleWord from non existing peripheral at 0x10001204.
+19:44:40.6827 [WARNING] nvic: Unhandled write to offset 0xD2C. Unhandled bits: [0-31] when writing value 0xFFFFFFFF. Tags: RESERVED (0x1), VECTTBL (0x1), RESERVED (0xFFFFFFF), FORCED (0x1), DEBUGEVT (0x1).
+19:44:40.6856 [WARNING] sysbus: [cpu: 0x412C] WriteDoubleWord of value 0x1 to an unimplemented register NVMC:ICACHECNF (0x4001E540) generated from SVD
+19:44:40.6902 [WARNING] clock: Unhandled write to offset 0x578 (TraceConfig+0x1c), value 0x1.
+19:44:40.6903 [WARNING] sysbus: [cpu: 0x413C] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:44:40.6905 [WARNING] clock: Unhandled write to offset 0x580 (TraceConfig+0x24), value 0x1.
+19:44:40.6905 [WARNING] sysbus: [cpu: 0x2217A] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:44:40.6927 [WARNING] uart0: Unhandled write to offset 0x514. Unhandled bits: [0-2, 4-31] when writing value 0x8. Tags: PIN (0x8), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:44:40.6995 [WARNING] uart0: Unhandled write to offset 0x508. Unhandled bits: [1, 3-31] when writing value 0x5. Tags: PIN (0x5), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:44:40.6999 [WARNING] uart0: Unhandled write to offset 0x510. Unhandled bits: [3-31] when writing value 0x7. Tags: PIN (0x7), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:44:40.7000 [WARNING] uart0: Unhandled write to offset 0x50C. Unhandled bits: [0, 3-31] when writing value 0x6. Tags: PIN (0x6), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:44:40.7042 [ERROR] ppi: Failed to register PPI from 0x40002120 for channel 19
+19:44:40.7060 [WARNING] uart0: Unhandled write to offset 0x50C. Unhandled bits: [0, 3-31] when writing value 0x6. Tags: PIN (0x6), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:44:40.7065 [WARNING] uart0: Unhandled write to offset 0x508. Unhandled bits: [1, 3-31] when writing value 0x5. Tags: PIN (0x5), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:44:40.7066 [WARNING] uart0: Unhandled write to offset 0x514. Unhandled bits: [0-2, 4-31] when writing value 0x8. Tags: PIN (0x8), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:44:40.7066 [WARNING] uart0: Unhandled write to offset 0x510. Unhandled bits: [3-31] when writing value 0x7. Tags: PIN (0x7), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:44:40.7116 [WARNING] rtc1: Unhandled write to offset 0x308. Unhandled bits: [1, 19] when writing value 0xF0003. Tags: OVRFLW (0x1).
+19:44:40.7117 [WARNING] rtc1: Unhandled write to offset 0x348. Unhandled bits: [0-1, 19] when writing value 0xF0003.
+19:44:40.7124 [WARNING] rtc1: Unhandled write to offset 0x304. Unhandled bits: [1] when writing value 0x2. Tags: OVRFLW (0x1).
+19:44:40.7177 [WARNING] clock: Unhandled read from offset 0x414 (LFCLKStartTriggered).
+19:44:50.7030 [INFO] virtual_watch_multitask: Machine paused.
+19:44:50.7449 [INFO] virtual_watch_multitask: Disposed.
++++++ Finished test 'multitask.Quantized multitask inference matches Python held-out vectors' in 13.69 seconds with status [92mOK[0m
+Suite renode/multitask.robot finished successfully in 14.04 seconds.
+Cleaning up suites
+Closing Renode pid 18
+Renode pid 18 closed
+Aggregating all robot results
+Output:  /workspace/virtual-watch/firmware_multitask/build/renode-results/robot_output.xml
+Log:     /workspace/virtual-watch/firmware_multitask/build/renode-results/log.html
+Report:  /workspace/virtual-watch/firmware_multitask/build/renode-results/report.html
+Tests finished successfully :)

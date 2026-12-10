@@ -1,0 +1,8 @@
+test_adapter_reads_one_epoch_for_each_participant (test_bidsleep_reduced_subset.TestReducedBidsleepSubset.test_adapter_reads_one_epoch_for_each_participant) ... ok
+test_exact_ten_participants_and_existing_split_isolation (test_bidsleep_reduced_subset.TestReducedBidsleepSubset.test_exact_ten_participants_and_existing_split_isolation) ... ok
+test_retained_files_are_byte_identical_ntfs_hardlinks (test_bidsleep_reduced_subset.TestReducedBidsleepSubset.test_retained_files_are_byte_identical_ntfs_hardlinks) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.272s
+
+OK

@@ -1,0 +1,157 @@
+{
+  "selected_variant": "B_slip",
+  "checkpoint": "D:\\web projects\\wearable\\phase-a\\experiments\\final_execution_20261210_02\\training\\B_slip\\checkpoint_best.pt",
+  "checkpoint_epoch": 8,
+  "calibration_split": "train_only",
+  "calibration_windows": 512,
+  "calibration_dataset_counts": {
+    "uci_har": 103,
+    "pamap2": 103,
+    "bidsleep": 102,
+    "ppg_dalia": 102,
+    "wesad": 102
+  },
+  "keras_port_max_abs_error_by_output": {
+    "activity_uci_har": 9.5367431640625e-07,
+    "activity_pamap2": 1.9073486328125e-06,
+    "sleep": 7.152557373046875e-07,
+    "heart_rate": 1.9073486328125e-06,
+    "latent": 1.430511474609375e-06,
+    "quality": 9.5367431640625e-07
+  },
+  "model_size_bytes": 120512,
+  "model_sha256": "6fa14644473e91cf3d1335e1e5e60f7f5f1cfe9448be048d984b6fd3492f63d3",
+  "input_tensors": [
+    {
+      "name": "serving_default_valid:0",
+      "shape": [
+        1,
+        10,
+        256
+      ],
+      "dtype": "int8",
+      "scale": 0.1408088207244873,
+      "zero_point": 53
+    },
+    {
+      "name": "serving_default_signal:0",
+      "shape": [
+        1,
+        10,
+        256
+      ],
+      "dtype": "int8",
+      "scale": 0.003921568859368563,
+      "zero_point": -128
+    }
+  ],
+  "outputs_by_shape": {
+    "[1, 16]": {
+      "name": "StatefulPartitionedCall_1:4",
+      "shape": [
+        1,
+        16
+      ],
+      "dtype": "int8",
+      "scale": 0.1809988021850586,
+      "zero_point": 2
+    },
+    "[1, 18]": {
+      "name": "StatefulPartitionedCall_1:1",
+      "shape": [
+        1,
+        18
+      ],
+      "dtype": "int8",
+      "scale": 0.2916966676712036,
+      "zero_point": 94
+    },
+    "[1, 10]": {
+      "name": "StatefulPartitionedCall_1:5",
+      "shape": [
+        1,
+        10
+      ],
+      "dtype": "int8",
+      "scale": 0.00665193609893322,
+      "zero_point": -95
+    },
+    "[1, 1]": {
+      "name": "StatefulPartitionedCall_1:3",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "int8",
+      "scale": 0.3594801723957062,
+      "zero_point": -128
+    },
+    "[1, 6]": {
+      "name": "StatefulPartitionedCall_1:0",
+      "shape": [
+        1,
+        6
+      ],
+      "dtype": "int8",
+      "scale": 0.11355207860469818,
+      "zero_point": 72
+    },
+    "[1, 5]": {
+      "name": "StatefulPartitionedCall_1:2",
+      "shape": [
+        1,
+        5
+      ],
+      "dtype": "int8",
+      "scale": 0.02281860262155533,
+      "zero_point": 101
+    }
+  },
+  "expected_output_order": [
+    "activity_uci_har",
+    "activity_pamap2",
+    "sleep",
+    "heart_rate",
+    "latent",
+    "quality"
+  ],
+  "operator_list": [
+    "ADD",
+    "BATCH_TO_SPACE_ND",
+    "CONCATENATION",
+    "CONV_2D",
+    "EXPAND_DIMS",
+    "FULLY_CONNECTED",
+    "MEAN",
+    "MUL",
+    "PACK",
+    "PAD",
+    "RESHAPE",
+    "RSQRT",
+    "SHAPE",
+    "SPACE_TO_BATCH_ND",
+    "SQUARED_DIFFERENCE",
+    "STRIDED_SLICE",
+    "SUB",
+    "TRANSPOSE"
+  ],
+  "float_operators": [],
+  "parameter_macs_activation": {
+    "source_parameters_including_training_heads": 107340,
+    "deployment_parameters_excluding_projection_and_stats_heads": 64440,
+    "macs_per_window": 7167488,
+    "activation_bytes_cumulative_layer_outputs_upper_bound": 648160,
+    "largest_single_layer_output_bytes": 32768,
+    "activation_bytes_note": "Hook-based bound sums layer outputs; TFLM arena is the deployment peak-allocation measure."
+  },
+  "tensorflow_version": "2.21.0",
+  "conversion": "TFLITE_BUILTINS_INT8; input/output int8",
+  "calibration_training_participant_counts": {
+    "uci_har": 19,
+    "pamap2": 6,
+    "bidsleep": 6,
+    "ppg_dalia": 10,
+    "wesad": 10
+  },
+  "operator_note": "DELEGATE was the host XNNPACK runtime partition marker and is excluded; these are FlatBuffer builtin operators."
+}

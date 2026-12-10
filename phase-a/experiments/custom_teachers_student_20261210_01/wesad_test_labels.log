@@ -1,0 +1,14 @@
+test S10 labels=3083 time_s=2.6 peak_rss=595193856
+test S4 labels=2980 time_s=3.1 peak_rss=632266752
+test S6 labels=2999 time_s=3.3 peak_rss=687112192
+{
+  "splits": {
+    "test": {
+      "S10": 3083,
+      "S4": 2980,
+      "S6": 2999
+    }
+  },
+  "peak_rss_bytes": 687112192,
+  "test_labels_processed": true
+}

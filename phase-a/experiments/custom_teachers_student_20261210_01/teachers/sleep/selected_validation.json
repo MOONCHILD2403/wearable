@@ -1,0 +1,110 @@
+{
+  "teacher": "sleep",
+  "selected_epoch": 6,
+  "validation": {
+    "sleep": {
+      "accuracy": 0.32905193125115506,
+      "macro_f1": 0.19739399568717694,
+      "per_class": [
+        {
+          "class": "WAKE",
+          "precision": 0.36486486486486486,
+          "recall": 0.24861878453038674,
+          "f1": 0.29572836801752467,
+          "support": 1086
+        },
+        {
+          "class": "N1",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 958
+        },
+        {
+          "class": "N2",
+          "precision": 0.3546537939357369,
+          "recall": 0.5948886639676113,
+          "f1": 0.4443814384273698,
+          "support": 3952
+        },
+        {
+          "class": "N3",
+          "precision": 0.21437823834196892,
+          "recall": 0.16013546202225448,
+          "f1": 0.18332871780670176,
+          "support": 2067
+        },
+        {
+          "class": "REM",
+          "precision": 0.31901519119958094,
+          "recall": 0.2207321493294672,
+          "f1": 0.2609254498714653,
+          "support": 2759
+        },
+        {
+          "class": "UNKNOWN",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      ],
+      "confusion_matrix": [
+        [
+          270,
+          0,
+          539,
+          137,
+          140,
+          0
+        ],
+        [
+          96,
+          0,
+          587,
+          139,
+          136,
+          0
+        ],
+        [
+          169,
+          0,
+          2351,
+          683,
+          749,
+          0
+        ],
+        [
+          58,
+          0,
+          1403,
+          331,
+          275,
+          0
+        ],
+        [
+          147,
+          0,
+          1749,
+          254,
+          609,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "samples": 10822,
+      "sample_id_sha256": "89bcf36d01c9018b5a416fe08251d15315b85e38954a6dc11e2178947d56bb5d"
+    },
+    "selection_score": 0.19739399568717694
+  },
+  "test_evaluated": false,
+  "trained_from_random_init": true,
+  "test_split_opened": false
+}

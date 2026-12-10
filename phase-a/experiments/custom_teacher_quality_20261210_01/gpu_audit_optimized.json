@@ -1,0 +1,44 @@
+{
+  "device": "NVIDIA GeForce GTX 1650",
+  "batch_profile": [
+    {
+      "batch_size": 64,
+      "steps": 32,
+      "examples": 2048,
+      "timings_s": {
+        "batch_cpu_s": 0.04577890000655316,
+        "pin_s": 0.010307199932867661,
+        "transfer_s": 0.009219500061590225,
+        "step_s": 0.3652837999397889
+      },
+      "total_measured_s": 0.4305893999407999,
+      "examples_per_s": 4756.271288335411,
+      "gpu_peak_allocated": 44988416,
+      "gpu_peak_reserved": 54525952
+    },
+    {
+      "batch_size": 128,
+      "steps": 32,
+      "examples": 4096,
+      "timings_s": {
+        "batch_cpu_s": 0.06306380010209978,
+        "pin_s": 0.022923999960767105,
+        "transfer_s": 0.015829599869903177,
+        "step_s": 0.5429258000804111
+      },
+      "total_measured_s": 0.6447432000131812,
+      "examples_per_s": 6352.916944166703,
+      "gpu_peak_allocated": 70191104,
+      "gpu_peak_reserved": 96468992
+    }
+  ],
+  "gpu_sampler_0_5s": {
+    "samples": 6,
+    "mean_utilization_pct": 9.333333333333334,
+    "p95_utilization_pct": 25.0,
+    "mean_memory_utilization_pct": 4.666666666666667,
+    "max_memory_used_mib": 171
+  },
+  "process_rss_bytes": 1261432832,
+  "baseline_preserved": true
+}

@@ -1,0 +1,72 @@
+{
+  "teacher": "wesad",
+  "selected_epoch": 13,
+  "validation": {
+    "wesad": {
+      "accuracy": 0.5870486523139515,
+      "macro_f1": 0.5457354505699462,
+      "per_class": [
+        {
+          "class": "BASELINE",
+          "precision": 0.7193585337915235,
+          "recall": 0.5395189003436426,
+          "f1": 0.616593028964163,
+          "support": 2328
+        },
+        {
+          "class": "STRESS",
+          "precision": 0.783609576427256,
+          "recall": 0.6732594936708861,
+          "f1": 0.7242553191489363,
+          "support": 1264
+        },
+        {
+          "class": "AMUSEMENT",
+          "precision": 0.28619528619528617,
+          "recall": 0.23035230352303523,
+          "f1": 0.2552552552552553,
+          "support": 738
+        },
+        {
+          "class": "MEDITATION",
+          "precision": 0.4795794581479984,
+          "recall": 0.7558954748247291,
+          "f1": 0.5868381989114301,
+          "support": 1569
+        }
+      ],
+      "confusion_matrix": [
+        [
+          1256,
+          126,
+          148,
+          798
+        ],
+        [
+          165,
+          851,
+          100,
+          148
+        ],
+        [
+          121,
+          106,
+          170,
+          341
+        ],
+        [
+          204,
+          3,
+          176,
+          1186
+        ]
+      ],
+      "samples": 5899,
+      "sample_id_sha256": "78a33b0f285491b23303387acbb869eab93813c6c4957806eef1bc99130bb231"
+    },
+    "selection_score": 0.5457354505699462
+  },
+  "test_evaluated": false,
+  "trained_from_random_init": true,
+  "test_split_opened": false
+}

@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "deleted_manifest_paths_remaining": 0,
+  "deleted_manifest_paths_remaining_examples": [],
+  "retained_manifest_entries_verified": 238,
+  "retained_errors": [],
+  "retained_logical_bytes": 6413326054,
+  "retained_allocated_bytes_getcompressedfilesizew": 6413326054,
+  "retained_unique_physical_bytes_hardlink_aware": 6413326054,
+  "source_and_subset_are_hardlinked_not_double_counted": true,
+  "remaining_bidsleep_payload_gib": 5.973,
+  "remaining_subset_logical_gib": 5.973,
+  "five_scored_stages_present_in_all_splits": true,
+  "per_split_stage_counts": {
+    "train": {
+      "WAKE": 3271,
+      "N1": 1816,
+      "N2": 9948,
+      "N3": 4783,
+      "REM": 7109
+    },
+    "validation": {
+      "WAKE": 1110,
+      "N1": 977,
+      "N2": 4047,
+      "N3": 2117,
+      "REM": 2815
+    },
+    "test": {
+      "WAKE": 1225,
+      "N1": 882,
+      "N2": 3702,
+      "N3": 1902,
+      "REM": 2477
+    }
+  },
+  "d_drive_free_bytes_after_gpu_environment_install": 20613988352,
+  "actual_free_space_recovered_at_unlink_time_bytes": 23571193856
+}

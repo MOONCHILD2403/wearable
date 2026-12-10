@@ -1,0 +1,9 @@
+{
+  "selected_variant": "A_supervised",
+  "epoch": 14,
+  "validation_scores": {
+    "A_supervised": 0.5127558428502231,
+    "B_custom_distilled": 0.5082140967889287
+  },
+  "checkpoint_sha256": "4b5a7a4a38148a38640c2874eedff28b0e1feee6d5a7b62ad65198f9780d1dc9"
+}

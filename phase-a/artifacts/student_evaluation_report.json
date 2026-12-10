@@ -1,0 +1,200 @@
+{
+  "benchmark": "UCI HAR",
+  "task": "six-class activity recognition",
+  "primary_output": "activity_class",
+  "event_detection": "separate DSP trigger baseline; no learned event head",
+  "created_at_utc": "2026-11-22T15:56:54.079265+00:00",
+  "seed": 42,
+  "split_subjects": {
+    "train": [
+      "sub_01",
+      "sub_02",
+      "sub_03",
+      "sub_04",
+      "sub_05",
+      "sub_08",
+      "sub_11",
+      "sub_12",
+      "sub_14",
+      "sub_15",
+      "sub_19",
+      "sub_20",
+      "sub_21",
+      "sub_22",
+      "sub_23",
+      "sub_25",
+      "sub_26",
+      "sub_27",
+      "sub_29"
+    ],
+    "validation": [
+      "sub_06",
+      "sub_07",
+      "sub_13",
+      "sub_17",
+      "sub_30"
+    ],
+    "test": [
+      "sub_09",
+      "sub_10",
+      "sub_16",
+      "sub_18",
+      "sub_24",
+      "sub_28"
+    ]
+  },
+  "split_window_counts": {
+    "train": 6513,
+    "validation": 1711,
+    "test": 2075
+  },
+  "normalization": {
+    "fit_on": "valid training samples only",
+    "means": [
+      0.8021920323371887,
+      0.03890248015522957,
+      0.10697632282972336,
+      0.06717345863580704,
+      -0.11966852098703384,
+      0.02351134456694126
+    ],
+    "scales": [
+      0.41647055745124817,
+      0.41619718074798584,
+      0.3260478675365448,
+      23.482563018798828,
+      22.037525177001953,
+      15.041505813598633
+    ]
+  },
+  "training": {
+    "epochs_run": 50,
+    "best_epoch": 42,
+    "best_validation_loss": 0.1955420970916748,
+    "class_weights": {
+      "WALKING": 0.9859218891916439,
+      "WALKING_UPSTAIRS": 1.1319082377476537,
+      "WALKING_DOWNSTAIRS": 1.243413516609393,
+      "SITTING": 0.9614703277236493,
+      "STANDING": 0.8941515650741351,
+      "LAYING": 0.8775262732417138
+    }
+  },
+  "test": {
+    "accuracy": 0.7951807228915663,
+    "macro_f1": 0.7957336793721049,
+    "per_class": [
+      {
+        "class": "WALKING",
+        "precision": 0.9603174603174603,
+        "recall": 0.7469135802469136,
+        "f1": 0.8402777777777779,
+        "support": 324
+      },
+      {
+        "class": "WALKING_UPSTAIRS",
+        "precision": 0.8546099290780141,
+        "recall": 0.765079365079365,
+        "f1": 0.8073701842546063,
+        "support": 315
+      },
+      {
+        "class": "WALKING_DOWNSTAIRS",
+        "precision": 0.6408450704225352,
+        "recall": 0.9646643109540636,
+        "f1": 0.770098730606488,
+        "support": 283
+      },
+      {
+        "class": "SITTING",
+        "precision": 0.7206349206349206,
+        "recall": 0.6135135135135135,
+        "f1": 0.6627737226277373,
+        "support": 370
+      },
+      {
+        "class": "STANDING",
+        "precision": 0.6921296296296297,
+        "recall": 0.770618556701031,
+        "f1": 0.7292682926829268,
+        "support": 388
+      },
+      {
+        "class": "LAYING",
+        "precision": 1.0,
+        "recall": 0.9316455696202531,
+        "f1": 0.964613368283093,
+        "support": 395
+      }
+    ],
+    "confusion_matrix": [
+      [
+        242,
+        2,
+        80,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        241,
+        73,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        2,
+        273,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        227,
+        133,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        88,
+        299,
+        0
+      ],
+      [
+        0,
+        27,
+        0,
+        0,
+        0,
+        368
+      ]
+    ]
+  },
+  "model_resources": {
+    "parameter_count": 7302,
+    "macs_per_window": 506208,
+    "fp32_weights_bytes": 29208,
+    "activation_memory_method": "static FP32 layer-output accounting; sum is an upper bound without buffer reuse",
+    "activation_bytes_upper_bound": 37016,
+    "largest_single_activation_bytes": 12800,
+    "input_shape": [
+      100,
+      12
+    ],
+    "deployment_size_bytes": 131352,
+    "deployment_size_note": "Set to the actual saved .keras file size after serialization; includes model metadata."
+  },
+  "latency_energy": {
+    "status": "not measured",
+    "note": "No hardware or validated simulation measurement was performed."
+  },
+  "model_path": "student\\checkpoints\\tiny_1d_cnn_uci_har_fp32.keras"
+}

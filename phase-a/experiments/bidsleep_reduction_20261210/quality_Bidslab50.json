@@ -1,0 +1,56 @@
+{
+  "dataset_root": "D:\\Datasets\\BIDSleep\\physionet.org\\files\\bidsleep-dataset\\1.0.1",
+  "participants": {
+    "Bidslab50": {
+      "split": "train",
+      "nights": 4,
+      "epochs": 3474,
+      "labeled_stage_counts": {
+        "WAKE": 672,
+        "N1": 210,
+        "N2": 1039,
+        "N3": 672,
+        "REM": 765
+      },
+      "missing_accelerometer_epochs": 8,
+      "missing_hr_epochs": 4,
+      "quality": {
+        "accel_samples": 5208649,
+        "accel_valid": 15625947,
+        "accel_dropped": 0,
+        "accel_nonfinite": 0,
+        "accel_nonmonotonic_intervals": 0,
+        "hr_samples": 20764,
+        "hr_valid": 20764,
+        "hr_dropped": 0,
+        "hr_nonfinite": 0,
+        "hr_nonmonotonic_intervals": 0
+      },
+      "accelerometer_median_effective_hz": 50.139444701146445,
+      "heart_rate_median_effective_hz": 0.20833333333333334
+    }
+  },
+  "selected": {
+    "train": [
+      "Bidslab50"
+    ]
+  },
+  "errors": [],
+  "all_supported_stages_per_split": {
+    "train": {
+      "WAKE": 672,
+      "N1": 210,
+      "N2": 1039,
+      "N3": 672,
+      "REM": 765
+    }
+  },
+  "elapsed_seconds": 21.63743630000681,
+  "process_peak_working_set_bytes": 102682624,
+  "adapter_audit_counts": {
+    "nights_seen": 4,
+    "nights_without_label_file": 0,
+    "malformed_csv_rows": 0
+  },
+  "status": "passed"
+}

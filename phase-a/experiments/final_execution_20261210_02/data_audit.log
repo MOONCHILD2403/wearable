@@ -1,0 +1,222 @@
+{
+  "split": "train_only_for_target_statistics",
+  "bidsleep_subset_train_participants": [
+    "Bidslab06",
+    "Bidslab13",
+    "Bidslab18",
+    "Bidslab30",
+    "Bidslab50",
+    "Bidslab55"
+  ],
+  "datasets": {
+    "uci_har": {
+      "windows": 6513,
+      "activity": 6513,
+      "sleep": 0,
+      "heart_rate": 0,
+      "all_invalid_signal_windows": 0,
+      "activity_label_counts": {
+        "0": 1101,
+        "2": 873,
+        "3": 1129,
+        "4": 1214,
+        "5": 1237,
+        "1": 959
+      },
+      "sleep_label_counts": {},
+      "valid_fraction_by_channel": [
+        0.988281,
+        0.988281,
+        0.988281,
+        0.988281,
+        0.988281,
+        0.988281,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hr_train_mean_bpm": null,
+      "hr_train_std_bpm": null
+    },
+    "pamap2": {
+      "windows": 11546,
+      "activity": 11546,
+      "sleep": 0,
+      "heart_rate": 0,
+      "all_invalid_signal_windows": 0,
+      "activity_label_counts": {
+        "0": 1222,
+        "1": 1135,
+        "2": 1172,
+        "13": 1445,
+        "12": 1069,
+        "10": 754,
+        "11": 688,
+        "3": 1436,
+        "6": 1041,
+        "5": 903,
+        "4": 481,
+        "17": 200
+      },
+      "sleep_label_counts": {},
+      "valid_fraction_by_channel": [
+        0.99381,
+        0.99381,
+        0.99381,
+        0.99381,
+        0.99381,
+        0.99381,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hr_train_mean_bpm": null,
+      "hr_train_std_bpm": null
+    },
+    "bidsleep": {
+      "windows": 27316,
+      "activity": 0,
+      "sleep": 26523,
+      "heart_rate": 0,
+      "all_invalid_signal_windows": 407,
+      "activity_label_counts": {},
+      "sleep_label_counts": {
+        "0": 3203,
+        "1": 1771,
+        "2": 9815,
+        "3": 4783,
+        "4": 6951
+      },
+      "valid_fraction_by_channel": [
+        0.98179,
+        0.98179,
+        0.98179,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.771815
+      ],
+      "hr_train_mean_bpm": null,
+      "hr_train_std_bpm": null
+    },
+    "ppg_dalia": {
+      "windows": 44524,
+      "activity": 0,
+      "sleep": 0,
+      "heart_rate": 44524,
+      "all_invalid_signal_windows": 0,
+      "activity_label_counts": {},
+      "sleep_label_counts": {},
+      "valid_fraction_by_channel": [
+        0.996094,
+        0.996094,
+        0.996094,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.96875,
+        0.96875,
+        0.0
+      ],
+      "hr_train_mean_bpm": 90.17094230137792,
+      "hr_train_std_bpm": 23.38857902809899
+    },
+    "wesad": {
+      "windows": 56566,
+      "activity": 0,
+      "sleep": 0,
+      "heart_rate": 0,
+      "all_invalid_signal_windows": 0,
+      "activity_label_counts": {},
+      "sleep_label_counts": {},
+      "valid_fraction_by_channel": [
+        0.984375,
+        0.984375,
+        0.984375,
+        0.0,
+        0.0,
+        0.0,
+        0.992188,
+        0.875,
+        0.875,
+        0.0
+      ],
+      "hr_train_mean_bpm": null,
+      "hr_train_std_bpm": null
+    }
+  },
+  "cnn_logits": {
+    "train": {
+      "keys": [
+        "sample_id",
+        "participant_id",
+        "label",
+        "probabilities",
+        "soft_logits",
+        "prediction",
+        "confidence"
+      ],
+      "count": 6513,
+      "shape": [
+        6513,
+        6
+      ],
+      "finite": true,
+      "unique_ids": 6513,
+      "id_digest_sha256": "589dce0af553a865954e63589773cda130d149e228484952aef5b034dd831320",
+      "label_digest_sha256": "22729b4d4f2b9e338a58e54be099b9b95324870b1db3bfed97a7c49c1bf044e5"
+    },
+    "validation": {
+      "keys": [
+        "sample_id",
+        "participant_id",
+        "label",
+        "probabilities",
+        "soft_logits",
+        "prediction",
+        "confidence"
+      ],
+      "count": 1711,
+      "shape": [
+        1711,
+        6
+      ],
+      "finite": true,
+      "unique_ids": 1711,
+      "id_digest_sha256": "1c892026983176cc43988408c62d00add4f31cfe1de1330b2f72fc6778ddc6d8",
+      "label_digest_sha256": "feea980839e490faf07a54c8c6f7ac5bedd829aeace5025d7aee289c43ca1809"
+    },
+    "test": {
+      "keys": [
+        "sample_id",
+        "participant_id",
+        "label",
+        "probabilities",
+        "soft_logits",
+        "prediction",
+        "confidence"
+      ],
+      "count": 2075,
+      "shape": [
+        2075,
+        6
+      ],
+      "finite": true,
+      "unique_ids": 2075,
+      "id_digest_sha256": "f21eeaaf300afafc579773fe8bccb16282431fe6625ca6164de3e01c45f33d77",
+      "label_digest_sha256": "751373b4fb0293482383627afc351d9ce4f0a28b93eb0e2822dc9897b908c532"
+    },
+    "train_cache_alignment": {
+      "cache_labeled_ids": 6513,
+      "teacher_ids": 6513,
+      "same_id_set": true,
+      "all_labels_and_participants_match": true
+    }
+  }
+}

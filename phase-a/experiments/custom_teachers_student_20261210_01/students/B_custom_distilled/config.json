@@ -1,0 +1,24 @@
+{
+  "variant": "B_custom_distilled",
+  "seed": 20261212,
+  "batch_size": 64,
+  "steps_per_task_per_epoch": 32,
+  "max_epochs": 16,
+  "patience": 4,
+  "tasks": [
+    "activity_uci",
+    "activity_pamap",
+    "sleep",
+    "hr",
+    "wesad"
+  ],
+  "student": "one mask-aware shared TCN; 32-D latent; separate dataset heads",
+  "split_policy": "locked manifests; BIDSleep 6/2/2 subset",
+  "teacher_weights": {
+    "logit_kl": 0.2,
+    "feature_cosine": 0.1,
+    "statistics_masked_mse": 0.02,
+    "structural_masked_mse": 0.02
+  },
+  "teacher_targets_used": true
+}

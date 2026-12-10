@@ -1,0 +1,68 @@
+{
+  "source_root": "D:\\web projects\\wearable\\phase-a\\datasets\\raw\\wesad\\WESAD",
+  "window_seconds": 2.0,
+  "overlap_seconds": 1.0,
+  "class_names": [
+    "BASELINE",
+    "STRESS",
+    "AMUSEMENT",
+    "MEDITATION"
+  ],
+  "splits": {
+    "test": {
+      "S10": {
+        "labeled_windows": 3083,
+        "class_counts": {
+          "BASELINE": 1182,
+          "STRESS": 727,
+          "AMUSEMENT": 374,
+          "MEDITATION": 800
+        },
+        "sample_id_sha256": "9bfb314f0e1d90cf876f1a30e824fc1cf90ae7e651763d3752403d2a76dd3f0a",
+        "seconds": 2.5204305999795906,
+        "peak_process_rss_bytes": 587325440,
+        "cache_id_alignment": {
+          "labeled_ids": 3083,
+          "matched_ids": 3083,
+          "sha256": "9bfb314f0e1d90cf876f1a30e824fc1cf90ae7e651763d3752403d2a76dd3f0a"
+        }
+      },
+      "S4": {
+        "labeled_windows": 2980,
+        "class_counts": {
+          "BASELINE": 1160,
+          "STRESS": 637,
+          "AMUSEMENT": 374,
+          "MEDITATION": 809
+        },
+        "sample_id_sha256": "c172fda40dc4c20ff4834b1f0f98f8ca985f3411b8618e61e75ebf50360d2165",
+        "seconds": 3.046111400006339,
+        "peak_process_rss_bytes": 724361216,
+        "cache_id_alignment": {
+          "labeled_ids": 2980,
+          "matched_ids": 2980,
+          "sha256": "c172fda40dc4c20ff4834b1f0f98f8ca985f3411b8618e61e75ebf50360d2165"
+        }
+      },
+      "S6": {
+        "labeled_windows": 2999,
+        "class_counts": {
+          "BASELINE": 1182,
+          "STRESS": 652,
+          "AMUSEMENT": 374,
+          "MEDITATION": 791
+        },
+        "sample_id_sha256": "66b9a5eaf4f3435dfe25e6e6c3458ce2123fb7d4d11959aadca41c6a3f873f7f",
+        "seconds": 3.4994722999981605,
+        "peak_process_rss_bytes": 806817792,
+        "cache_id_alignment": {
+          "labeled_ids": 2999,
+          "matched_ids": 2999,
+          "sha256": "66b9a5eaf4f3435dfe25e6e6c3458ce2123fb7d4d11959aadca41c6a3f873f7f"
+        }
+      }
+    }
+  },
+  "peak_process_rss_bytes": 806817792,
+  "test_labels_processed": true
+}

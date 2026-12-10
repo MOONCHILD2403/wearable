@@ -1,0 +1,663 @@
+{
+  "status": "complete",
+  "patch_size": 32,
+  "preprocessing_version": "aligned10x256-validmask-v1",
+  "device": "cpu",
+  "started_utc": "2026-12-07T18:33:06Z",
+  "datasets": {
+    "uci_har": {
+      "sub_01": {
+        "split": "train",
+        "windows": 347,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_02": {
+        "split": "train",
+        "windows": 302,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_03": {
+        "split": "train",
+        "windows": 341,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_04": {
+        "split": "train",
+        "windows": 317,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_05": {
+        "split": "train",
+        "windows": 302,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_08": {
+        "split": "train",
+        "windows": 281,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_11": {
+        "split": "train",
+        "windows": 316,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_12": {
+        "split": "train",
+        "windows": 320,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_14": {
+        "split": "train",
+        "windows": 323,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_15": {
+        "split": "train",
+        "windows": 328,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_19": {
+        "split": "train",
+        "windows": 360,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_20": {
+        "split": "train",
+        "windows": 354,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_21": {
+        "split": "train",
+        "windows": 408,
+        "shards": 4,
+        "resumed_from_cache": true
+      },
+      "sub_22": {
+        "split": "train",
+        "windows": 321,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_23": {
+        "split": "train",
+        "windows": 372,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_25": {
+        "split": "train",
+        "windows": 409,
+        "shards": 4,
+        "resumed_from_cache": true
+      },
+      "sub_26": {
+        "split": "train",
+        "windows": 392,
+        "shards": 4,
+        "resumed_from_cache": true
+      },
+      "sub_27": {
+        "split": "train",
+        "windows": 376,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_29": {
+        "split": "train",
+        "windows": 344,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_06": {
+        "split": "validation",
+        "windows": 325,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_07": {
+        "split": "validation",
+        "windows": 308,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_13": {
+        "split": "validation",
+        "windows": 327,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_17": {
+        "split": "validation",
+        "windows": 368,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_30": {
+        "split": "validation",
+        "windows": 383,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_09": {
+        "split": "test",
+        "windows": 288,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_10": {
+        "split": "test",
+        "windows": 294,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_16": {
+        "split": "test",
+        "windows": 366,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_18": {
+        "split": "test",
+        "windows": 364,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_24": {
+        "split": "test",
+        "windows": 381,
+        "shards": 3,
+        "resumed_from_cache": true
+      },
+      "sub_28": {
+        "split": "test",
+        "windows": 382,
+        "shards": 3,
+        "resumed_from_cache": true
+      }
+    },
+    "pamap2": {
+      "subject101": {
+        "split": "train",
+        "windows": 2525,
+        "shards": 20,
+        "resumed_from_cache": true
+      },
+      "subject103": {
+        "split": "train",
+        "windows": 1757,
+        "shards": 14,
+        "resumed_from_cache": true
+      },
+      "subject104": {
+        "split": "train",
+        "windows": 2332,
+        "shards": 19,
+        "resumed_from_cache": true
+      },
+      "subject106": {
+        "split": "train",
+        "windows": 2522,
+        "shards": 20,
+        "resumed_from_cache": true
+      },
+      "subject107": {
+        "split": "train",
+        "windows": 2344,
+        "shards": 19,
+        "resumed_from_cache": true
+      },
+      "subject109": {
+        "split": "train",
+        "windows": 66,
+        "shards": 1,
+        "resumed_from_cache": true
+      },
+      "subject105": {
+        "split": "validation",
+        "windows": 2744,
+        "shards": 22,
+        "resumed_from_cache": true
+      },
+      "subject102": {
+        "split": "test",
+        "windows": 2657,
+        "shards": 21,
+        "resumed_from_cache": true
+      },
+      "subject108": {
+        "split": "test",
+        "windows": 2643,
+        "shards": 21,
+        "resumed_from_cache": true
+      }
+    },
+    "wesad": {
+      "S11": {
+        "split": "train",
+        "windows": 5232,
+        "shards": 41,
+        "resumed_from_cache": true
+      },
+      "S13": {
+        "split": "train",
+        "windows": 5536,
+        "shards": 44,
+        "resumed_from_cache": true
+      },
+      "S14": {
+        "split": "train",
+        "windows": 5547,
+        "shards": 44,
+        "resumed_from_cache": true
+      },
+      "S15": {
+        "split": "train",
+        "windows": 5251,
+        "shards": 42,
+        "resumed_from_cache": true
+      },
+      "S16": {
+        "split": "train",
+        "windows": 5630,
+        "shards": 44,
+        "resumed_from_cache": true
+      },
+      "S17": {
+        "split": "train",
+        "windows": 5919,
+        "shards": 47,
+        "resumed_from_cache": true
+      },
+      "S3": {
+        "split": "train",
+        "windows": 6492,
+        "shards": 51,
+        "resumed_from_cache": true
+      },
+      "S5": {
+        "split": "train",
+        "windows": 6257,
+        "shards": 49,
+        "resumed_from_cache": true
+      },
+      "S7": {
+        "split": "train",
+        "windows": 5237,
+        "shards": 41,
+        "resumed_from_cache": true
+      },
+      "S8": {
+        "split": "train",
+        "windows": 5465,
+        "shards": 43,
+        "resumed_from_cache": true
+      },
+      "S2": {
+        "split": "validation",
+        "windows": 6078,
+        "shards": 48,
+        "resumed_from_cache": true
+      },
+      "S9": {
+        "split": "validation",
+        "windows": 5222,
+        "shards": 41,
+        "resumed_from_cache": true
+      },
+      "S10": {
+        "split": "test",
+        "windows": 5495,
+        "shards": 43,
+        "resumed_from_cache": true
+      },
+      "S4": {
+        "split": "test",
+        "windows": 6422,
+        "shards": 51,
+        "resumed_from_cache": true
+      },
+      "S6": {
+        "split": "test",
+        "windows": 7070,
+        "shards": 56,
+        "resumed_from_cache": true
+      }
+    },
+    "ppg_dalia": {
+      "S10": {
+        "split": "train",
+        "windows": 5321,
+        "shards": 42,
+        "resumed_from_cache": true
+      },
+      "S11": {
+        "split": "train",
+        "windows": 4521,
+        "shards": 36,
+        "resumed_from_cache": true
+      },
+      "S12": {
+        "split": "train",
+        "windows": 3954,
+        "shards": 31,
+        "resumed_from_cache": true
+      },
+      "S13": {
+        "split": "train",
+        "windows": 4565,
+        "shards": 36,
+        "resumed_from_cache": true
+      },
+      "S14": {
+        "split": "train",
+        "windows": 4476,
+        "shards": 35,
+        "resumed_from_cache": true
+      },
+      "S15": {
+        "split": "train",
+        "windows": 3966,
+        "shards": 31,
+        "resumed_from_cache": true
+      },
+      "S3": {
+        "split": "train",
+        "windows": 4367,
+        "shards": 35,
+        "resumed_from_cache": true
+      },
+      "S5": {
+        "split": "train",
+        "windows": 4649,
+        "shards": 37,
+        "resumed_from_cache": true
+      },
+      "S7": {
+        "split": "train",
+        "windows": 4668,
+        "shards": 37
+      },
+      "S8": {
+        "split": "train",
+        "windows": 4037,
+        "shards": 32
+      },
+      "S2": {
+        "split": "validation",
+        "windows": 4099,
+        "shards": 33
+      },
+      "S9": {
+        "split": "validation",
+        "windows": 4277,
+        "shards": 34
+      },
+      "S1": {
+        "split": "test",
+        "windows": 4603,
+        "shards": 36
+      },
+      "S4": {
+        "split": "test",
+        "windows": 4572,
+        "shards": 36
+      },
+      "S6": {
+        "split": "test",
+        "windows": 2622,
+        "shards": 21
+      }
+    },
+    "bidsleep": {
+      "Bidslab00": {
+        "split": "train",
+        "windows": 6172,
+        "shards": 49
+      },
+      "Bidslab01": {
+        "split": "train",
+        "windows": 4338,
+        "shards": 34
+      },
+      "Bidslab02": {
+        "split": "train",
+        "windows": 5280,
+        "shards": 42
+      },
+      "Bidslab06": {
+        "split": "train",
+        "windows": 3317,
+        "shards": 26
+      },
+      "Bidslab08": {
+        "split": "train",
+        "windows": 5628,
+        "shards": 44
+      },
+      "Bidslab09": {
+        "split": "train",
+        "windows": 3769,
+        "shards": 30
+      },
+      "Bidslab13": {
+        "split": "train",
+        "windows": 6392,
+        "shards": 50
+      },
+      "Bidslab15": {
+        "split": "train",
+        "windows": 2427,
+        "shards": 19
+      },
+      "Bidslab17": {
+        "split": "train",
+        "windows": 4932,
+        "shards": 39
+      },
+      "Bidslab18": {
+        "split": "train",
+        "windows": 4793,
+        "shards": 38
+      },
+      "Bidslab20": {
+        "split": "train",
+        "windows": 4882,
+        "shards": 39
+      },
+      "Bidslab22": {
+        "split": "train",
+        "windows": 4116,
+        "shards": 33
+      },
+      "Bidslab30": {
+        "split": "train",
+        "windows": 6060,
+        "shards": 48
+      },
+      "Bidslab32": {
+        "split": "train",
+        "windows": 7150,
+        "shards": 56
+      },
+      "Bidslab34": {
+        "split": "train",
+        "windows": 5562,
+        "shards": 44
+      },
+      "Bidslab36": {
+        "split": "train",
+        "windows": 5282,
+        "shards": 42
+      },
+      "Bidslab39": {
+        "split": "train",
+        "windows": 3446,
+        "shards": 27
+      },
+      "Bidslab42": {
+        "split": "train",
+        "windows": 4077,
+        "shards": 32
+      },
+      "Bidslab43": {
+        "split": "train",
+        "windows": 5338,
+        "shards": 42
+      },
+      "Bidslab45": {
+        "split": "train",
+        "windows": 5082,
+        "shards": 40
+      },
+      "Bidslab47": {
+        "split": "train",
+        "windows": 4859,
+        "shards": 38
+      },
+      "Bidslab49": {
+        "split": "train",
+        "windows": 2369,
+        "shards": 19
+      },
+      "Bidslab50": {
+        "split": "train",
+        "windows": 3474,
+        "shards": 28
+      },
+      "Bidslab53": {
+        "split": "train",
+        "windows": 3474,
+        "shards": 28
+      },
+      "Bidslab55": {
+        "split": "train",
+        "windows": 3280,
+        "shards": 26
+      },
+      "Bidslab60": {
+        "split": "train",
+        "windows": 6204,
+        "shards": 49
+      },
+      "Bidslab63": {
+        "split": "train",
+        "windows": 2016,
+        "shards": 16
+      },
+      "Bidslab65": {
+        "split": "train",
+        "windows": 2666,
+        "shards": 21
+      },
+      "Bidslab66": {
+        "split": "train",
+        "windows": 4361,
+        "shards": 35
+      },
+      "Bidslab68": {
+        "split": "train",
+        "windows": 3067,
+        "shards": 24
+      },
+      "Bidslab10": {
+        "split": "validation",
+        "windows": 5540,
+        "shards": 44
+      },
+      "Bidslab11": {
+        "split": "validation",
+        "windows": 4926,
+        "shards": 39
+      },
+      "Bidslab14": {
+        "split": "validation",
+        "windows": 6205,
+        "shards": 49
+      },
+      "Bidslab19": {
+        "split": "validation",
+        "windows": 4889,
+        "shards": 39
+      },
+      "Bidslab35": {
+        "split": "validation",
+        "windows": 4176,
+        "shards": 33
+      },
+      "Bidslab44": {
+        "split": "validation",
+        "windows": 5931,
+        "shards": 47
+      },
+      "Bidslab51": {
+        "split": "validation",
+        "windows": 3383,
+        "shards": 27
+      },
+      "Bidslab62": {
+        "split": "validation",
+        "windows": 4171,
+        "shards": 33
+      },
+      "Bidslab07": {
+        "split": "test",
+        "windows": 6155,
+        "shards": 49
+      },
+      "Bidslab16": {
+        "split": "test",
+        "windows": 6268,
+        "shards": 49
+      },
+      "Bidslab31": {
+        "split": "test",
+        "windows": 4851,
+        "shards": 38
+      },
+      "Bidslab38": {
+        "split": "test",
+        "windows": 1992,
+        "shards": 16
+      },
+      "Bidslab40": {
+        "split": "test",
+        "windows": 6311,
+        "shards": 50
+      },
+      "Bidslab41": {
+        "split": "test",
+        "windows": 6850,
+        "shards": 54
+      },
+      "Bidslab52": {
+        "split": "test",
+        "windows": 5080,
+        "shards": 40
+      },
+      "Bidslab56": {
+        "split": "test",
+        "windows": 4049,
+        "shards": 32
+      },
+      "Bidslab64": {
+        "split": "test",
+        "windows": 3687,
+        "shards": 29
+      }
+    }
+  },
+  "peak_working_set_bytes": 2327412736,
+  "finished_utc": "2026-12-08T15:46:00Z"
+}

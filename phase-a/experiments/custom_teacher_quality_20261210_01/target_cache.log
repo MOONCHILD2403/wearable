@@ -1,0 +1,68 @@
+{
+  "datasets": {
+    "uci_har": {
+      "train": {
+        "shards": 60,
+        "windows": 6513,
+        "eligible_targets": 6513
+      },
+      "validation": {
+        "shards": 15,
+        "windows": 1711,
+        "eligible_targets": 1711
+      }
+    },
+    "pamap2": {
+      "train": {
+        "shards": 93,
+        "windows": 11546,
+        "eligible_targets": 11546
+      },
+      "validation": {
+        "shards": 22,
+        "windows": 2744,
+        "eligible_targets": 2744
+      }
+    },
+    "bidsleep": {
+      "train": {
+        "shards": 216,
+        "windows": 27316,
+        "eligible_targets": 26523
+      },
+      "validation": {
+        "shards": 88,
+        "windows": 11131,
+        "eligible_targets": 10822
+      }
+    },
+    "ppg_dalia": {
+      "train": {
+        "shards": 352,
+        "windows": 44524,
+        "eligible_targets": 44524
+      },
+      "validation": {
+        "shards": 67,
+        "windows": 8376,
+        "eligible_targets": 8376
+      }
+    },
+    "wesad": {
+      "train": {
+        "shards": 446,
+        "windows": 56566,
+        "eligible_targets": 30147
+      },
+      "validation": {
+        "shards": 89,
+        "windows": 11300,
+        "eligible_targets": 5899
+      }
+    }
+  },
+  "shard_records": 1448,
+  "hierarchy_reused": true,
+  "scaler_fit_split": "train_only",
+  "pretrained_sensorlm_used": false
+}

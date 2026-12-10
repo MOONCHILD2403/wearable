@@ -1,0 +1,16 @@
+{
+  "teacher": "hr",
+  "selected_epoch": 37,
+  "validation": {
+    "hr": {
+      "samples": 8376,
+      "mae": 6.406559495097017,
+      "rmse": 10.415941937472825,
+      "sample_id_sha256": "8588748849577cd62c3141d7fffc2231244e2975670de52f6524cb581555e099"
+    },
+    "selection_score": -0.2739182866731745
+  },
+  "test_evaluated": false,
+  "trained_from_random_init": true,
+  "test_split_opened": false
+}

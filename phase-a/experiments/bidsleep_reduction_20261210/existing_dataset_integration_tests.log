@@ -1,0 +1,11 @@
+test_all_participant_manifests_are_disjoint_and_complete (test_dataset_integration.TestDatasetIntegration.test_all_participant_manifests_are_disjoint_and_complete) ... ok
+test_bidsleep_actual_night_alignment_and_shapes (test_dataset_integration.TestDatasetIntegration.test_bidsleep_actual_night_alignment_and_shapes) ... ok
+test_bidsleep_missing_values_unknown_labels_and_missing_file (test_dataset_integration.TestDatasetIntegration.test_bidsleep_missing_values_unknown_labels_and_missing_file) ... ok
+test_ppg_dalia_archive_participant_window (test_dataset_integration.TestDatasetIntegration.test_ppg_dalia_archive_participant_window) ... ok
+test_rpeak_detector_matches_corrected_ppg_dalia_reference (test_dataset_integration.TestDatasetIntegration.test_rpeak_detector_matches_corrected_ppg_dalia_reference) ... ok
+test_wesad_ecg_hr_target_is_separate_from_affect_and_ecg_input (test_dataset_integration.TestDatasetIntegration.test_wesad_ecg_hr_target_is_separate_from_affect_and_ecg_input) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 22.564s
+
+OK

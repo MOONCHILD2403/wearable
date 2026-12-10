@@ -1,0 +1,976 @@
+{
+  "run_id": "slip_teacher_audit_20261209_01",
+  "seed": 42,
+  "artifact_inventory": [
+    {
+      "path": "checkpoints/slip_official/model.safetensors",
+      "exists": true,
+      "size_bytes": 2277499076,
+      "sha256": "8d02b61ec86d20aec08fbae5e14b2aabe7ab1bfe6bf2808b5395a8aa43f4fb99"
+    },
+    {
+      "path": "checkpoints/slip_official/config.json",
+      "exists": true,
+      "size_bytes": 720,
+      "sha256": "4f663f8dc6bb6018acae0ae35d994da9bc5c2370f874e653bad1d05ac3a805c5"
+    },
+    {
+      "path": "checkpoints/slip_official/data_processor.py",
+      "exists": true,
+      "size_bytes": 3322,
+      "sha256": "30a90988643cc959bb5f90452ce0a48bef40818d29e3277c8e49bfed580b6824"
+    },
+    {
+      "path": "phase-a/student/checkpoints/tiny_1d_cnn_uci_har_fp32.keras",
+      "exists": true,
+      "size_bytes": 131352,
+      "sha256": "b039fabc475c19d8b47d01375683ad92042248898d0975f1275a5b59a9c9ef2a"
+    },
+    {
+      "path": "phase-a/student/checkpoints/tiny_1d_cnn_uci_har_best.keras",
+      "exists": true,
+      "size_bytes": 131562,
+      "sha256": "df84afae137e4d3cbacc748b53f8adfd6316569faa45411d1afac4b8a83f9fb8"
+    },
+    {
+      "path": "phase-a/student/checkpoints/slip_multitask_distilled.pt",
+      "exists": true,
+      "size_bytes": 567215,
+      "sha256": "dcfbfdfae78a6be9dac73d446411c770d4bbb67096765a8ba294d7242266a084"
+    },
+    {
+      "path": "phase-a/student/checkpoints/slip_multitask_distilled_qat.weights.h5",
+      "exists": true,
+      "size_bytes": 329864,
+      "sha256": "ca2ee0fd1c2224925ddd8d012bb00c56c7517a82de5294d9a783be025312c5f7"
+    },
+    {
+      "path": "phase-a/student/slip_multitask_int8.tflite",
+      "exists": true,
+      "size_bytes": 90584,
+      "sha256": "01238cc5258d5fef6546fd96429f844f52e23673118c2771c5fbd9e1711038ae"
+    },
+    {
+      "path": "phase-a/student/model_int8.tflite",
+      "exists": true,
+      "size_bytes": 18568,
+      "sha256": "48e07d4fe0ef1f708e32767349bf496e2a4c1fee058eb8557d21e8c35e8bf56a"
+    },
+    {
+      "path": "phase-a/artifacts/student_evaluation_report.json",
+      "exists": true,
+      "size_bytes": 4412,
+      "sha256": "f427afc8fdef30dd979c14c71263968a2449d3bf6b2e1e6b8ab3f58f8d64f685"
+    },
+    {
+      "path": "phase-a/artifacts/slip_teacher_cache_report.json",
+      "exists": true,
+      "size_bytes": 14834,
+      "sha256": "950b51ea45f124228132fb394ef8b039d4ce6f781479e012c36fc925f2192496"
+    },
+    {
+      "path": "phase-a/artifacts/participant_split_manifests.json",
+      "exists": true,
+      "size_bytes": 6892,
+      "sha256": "358a79b513a1dd61d2150cbbc667757cda7ee73d3796d7a3debb8a913de7a240"
+    },
+    {
+      "path": "phase-a/artifacts/slip_multitask_quantization_evaluation.json",
+      "exists": true,
+      "size_bytes": 27188,
+      "sha256": "29af62dd7174085ef0990180947c8794f0d8f9a3cdc07ccb5099e7f2b3f0df31"
+    },
+    {
+      "path": "cache/slip_emb/extraction_run_state.json",
+      "exists": true,
+      "size_bytes": 138,
+      "sha256": "1e8c4fdfe1a9ef00c4d105ab6b81715b787d04726c5e8c95ecf24d4c68be58f3"
+    },
+    {
+      "path": "cache/slip_emb/uci_har/train/sub_01/shard_00000.npz",
+      "exists": true,
+      "size_bytes": 470872,
+      "sha256": "3cfc93ad6101c386d8143cc0739d0dd83891540263a1535b964998b605b99ac2"
+    }
+  ],
+  "original_checkpoints_preserved": true,
+  "cache": {
+    "status_from_extraction_report": "complete",
+    "patch_size": 32,
+    "preprocessing_version": "aligned10x256-validmask-v1",
+    "total_windows": 399716,
+    "total_shards": 3173,
+    "datasets": {
+      "uci_har": {
+        "participants_by_split": {
+          "train": 19,
+          "validation": 5,
+          "test": 6
+        },
+        "windows_by_split": {
+          "train": 6513,
+          "validation": 1711,
+          "test": 2075
+        },
+        "shards_by_split": {
+          "train": 60,
+          "validation": 15,
+          "test": 18
+        },
+        "total_windows": 10299,
+        "total_shards": 93
+      },
+      "pamap2": {
+        "participants_by_split": {
+          "train": 6,
+          "validation": 1,
+          "test": 2
+        },
+        "windows_by_split": {
+          "train": 11546,
+          "validation": 2744,
+          "test": 5300
+        },
+        "shards_by_split": {
+          "train": 93,
+          "validation": 22,
+          "test": 42
+        },
+        "total_windows": 19590,
+        "total_shards": 157
+      },
+      "wesad": {
+        "participants_by_split": {
+          "train": 10,
+          "validation": 2,
+          "test": 3
+        },
+        "windows_by_split": {
+          "train": 56566,
+          "validation": 11300,
+          "test": 18987
+        },
+        "shards_by_split": {
+          "train": 446,
+          "validation": 89,
+          "test": 150
+        },
+        "total_windows": 86853,
+        "total_shards": 685
+      },
+      "bidsleep": {
+        "participants_by_split": {
+          "train": 30,
+          "validation": 8,
+          "test": 9
+        },
+        "windows_by_split": {
+          "train": 133813,
+          "validation": 39221,
+          "test": 45243
+        },
+        "shards_by_split": {
+          "train": 1058,
+          "validation": 311,
+          "test": 357
+        },
+        "total_windows": 218277,
+        "total_shards": 1726
+      },
+      "ppg_dalia": {
+        "participants_by_split": {
+          "train": 10,
+          "validation": 2,
+          "test": 3
+        },
+        "windows_by_split": {
+          "train": 44524,
+          "validation": 8376,
+          "test": 11797
+        },
+        "shards_by_split": {
+          "train": 352,
+          "validation": 67,
+          "test": 93
+        },
+        "total_windows": 64697,
+        "total_shards": 512
+      }
+    },
+    "completeness_errors": [],
+    "representative_shards": [
+      {
+        "path": "cache\\slip_emb\\bidsleep\\train\\Bidslab00\\shard_00000.npz",
+        "rows": 128,
+        "embedding_shape": [
+          128,
+          640
+        ],
+        "signal_shape": [
+          128,
+          10,
+          256
+        ],
+        "mask_shape": [
+          128,
+          320
+        ],
+        "metadata_fields": [
+          "channel_order",
+          "dataset",
+          "grid_size",
+          "modality",
+          "participant_id",
+          "patch_size",
+          "preprocessing_version",
+          "split",
+          "window_id",
+          "window_idx"
+        ]
+      },
+      {
+        "path": "cache\\slip_emb\\bidsleep\\validation\\Bidslab10\\shard_00000.npz",
+        "rows": 128,
+        "embedding_shape": [
+          128,
+          640
+        ],
+        "signal_shape": [
+          128,
+          10,
+          256
+        ],
+        "mask_shape": [
+          128,
+          320
+        ],
+        "metadata_fields": [
+          "channel_order",
+          "dataset",
+          "grid_size",
+          "modality",
+          "participant_id",
+          "patch_size",
+          "preprocessing_version",
+          "split",
+          "window_id",
+          "window_idx"
+        ]
+      },
+      {
+        "path": "cache\\slip_emb\\bidsleep\\test\\Bidslab07\\shard_00000.npz",
+        "rows": 128,
+        "embedding_shape": [
+          128,
+          640
+        ],
+        "signal_shape": [
+          128,
+          10,
+          256
+        ],
+        "mask_shape": [
+          128,
+          320
+        ],
+        "metadata_fields": [
+          "channel_order",
+          "dataset",
+          "grid_size",
+          "modality",
+          "participant_id",
+          "patch_size",
+          "preprocessing_version",
+          "split",
+          "window_id",
+          "window_idx"
+        ]
+      },
+      {
+        "path": "cache\\slip_emb\\pamap2\\train\\subject101\\shard_00000.npz",
+        "rows": 128,
+        "embedding_shape": [
+          128,
+          640
+        ],
+        "signal_shape": [
+          128,
+          10,
+          256
+        ],
+        "mask_shape": [
+          128,
+          320
+        ],
+        "metadata_fields": [
+          "channel_order",
+          "dataset",
+          "grid_size",
+          "modality",
+          "participant_id",
+          "patch_size",
+          "preprocessing_version",
+          "split",
+          "window_id",
+          "window_idx"
+        ]
+      },
+      {
+        "path": "cache\\slip_emb\\pamap2\\validation\\subject105\\shard_00000.npz",
+        "rows": 128,
+        "embedding_shape": [
+          128,
+          640
+        ],
+        "signal_shape": [
+          128,
+          10,
+          256
+        ],
+        "mask_shape": [
+          128,
+          320
+        ],
+        "metadata_fields": [
+          "channel_order",
+          "dataset",
+          "grid_size",
+          "modality",
+          "participant_id",
+          "patch_size",
+          "preprocessing_version",
+          "split",
+          "window_id",
+          "window_idx"
+        ]
+      },
+      {
+        "path": "cache\\slip_emb\\pamap2\\test\\subject102\\shard_00000.npz",
+        "rows": 128,
+        "embedding_shape": [
+          128,
+          640
+        ],
+        "signal_shape": [
+          128,
+          10,
+          256
+        ],
+        "mask_shape": [
+          128,
+          320
+        ],
+        "metadata_fields": [
+          "channel_order",
+          "dataset",
+          "grid_size",
+          "modality",
+          "participant_id",
+          "patch_size",
+          "preprocessing_version",
+          "split",
+          "window_id",
+          "window_idx"
+        ]
+      },
+      {
+        "path": "cache\\slip_emb\\ppg_dalia\\train\\S10\\shard_00000.npz",
+        "rows": 128,
+        "embedding_shape": [
+          128,
+          640
+        ],
+        "signal_shape": [
+          128,
+          10,
+          256
+        ],
+        "mask_shape": [
+          128,
+          320
+        ],
+        "metadata_fields": [
+          "channel_order",
+          "dataset",
+          "grid_size",
+          "modality",
+          "participant_id",
+          "patch_size",
+          "preprocessing_version",
+          "split",
+          "window_id",
+          "window_idx"
+        ]
+      },
+      {
+        "path": "cache\\slip_emb\\ppg_dalia\\validation\\S2\\shard_00000.npz",
+        "rows": 128,
+        "embedding_shape": [
+          128,
+          640
+        ],
+        "signal_shape": [
+          128,
+          10,
+          256
+        ],
+        "mask_shape": [
+          128,
+          320
+        ],
+        "metadata_fields": [
+          "channel_order",
+          "dataset",
+          "grid_size",
+          "modality",
+          "participant_id",
+          "patch_size",
+          "preprocessing_version",
+          "split",
+          "window_id",
+          "window_idx"
+        ]
+      },
+      {
+        "path": "cache\\slip_emb\\ppg_dalia\\test\\S1\\shard_00000.npz",
+        "rows": 128,
+        "embedding_shape": [
+          128,
+          640
+        ],
+        "signal_shape": [
+          128,
+          10,
+          256
+        ],
+        "mask_shape": [
+          128,
+          320
+        ],
+        "metadata_fields": [
+          "channel_order",
+          "dataset",
+          "grid_size",
+          "modality",
+          "participant_id",
+          "patch_size",
+          "preprocessing_version",
+          "split",
+          "window_id",
+          "window_idx"
+        ]
+      },
+      {
+        "path": "cache\\slip_emb\\uci_har\\train\\sub_01\\shard_00000.npz",
+        "rows": 128,
+        "embedding_shape": [
+          128,
+          640
+        ],
+        "signal_shape": [
+          128,
+          10,
+          256
+        ],
+        "mask_shape": [
+          128,
+          320
+        ],
+        "metadata_fields": [
+          "channel_order",
+          "dataset",
+          "grid_size",
+          "modality",
+          "participant_id",
+          "patch_size",
+          "preprocessing_version",
+          "split",
+          "window_id",
+          "window_idx"
+        ]
+      },
+      {
+        "path": "cache\\slip_emb\\uci_har\\validation\\sub_06\\shard_00000.npz",
+        "rows": 128,
+        "embedding_shape": [
+          128,
+          640
+        ],
+        "signal_shape": [
+          128,
+          10,
+          256
+        ],
+        "mask_shape": [
+          128,
+          320
+        ],
+        "metadata_fields": [
+          "channel_order",
+          "dataset",
+          "grid_size",
+          "modality",
+          "participant_id",
+          "patch_size",
+          "preprocessing_version",
+          "split",
+          "window_id",
+          "window_idx"
+        ]
+      },
+      {
+        "path": "cache\\slip_emb\\uci_har\\test\\sub_09\\shard_00000.npz",
+        "rows": 128,
+        "embedding_shape": [
+          128,
+          640
+        ],
+        "signal_shape": [
+          128,
+          10,
+          256
+        ],
+        "mask_shape": [
+          128,
+          320
+        ],
+        "metadata_fields": [
+          "channel_order",
+          "dataset",
+          "grid_size",
+          "modality",
+          "participant_id",
+          "patch_size",
+          "preprocessing_version",
+          "split",
+          "window_id",
+          "window_idx"
+        ]
+      },
+      {
+        "path": "cache\\slip_emb\\wesad\\train\\S11\\shard_00000.npz",
+        "rows": 128,
+        "embedding_shape": [
+          128,
+          640
+        ],
+        "signal_shape": [
+          128,
+          10,
+          256
+        ],
+        "mask_shape": [
+          128,
+          320
+        ],
+        "metadata_fields": [
+          "channel_order",
+          "dataset",
+          "grid_size",
+          "modality",
+          "participant_id",
+          "patch_size",
+          "preprocessing_version",
+          "split",
+          "window_id",
+          "window_idx"
+        ]
+      },
+      {
+        "path": "cache\\slip_emb\\wesad\\validation\\S2\\shard_00000.npz",
+        "rows": 128,
+        "embedding_shape": [
+          128,
+          640
+        ],
+        "signal_shape": [
+          128,
+          10,
+          256
+        ],
+        "mask_shape": [
+          128,
+          320
+        ],
+        "metadata_fields": [
+          "channel_order",
+          "dataset",
+          "grid_size",
+          "modality",
+          "participant_id",
+          "patch_size",
+          "preprocessing_version",
+          "split",
+          "window_id",
+          "window_idx"
+        ]
+      },
+      {
+        "path": "cache\\slip_emb\\wesad\\test\\S10\\shard_00000.npz",
+        "rows": 128,
+        "embedding_shape": [
+          128,
+          640
+        ],
+        "signal_shape": [
+          128,
+          10,
+          256
+        ],
+        "mask_shape": [
+          128,
+          320
+        ],
+        "metadata_fields": [
+          "channel_order",
+          "dataset",
+          "grid_size",
+          "modality",
+          "participant_id",
+          "patch_size",
+          "preprocessing_version",
+          "split",
+          "window_id",
+          "window_idx"
+        ]
+      }
+    ]
+  },
+  "participant_splits": {
+    "schema_version": 1,
+    "seed": 42,
+    "test_ratio": 0.2,
+    "validation_ratio_of_remaining": 0.2,
+    "policy": "participant split before overlapping window generation",
+    "normalization_policy": "fit per task using training participants only",
+    "datasets": {
+      "uci_har": {
+        "task": "activity_class",
+        "label_space": [
+          "WALKING",
+          "WALKING_UPSTAIRS",
+          "WALKING_DOWNSTAIRS",
+          "SITTING",
+          "STANDING",
+          "LAYING"
+        ],
+        "participant_count": 30,
+        "participants": [
+          "sub_01",
+          "sub_02",
+          "sub_03",
+          "sub_04",
+          "sub_05",
+          "sub_06",
+          "sub_07",
+          "sub_08",
+          "sub_09",
+          "sub_10",
+          "sub_11",
+          "sub_12",
+          "sub_13",
+          "sub_14",
+          "sub_15",
+          "sub_16",
+          "sub_17",
+          "sub_18",
+          "sub_19",
+          "sub_20",
+          "sub_21",
+          "sub_22",
+          "sub_23",
+          "sub_24",
+          "sub_25",
+          "sub_26",
+          "sub_27",
+          "sub_28",
+          "sub_29",
+          "sub_30"
+        ],
+        "splits": {
+          "train": [
+            "sub_01",
+            "sub_02",
+            "sub_03",
+            "sub_04",
+            "sub_05",
+            "sub_08",
+            "sub_11",
+            "sub_12",
+            "sub_14",
+            "sub_15",
+            "sub_19",
+            "sub_20",
+            "sub_21",
+            "sub_22",
+            "sub_23",
+            "sub_25",
+            "sub_26",
+            "sub_27",
+            "sub_29"
+          ],
+          "validation": [
+            "sub_06",
+            "sub_07",
+            "sub_13",
+            "sub_17",
+            "sub_30"
+          ],
+          "test": [
+            "sub_09",
+            "sub_10",
+            "sub_16",
+            "sub_18",
+            "sub_24",
+            "sub_28"
+          ]
+        }
+      },
+      "pamap2": {
+        "task": "pamap2_activity",
+        "label_space": "PAMAP2_ACTIVITIES (native adapter mapping)",
+        "participant_count": 9,
+        "participants": [
+          "subject101",
+          "subject102",
+          "subject103",
+          "subject104",
+          "subject105",
+          "subject106",
+          "subject107",
+          "subject108",
+          "subject109"
+        ],
+        "splits": {
+          "train": [
+            "subject101",
+            "subject103",
+            "subject104",
+            "subject106",
+            "subject107",
+            "subject109"
+          ],
+          "validation": [
+            "subject105"
+          ],
+          "test": [
+            "subject102",
+            "subject108"
+          ]
+        }
+      },
+      "wesad": {
+        "task": "wesad_affect",
+        "label_space": [
+          "BASELINE",
+          "STRESS",
+          "AMUSEMENT",
+          "MEDITATION"
+        ],
+        "participant_count": 15,
+        "participants": [
+          "S10",
+          "S11",
+          "S13",
+          "S14",
+          "S15",
+          "S16",
+          "S17",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S8",
+          "S9"
+        ],
+        "splits": {
+          "train": [
+            "S11",
+            "S13",
+            "S14",
+            "S15",
+            "S16",
+            "S17",
+            "S3",
+            "S5",
+            "S7",
+            "S8"
+          ],
+          "validation": [
+            "S2",
+            "S9"
+          ],
+          "test": [
+            "S10",
+            "S4",
+            "S6"
+          ]
+        }
+      },
+      "bidsleep": {
+        "task": "sleep_stage",
+        "label_space": [
+          "WAKE",
+          "N1",
+          "N2",
+          "N3",
+          "REM",
+          "UNKNOWN"
+        ],
+        "participant_count": 47,
+        "participants": [
+          "Bidslab00",
+          "Bidslab01",
+          "Bidslab02",
+          "Bidslab06",
+          "Bidslab07",
+          "Bidslab08",
+          "Bidslab09",
+          "Bidslab10",
+          "Bidslab11",
+          "Bidslab13",
+          "Bidslab14",
+          "Bidslab15",
+          "Bidslab16",
+          "Bidslab17",
+          "Bidslab18",
+          "Bidslab19",
+          "Bidslab20",
+          "Bidslab22",
+          "Bidslab30",
+          "Bidslab31",
+          "Bidslab32",
+          "Bidslab34",
+          "Bidslab35",
+          "Bidslab36",
+          "Bidslab38",
+          "Bidslab39",
+          "Bidslab40",
+          "Bidslab41",
+          "Bidslab42",
+          "Bidslab43",
+          "Bidslab44",
+          "Bidslab45",
+          "Bidslab47",
+          "Bidslab49",
+          "Bidslab50",
+          "Bidslab51",
+          "Bidslab52",
+          "Bidslab53",
+          "Bidslab55",
+          "Bidslab56",
+          "Bidslab60",
+          "Bidslab62",
+          "Bidslab63",
+          "Bidslab64",
+          "Bidslab65",
+          "Bidslab66",
+          "Bidslab68"
+        ],
+        "splits": {
+          "train": [
+            "Bidslab00",
+            "Bidslab01",
+            "Bidslab02",
+            "Bidslab06",
+            "Bidslab08",
+            "Bidslab09",
+            "Bidslab13",
+            "Bidslab15",
+            "Bidslab17",
+            "Bidslab18",
+            "Bidslab20",
+            "Bidslab22",
+            "Bidslab30",
+            "Bidslab32",
+            "Bidslab34",
+            "Bidslab36",
+            "Bidslab39",
+            "Bidslab42",
+            "Bidslab43",
+            "Bidslab45",
+            "Bidslab47",
+            "Bidslab49",
+            "Bidslab50",
+            "Bidslab53",
+            "Bidslab55",
+            "Bidslab60",
+            "Bidslab63",
+            "Bidslab65",
+            "Bidslab66",
+            "Bidslab68"
+          ],
+          "validation": [
+            "Bidslab10",
+            "Bidslab11",
+            "Bidslab14",
+            "Bidslab19",
+            "Bidslab35",
+            "Bidslab44",
+            "Bidslab51",
+            "Bidslab62"
+          ],
+          "test": [
+            "Bidslab07",
+            "Bidslab16",
+            "Bidslab31",
+            "Bidslab38",
+            "Bidslab40",
+            "Bidslab41",
+            "Bidslab52",
+            "Bidslab56",
+            "Bidslab64"
+          ]
+        }
+      },
+      "ppg_dalia": {
+        "task": "heart_rate_regression",
+        "label_space": "ECG-derived HR in BPM, one target per 8-second window with 2-second shift",
+        "participant_count": 15,
+        "participants": [
+          "S1",
+          "S10",
+          "S11",
+          "S12",
+          "S13",
+          "S14",
+          "S15",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S8",
+          "S9"
+        ],
+        "splits": {
+          "train": [
+            "S10",
+            "S11",
+            "S12",
+            "S13",
+            "S14",
+            "S15",
+            "S3",
+            "S5",
+            "S7",
+            "S8"
+          ],
+          "validation": [
+            "S2",
+            "S9"
+          ],
+          "test": [
+            "S1",
+            "S4",
+            "S6"
+          ]
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 2.9437383000040427
+}

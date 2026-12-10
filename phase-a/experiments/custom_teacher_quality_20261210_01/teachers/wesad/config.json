@@ -1,0 +1,25 @@
+{
+  "teacher": "wesad",
+  "tasks": [
+    "wesad"
+  ],
+  "seed": 20261218,
+  "batch_size": 64,
+  "steps_per_task_per_epoch": 64,
+  "max_epochs": 40,
+  "patience": 8,
+  "input_shape": [
+    10,
+    256
+  ],
+  "split_policy": "existing participant manifests; BIDSleep 6/2/2 subset",
+  "initialization": "random",
+  "architecture": {
+    "activity": "UCI HAR baseline-inspired Conv1D 16/32, max-pool, Conv1D 32; other domains dilated TCN; domain dropout"
+  },
+  "class_weight_power": {
+    "wesad": 1.0
+  },
+  "batch_sampler": "same participant-uniform policy; within-batch shard grouping; lazy cache capacity 256",
+  "scheduler": "ReduceLROnPlateau on validation selection score"
+}

@@ -1,0 +1,17 @@
+Openbox-Message: Unable to find a valid menu file "/var/lib/openbox/debian-menu.xml"
+Xlib:  extension "DPMS" missing on display ":0".
+
+The VNC desktop is:      e0fc130802d5:0
+PORT=5900
+[1/7] Building CXX object CMakeFiles/app.dir/src/main.cpp.obj
+[2/7] Linking CXX static library app/libapp.a
+[3/7] Linking CXX executable zephyr/zephyr_pre0.elf
+[4/7] Generating linker.cmd
+[5/7] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
+[6/7] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+[7/7] Linking CXX executable zephyr/zephyr.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:      391008 B         1 MB     37.29%
+             RAM:      145152 B       256 KB     55.37%
+        IDT_LIST:           0 B        32 KB      0.00%
+Generating files from /workspace/virtual-watch/firmware_multitask/build/zephyr/zephyr.elf for board: nrf52840dk/nrf52840

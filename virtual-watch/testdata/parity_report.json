@@ -1,0 +1,192 @@
+{
+  "source": "held-out UCI HAR test participants only",
+  "test_window_count": 2075,
+  "firmware_window_count": 6,
+  "all_six_classes_represented": true,
+  "exact_output_agreement": {
+    "count": 6,
+    "total": 6,
+    "fraction": 1.0
+  },
+  "predicted_class_agreement": {
+    "count": 6,
+    "total": 6,
+    "fraction": 1.0
+  },
+  "firmware_vectors": [
+    {
+      "firmware_slot": 0,
+      "test_window_index": 71,
+      "subject": "sub_09",
+      "true_class_id": 0,
+      "true_class": "WALKING",
+      "python_output_int8": [
+        125,
+        -128,
+        -125,
+        -128,
+        -128,
+        -128
+      ],
+      "firmware_output_int8": [
+        125,
+        -128,
+        -125,
+        -128,
+        -128,
+        -128
+      ],
+      "output_exact_match": true,
+      "python_predicted_class_id": 0,
+      "firmware_predicted_class_id": 0,
+      "predicted_class_match": true,
+      "zephyr_timer_ticks": 548,
+      "renode_timer_latency_us": 16723
+    },
+    {
+      "firmware_slot": 1,
+      "test_window_index": 104,
+      "subject": "sub_09",
+      "true_class_id": 1,
+      "true_class": "WALKING_UPSTAIRS",
+      "python_output_int8": [
+        -128,
+        -126,
+        126,
+        -128,
+        -128,
+        -128
+      ],
+      "firmware_output_int8": [
+        -128,
+        -126,
+        126,
+        -128,
+        -128,
+        -128
+      ],
+      "output_exact_match": true,
+      "python_predicted_class_id": 2,
+      "firmware_predicted_class_id": 2,
+      "predicted_class_match": true,
+      "zephyr_timer_ticks": 547,
+      "renode_timer_latency_us": 16693
+    },
+    {
+      "firmware_slot": 2,
+      "test_window_index": 97,
+      "subject": "sub_09",
+      "true_class_id": 2,
+      "true_class": "WALKING_DOWNSTAIRS",
+      "python_output_int8": [
+        -126,
+        -128,
+        126,
+        -128,
+        -128,
+        -128
+      ],
+      "firmware_output_int8": [
+        -126,
+        -128,
+        126,
+        -128,
+        -128,
+        -128
+      ],
+      "output_exact_match": true,
+      "python_predicted_class_id": 2,
+      "firmware_predicted_class_id": 2,
+      "predicted_class_match": true,
+      "zephyr_timer_ticks": 547,
+      "renode_timer_latency_us": 16693
+    },
+    {
+      "firmware_slot": 3,
+      "test_window_index": 22,
+      "subject": "sub_09",
+      "true_class_id": 3,
+      "true_class": "SITTING",
+      "python_output_int8": [
+        -128,
+        -128,
+        -128,
+        109,
+        -109,
+        -128
+      ],
+      "firmware_output_int8": [
+        -128,
+        -128,
+        -128,
+        109,
+        -109,
+        -128
+      ],
+      "output_exact_match": true,
+      "python_predicted_class_id": 3,
+      "firmware_predicted_class_id": 3,
+      "predicted_class_match": true,
+      "zephyr_timer_ticks": 547,
+      "renode_timer_latency_us": 16693
+    },
+    {
+      "firmware_slot": 4,
+      "test_window_index": 0,
+      "subject": "sub_09",
+      "true_class_id": 4,
+      "true_class": "STANDING",
+      "python_output_int8": [
+        -128,
+        -128,
+        -128,
+        -82,
+        82,
+        -128
+      ],
+      "firmware_output_int8": [
+        -128,
+        -128,
+        -128,
+        -82,
+        82,
+        -128
+      ],
+      "output_exact_match": true,
+      "python_predicted_class_id": 4,
+      "firmware_predicted_class_id": 4,
+      "predicted_class_match": true,
+      "zephyr_timer_ticks": 547,
+      "renode_timer_latency_us": 16693
+    },
+    {
+      "firmware_slot": 5,
+      "test_window_index": 47,
+      "subject": "sub_09",
+      "true_class_id": 5,
+      "true_class": "LAYING",
+      "python_output_int8": [
+        -128,
+        -128,
+        -128,
+        -128,
+        -128,
+        127
+      ],
+      "firmware_output_int8": [
+        -128,
+        -128,
+        -128,
+        -128,
+        -128,
+        127
+      ],
+      "output_exact_match": true,
+      "python_predicted_class_id": 5,
+      "firmware_predicted_class_id": 5,
+      "predicted_class_match": true,
+      "zephyr_timer_ticks": 544,
+      "renode_timer_latency_us": 16601
+    }
+  ]
+}

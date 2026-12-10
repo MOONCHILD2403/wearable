@@ -1,0 +1,304 @@
+{
+  "same_test_windows_as_fp32": true,
+  "test_subjects": [
+    "sub_09",
+    "sub_10",
+    "sub_16",
+    "sub_18",
+    "sub_24",
+    "sub_28"
+  ],
+  "test_window_count": 2075,
+  "fp32": {
+    "accuracy": 0.7951807228915663,
+    "macro_f1": 0.7957336793721049,
+    "per_class": [
+      {
+        "class": "WALKING",
+        "precision": 0.9603174603174603,
+        "recall": 0.7469135802469136,
+        "f1": 0.8402777777777779,
+        "support": 324
+      },
+      {
+        "class": "WALKING_UPSTAIRS",
+        "precision": 0.8546099290780141,
+        "recall": 0.765079365079365,
+        "f1": 0.8073701842546063,
+        "support": 315
+      },
+      {
+        "class": "WALKING_DOWNSTAIRS",
+        "precision": 0.6408450704225352,
+        "recall": 0.9646643109540636,
+        "f1": 0.770098730606488,
+        "support": 283
+      },
+      {
+        "class": "SITTING",
+        "precision": 0.7206349206349206,
+        "recall": 0.6135135135135135,
+        "f1": 0.6627737226277373,
+        "support": 370
+      },
+      {
+        "class": "STANDING",
+        "precision": 0.6921296296296297,
+        "recall": 0.770618556701031,
+        "f1": 0.7292682926829268,
+        "support": 388
+      },
+      {
+        "class": "LAYING",
+        "precision": 1.0,
+        "recall": 0.9316455696202531,
+        "f1": 0.964613368283093,
+        "support": 395
+      }
+    ],
+    "confusion_matrix": [
+      [
+        242,
+        2,
+        80,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        241,
+        73,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        2,
+        273,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        227,
+        133,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        88,
+        299,
+        0
+      ],
+      [
+        0,
+        27,
+        0,
+        0,
+        0,
+        368
+      ]
+    ]
+  },
+  "int8": {
+    "accuracy": 0.7932530120481928,
+    "macro_f1": 0.7940320219853371,
+    "per_class": [
+      {
+        "class": "WALKING",
+        "precision": 0.9455252918287937,
+        "recall": 0.75,
+        "f1": 0.8364888123924268,
+        "support": 324
+      },
+      {
+        "class": "WALKING_UPSTAIRS",
+        "precision": 0.8602150537634409,
+        "recall": 0.7619047619047619,
+        "f1": 0.8080808080808081,
+        "support": 315
+      },
+      {
+        "class": "WALKING_DOWNSTAIRS",
+        "precision": 0.6389548693586699,
+        "recall": 0.950530035335689,
+        "f1": 0.7642045454545455,
+        "support": 283
+      },
+      {
+        "class": "SITTING",
+        "precision": 0.7116564417177914,
+        "recall": 0.6270270270270271,
+        "f1": 0.6666666666666666,
+        "support": 370
+      },
+      {
+        "class": "STANDING",
+        "precision": 0.6933962264150944,
+        "recall": 0.7577319587628866,
+        "f1": 0.7241379310344828,
+        "support": 388
+      },
+      {
+        "class": "LAYING",
+        "precision": 1.0,
+        "recall": 0.9316455696202531,
+        "f1": 0.964613368283093,
+        "support": 395
+      }
+    ],
+    "confusion_matrix": [
+      [
+        243,
+        2,
+        79,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        240,
+        73,
+        0,
+        0,
+        0
+      ],
+      [
+        12,
+        2,
+        269,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        232,
+        130,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        94,
+        294,
+        0
+      ],
+      [
+        0,
+        27,
+        0,
+        0,
+        0,
+        368
+      ]
+    ]
+  },
+  "accuracy_change_percentage_points": -0.1927710843373509,
+  "macro_f1_change": -0.001701657386767863,
+  "prediction_agreement": {
+    "count": 2054,
+    "total": 2075,
+    "fraction": 0.9898795180722891,
+    "percent": 98.98795180722891,
+    "fp32_vs_int8_confusion_matrix": [
+      [
+        251,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        279,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        5,
+        0,
+        421,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        314,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        11,
+        421,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        368
+      ]
+    ]
+  },
+  "probability_error": {
+    "mae": 0.002665983745828271,
+    "rmse": 0.01201679278165102,
+    "max_absolute_error": 0.21055597066879272,
+    "absolute_error_percentiles": {
+      "50": 2.3456655071640853e-06,
+      "90": 0.0039052963256835938,
+      "95": 0.008753780275583267,
+      "99": 0.06034746766090393,
+      "100": 0.21055597066879272
+    },
+    "mean_absolute_error_per_class": [
+      0.00228837039321661,
+      0.0019991635344922543,
+      0.0025713564828038216,
+      0.0039742328226566315,
+      0.004474710673093796,
+      0.0006880526780150831
+    ],
+    "mean_max_probability_change_per_window": 0.009033318608999252,
+    "worst_case": {
+      "test_window_index": 648,
+      "true_class": "SITTING",
+      "fp32_predicted_class": "SITTING",
+      "int8_predicted_class": "STANDING",
+      "probability_class_with_largest_error": "STANDING",
+      "fp32_probability": 0.4144440293312073,
+      "int8_probability": 0.625,
+      "absolute_error": 0.21055597066879272
+    },
+    "interpretation": "Absolute differences between dequantized INT8 softmax probabilities and FP32 softmax probabilities on the same windows."
+  },
+  "io_quantization": {
+    "input_scale": 0.06036198139190674,
+    "input_zero_point": -4,
+    "output_scale": 0.00390625,
+    "output_zero_point": -128
+  }
+}

@@ -1,0 +1,1493 @@
+{
+  "benchmark": "UCI HAR",
+  "quantization": "post-training full integer INT8",
+  "source_fp32_model": "student\\checkpoints\\tiny_1d_cnn_uci_har_fp32.keras",
+  "tflite_model": "student\\model_int8.tflite",
+  "c_header": "student\\model_int8.h",
+  "tflite_file_size_bytes": 18568,
+  "c_header_size_bytes": 116279,
+  "calibration": {
+    "source": "UCI HAR training participants only",
+    "participants": [
+      "sub_01",
+      "sub_02",
+      "sub_03",
+      "sub_04",
+      "sub_05",
+      "sub_08",
+      "sub_11",
+      "sub_12",
+      "sub_14",
+      "sub_15",
+      "sub_19",
+      "sub_20",
+      "sub_21",
+      "sub_22",
+      "sub_23",
+      "sub_25",
+      "sub_26",
+      "sub_27",
+      "sub_29"
+    ],
+    "participant_count": 19,
+    "window_count": 256,
+    "all_training_participants_represented": true,
+    "training_normalization_means": [
+      0.8021920323371887,
+      0.03890248015522957,
+      0.10697632282972336,
+      0.06717345863580704,
+      -0.11966852098703384,
+      0.02351134456694126
+    ],
+    "training_normalization_scales": [
+      0.41647055745124817,
+      0.41619718074798584,
+      0.3260478675365448,
+      23.482563018798828,
+      22.037525177001953,
+      15.041505813598633
+    ],
+    "validation_or_test_used": false,
+    "seed": 42
+  },
+  "resources": {
+    "parameter_count": 7302,
+    "macs_per_window": 506208,
+    "tflite_weight_tensor_bytes": 7200,
+    "tflite_bias_tensor_bytes": 408
+  },
+  "input": {
+    "name": "serving_default_sensor_window:0",
+    "shape": [
+      1,
+      100,
+      12
+    ],
+    "dtype": "int8",
+    "scale": 0.06036198139190674,
+    "zero_point": -4
+  },
+  "output": {
+    "name": "StatefulPartitionedCall_1:0",
+    "shape": [
+      1,
+      6
+    ],
+    "dtype": "int8",
+    "scale": 0.00390625,
+    "zero_point": -128
+  },
+  "tensor_details": [
+    {
+      "index": 0,
+      "name": "serving_default_sensor_window:0",
+      "shape": [
+        1,
+        100,
+        12
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.06036198139190674
+      ],
+      "zero_points": [
+        -4
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 1,
+      "name": "arith.constant2",
+      "shape": [],
+      "dtype": "int32",
+      "scales": [],
+      "zero_points": [],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 2,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv1_1/convolution/Squeeze",
+      "shape": [
+        3
+      ],
+      "dtype": "int32",
+      "scales": [],
+      "zero_points": [],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 3,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv2_1/convolution/Squeeze",
+      "shape": [
+        3
+      ],
+      "dtype": "int32",
+      "scales": [],
+      "zero_points": [],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 4,
+      "name": "arith.constant1",
+      "shape": [],
+      "dtype": "int32",
+      "scales": [],
+      "zero_points": [],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 5,
+      "name": "arith.constant",
+      "shape": [
+        3
+      ],
+      "dtype": "int32",
+      "scales": [],
+      "zero_points": [],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 6,
+      "name": "tiny_1d_cnn_activity_classifier_1/activity_class_1/BiasAdd",
+      "shape": [
+        6
+      ],
+      "dtype": "int32",
+      "scales": [
+        0.001248198444955051,
+        0.0011039103846997023,
+        0.0009498897707089782,
+        0.0009785342263057828,
+        0.0010721491416916251,
+        0.001040541916154325
+      ],
+      "zero_points": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 7,
+      "name": "tiny_1d_cnn_activity_classifier_1/activity_class_1/MatMul",
+      "shape": [
+        6,
+        16
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.0059491354040801525,
+        0.005261433310806751,
+        0.004527343437075615,
+        0.004663867875933647,
+        0.0051100533455610275,
+        0.004959407728165388
+      ],
+      "zero_points": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 8,
+      "name": "tiny_1d_cnn_activity_classifier_1/dense_1/Relu;tiny_1d_cnn_activity_classifier_1/dense_1/BiasAdd",
+      "shape": [
+        16
+      ],
+      "dtype": "int32",
+      "scales": [
+        0.0004141523677390069,
+        0.0004074138996656984,
+        0.0003103502094745636,
+        0.000446059595560655,
+        0.0005422043614089489,
+        0.0004352893156465143,
+        0.0003782240382861346,
+        0.00039496575482189655,
+        0.0005241514882072806,
+        0.0005326814134605229,
+        0.00035208737244829535,
+        0.0003082543262280524,
+        0.00034273514756932855,
+        0.0005562121514230967,
+        0.0003775441145990044,
+        0.00031054168357513845
+      ],
+      "zero_points": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 9,
+      "name": "tiny_1d_cnn_activity_classifier_1/dense_1/MatMul",
+      "shape": [
+        16,
+        32
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.0036783686373382807,
+        0.003618519753217697,
+        0.0027564310003072023,
+        0.0039617582224309444,
+        0.004815685097128153,
+        0.0038661002181470394,
+        0.0033592646941542625,
+        0.0035079591907560825,
+        0.004655345343053341,
+        0.004731105640530586,
+        0.0031271271873265505,
+        0.0027378161903470755,
+        0.0030440636910498142,
+        0.004940098151564598,
+        0.003353225765749812,
+        0.00275813159532845
+      ],
+      "zero_points": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 10,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv3_1/Relu;tiny_1d_cnn_activity_classifier_1/conv3_1/BiasAdd;tiny_1d_cnn_activity_classifier_1/conv3_1/convolution/Squeeze;tiny_1d_cnn_activity_classifier_1/conv3_1/Squeeze;tiny_1d_cnn_activity_classifier_1/conv3_1/convolution",
+      "shape": [
+        32
+      ],
+      "dtype": "int32",
+      "scales": [
+        0.0001890391285996884,
+        9.96526432572864e-05,
+        0.00016839240561239421,
+        0.0001588551385793835,
+        0.0002677856246009469,
+        0.00016797705029603094,
+        0.00010054728772956878,
+        0.00016901714843697846,
+        0.0001713097153697163,
+        0.000283437519101426,
+        9.628741099731997e-05,
+        0.00018028230988420546,
+        0.00019642524421215057,
+        0.00021671192371286452,
+        0.000225010298890993,
+        0.00018732443277258426,
+        0.00025280623231083155,
+        0.00021802703849971294,
+        0.00030745798721909523,
+        0.00018358242232352495,
+        9.058584691956639e-05,
+        0.0002860635577235371,
+        0.00016155187040567398,
+        0.00017825332179199904,
+        0.00013854805729351938,
+        0.00019095531024504453,
+        0.00013282732106745243,
+        0.00020054868946317583,
+        0.00017131645290646702,
+        0.0001778534788172692,
+        0.00015588468522764742,
+        0.00014884366828482598
+      ],
+      "zero_points": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 11,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv3_1/convolution",
+      "shape": [
+        32,
+        1,
+        3,
+        32
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.0028239728417247534,
+        0.0014886672142893076,
+        0.0025155404582619667,
+        0.0023730674292892218,
+        0.004000332206487656,
+        0.0025093357544392347,
+        0.0015020319260656834,
+        0.0025248732417821884,
+        0.002559120999649167,
+        0.004234149120748043,
+        0.0014383955858647823,
+        0.0026931585744023323,
+        0.002934310818091035,
+        0.0032373645808547735,
+        0.0033613303676247597,
+        0.0027983577456325293,
+        0.003776561701670289,
+        0.0032570105977356434,
+        0.00459298025816679,
+        0.0027424574363976717,
+        0.0013532224111258984,
+        0.004273378290235996,
+        0.002413352718576789,
+        0.002662848448380828,
+        0.00206970889121294,
+        0.0028525979723781347,
+        0.001984249334782362,
+        0.0029959091916680336,
+        0.0025592215824872255,
+        0.0026568754110485315,
+        0.0023286931682378054,
+        0.002223510527983308
+      ],
+      "zero_points": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 12,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv2_1/Relu;tiny_1d_cnn_activity_classifier_1/conv2_1/BiasAdd;tiny_1d_cnn_activity_classifier_1/conv2_1/convolution/Squeeze;tiny_1d_cnn_activity_classifier_1/conv2_1/Squeeze;tiny_1d_cnn_activity_classifier_1/conv2_1/convolution",
+      "shape": [
+        32
+      ],
+      "dtype": "int32",
+      "scales": [
+        0.00013411631516646594,
+        0.00013857476005796343,
+        6.693023897241801e-05,
+        0.00011152695515193045,
+        0.00011594398529268801,
+        0.00012168291868874803,
+        0.00014095807273406535,
+        0.00019761771545745432,
+        0.000128763698739931,
+        0.00013394661073107272,
+        7.899770571384579e-05,
+        0.000107798827229999,
+        0.0001154877754743211,
+        0.00011392940359655768,
+        0.00014365567767526954,
+        0.00011352879664627835,
+        0.000128028288600035,
+        0.0001117168358177878,
+        0.00010320713772671297,
+        9.339198004454374e-05,
+        0.0001189598988275975,
+        0.00012842616706620902,
+        0.00016562831297051162,
+        0.00012803511344827712,
+        0.0001185598666779697,
+        0.00010597080108709633,
+        0.0001159304374596104,
+        0.00010903999645961449,
+        0.00024849551846273243,
+        0.00013544074317906052,
+        0.0001481485232943669,
+        0.00011488613381516188
+      ],
+      "zero_points": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 13,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv2_1/convolution",
+      "shape": [
+        32,
+        1,
+        5,
+        16
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.002454654313623905,
+        0.0025362547021359205,
+        0.001224985928274691,
+        0.002041214145720005,
+        0.0021220564376562834,
+        0.0022270928602665663,
+        0.0025798750575631857,
+        0.0036168841179460287,
+        0.002356688492000103,
+        0.002451548120006919,
+        0.0014458498917520046,
+        0.0019729803316295147,
+        0.0021137066651135683,
+        0.0020851846784353256,
+        0.0026292477268725634,
+        0.0020778526086360216,
+        0.002343228552490473,
+        0.0020446893759071827,
+        0.0018889412749558687,
+        0.0017092999769374728,
+        0.002177254995331168,
+        0.002350510796532035,
+        0.003031400265172124,
+        0.0023433533497154713,
+        0.0021699334029108286,
+        0.001939523033797741,
+        0.002121808473020792,
+        0.001995696686208248,
+        0.004548071417957544,
+        0.002478894544765353,
+        0.0027114776894450188,
+        0.002102695172652602
+      ],
+      "zero_points": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 14,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv1_1/Relu;tiny_1d_cnn_activity_classifier_1/conv1_1/BiasAdd;tiny_1d_cnn_activity_classifier_1/conv1_1/convolution/Squeeze;tiny_1d_cnn_activity_classifier_1/conv1_1/Squeeze;tiny_1d_cnn_activity_classifier_1/conv1_1/convolution",
+      "shape": [
+        16
+      ],
+      "dtype": "int32",
+      "scales": [
+        0.0001924149109981954,
+        0.0001558015210321173,
+        0.00012702401727437973,
+        0.00026622909354045987,
+        0.00014131414354778826,
+        0.00013276416575536132,
+        0.00017468948499299586,
+        0.00016294528904836625,
+        0.00017267552902922034,
+        0.00019100512145087123,
+        0.00015528463700320572,
+        0.00019190256716683507,
+        0.000159778370289132,
+        0.00016572965250816196,
+        0.0001856244052760303,
+        0.00018287613056600094
+      ],
+      "zero_points": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 15,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv1_1/convolution",
+      "shape": [
+        16,
+        1,
+        5,
+        12
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.0031876838766038418,
+        0.002581120003014803,
+        0.0021043713204562664,
+        0.004410542547702789,
+        0.002341111656278372,
+        0.00219946657307446,
+        0.0028940315824002028,
+        0.0026994687505066395,
+        0.0028606669511646032,
+        0.003164328169077635,
+        0.002572556957602501,
+        0.00317919603548944,
+        0.0026470033917576075,
+        0.002745596691966057,
+        0.0030751873273402452,
+        0.0030296575278043747
+      ],
+      "zero_points": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 16,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv1_1/convolution/ExpandDims",
+      "shape": [
+        1,
+        1,
+        100,
+        12
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.06036198139190674
+      ],
+      "zero_points": [
+        -4
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 17,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv1_1/Relu;tiny_1d_cnn_activity_classifier_1/conv1_1/BiasAdd;tiny_1d_cnn_activity_classifier_1/conv1_1/convolution/Squeeze;tiny_1d_cnn_activity_classifier_1/conv1_1/Squeeze;tiny_1d_cnn_activity_classifier_1/conv1_1/convolution1",
+      "shape": [
+        1,
+        1,
+        100,
+        16
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.05463755875825882
+      ],
+      "zero_points": [
+        -128
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 18,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv1_1/Relu;tiny_1d_cnn_activity_classifier_1/conv1_1/BiasAdd;tiny_1d_cnn_activity_classifier_1/conv1_1/convolution/Squeeze;tiny_1d_cnn_activity_classifier_1/conv1_1/Squeeze",
+      "shape": [
+        1,
+        100,
+        16
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.05463755875825882
+      ],
+      "zero_points": [
+        -128
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 19,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv2_1/convolution/ExpandDims",
+      "shape": [
+        1,
+        1,
+        100,
+        16
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.05463755875825882
+      ],
+      "zero_points": [
+        -128
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 20,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv2_1/Relu;tiny_1d_cnn_activity_classifier_1/conv2_1/BiasAdd;tiny_1d_cnn_activity_classifier_1/conv2_1/convolution/Squeeze;tiny_1d_cnn_activity_classifier_1/conv2_1/Squeeze;tiny_1d_cnn_activity_classifier_1/conv2_1/convolution1",
+      "shape": [
+        1,
+        1,
+        100,
+        32
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.06694084405899048
+      ],
+      "zero_points": [
+        -128
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 21,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv2_1/Relu;tiny_1d_cnn_activity_classifier_1/conv2_1/BiasAdd;tiny_1d_cnn_activity_classifier_1/conv2_1/convolution/Squeeze;tiny_1d_cnn_activity_classifier_1/conv2_1/Squeeze",
+      "shape": [
+        1,
+        100,
+        32
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.06694084405899048
+      ],
+      "zero_points": [
+        -128
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 22,
+      "name": "tiny_1d_cnn_activity_classifier_1/pool_1/MaxPool1d/ExpandDims",
+      "shape": [
+        1,
+        1,
+        100,
+        32
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.06694084405899048
+      ],
+      "zero_points": [
+        -128
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 23,
+      "name": "tiny_1d_cnn_activity_classifier_1/pool_1/MaxPool1d",
+      "shape": [
+        1,
+        1,
+        50,
+        32
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.06694084405899048
+      ],
+      "zero_points": [
+        -128
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 24,
+      "name": "tiny_1d_cnn_activity_classifier_1/pool_1/MaxPool1d/Squeeze",
+      "shape": [
+        1,
+        50,
+        32
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.06694084405899048
+      ],
+      "zero_points": [
+        -128
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 25,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv3_1/convolution/ExpandDims",
+      "shape": [
+        1,
+        1,
+        50,
+        32
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.06694084405899048
+      ],
+      "zero_points": [
+        -128
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 26,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv3_1/Relu;tiny_1d_cnn_activity_classifier_1/conv3_1/BiasAdd;tiny_1d_cnn_activity_classifier_1/conv3_1/convolution/Squeeze;tiny_1d_cnn_activity_classifier_1/conv3_1/Squeeze;tiny_1d_cnn_activity_classifier_1/conv3_1/convolution1",
+      "shape": [
+        1,
+        1,
+        50,
+        32
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.18280087411403656
+      ],
+      "zero_points": [
+        -128
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 27,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv3_1/Relu;tiny_1d_cnn_activity_classifier_1/conv3_1/BiasAdd;tiny_1d_cnn_activity_classifier_1/conv3_1/convolution/Squeeze;tiny_1d_cnn_activity_classifier_1/conv3_1/Squeeze",
+      "shape": [
+        1,
+        50,
+        32
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.18280087411403656
+      ],
+      "zero_points": [
+        -128
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 28,
+      "name": "tiny_1d_cnn_activity_classifier_1/global_average_pool_1/Mean",
+      "shape": [
+        1,
+        32
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.11259131878614426
+      ],
+      "zero_points": [
+        -128
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 29,
+      "name": "tiny_1d_cnn_activity_classifier_1/dense_1/MatMul;tiny_1d_cnn_activity_classifier_1/dense_1/Relu;tiny_1d_cnn_activity_classifier_1/dense_1/BiasAdd",
+      "shape": [
+        1,
+        16
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.209811732172966
+      ],
+      "zero_points": [
+        -128
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 30,
+      "name": "tiny_1d_cnn_activity_classifier_1/activity_class_1/MatMul;tiny_1d_cnn_activity_classifier_1/activity_class_1/BiasAdd",
+      "shape": [
+        1,
+        6
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.5096079111099243
+      ],
+      "zero_points": [
+        69
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 31,
+      "name": "StatefulPartitionedCall_1:0",
+      "shape": [
+        1,
+        6
+      ],
+      "dtype": "int8",
+      "scales": [
+        0.00390625
+      ],
+      "zero_points": [
+        -128
+      ],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 32,
+      "name": "",
+      "shape": [
+        1,
+        1,
+        100,
+        60
+      ],
+      "dtype": "int8",
+      "scales": [],
+      "zero_points": [],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 33,
+      "name": "",
+      "shape": [
+        1,
+        1,
+        100,
+        80
+      ],
+      "dtype": "int8",
+      "scales": [],
+      "zero_points": [],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 34,
+      "name": "",
+      "shape": [
+        1,
+        1,
+        50,
+        96
+      ],
+      "dtype": "int8",
+      "scales": [],
+      "zero_points": [],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 35,
+      "name": "",
+      "shape": [
+        3
+      ],
+      "dtype": "int32",
+      "scales": [],
+      "zero_points": [],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 36,
+      "name": "",
+      "shape": [
+        1
+      ],
+      "dtype": "int32",
+      "scales": [],
+      "zero_points": [],
+      "quantized_dimension": 0
+    },
+    {
+      "index": 37,
+      "name": "",
+      "shape": [
+        32
+      ],
+      "dtype": "int32",
+      "scales": [],
+      "zero_points": [],
+      "quantized_dimension": 0
+    }
+  ],
+  "activation_tensor_types": [
+    "int8"
+  ],
+  "activation_tensor_details": [
+    {
+      "index": 0,
+      "name": "serving_default_sensor_window:0",
+      "dtype": "int8"
+    },
+    {
+      "index": 16,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv1_1/convolution/ExpandDims",
+      "dtype": "int8"
+    },
+    {
+      "index": 17,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv1_1/Relu;tiny_1d_cnn_activity_classifier_1/conv1_1/BiasAdd;tiny_1d_cnn_activity_classifier_1/conv1_1/convolution/Squeeze;tiny_1d_cnn_activity_classifier_1/conv1_1/Squeeze;tiny_1d_cnn_activity_classifier_1/conv1_1/convolution1",
+      "dtype": "int8"
+    },
+    {
+      "index": 18,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv1_1/Relu;tiny_1d_cnn_activity_classifier_1/conv1_1/BiasAdd;tiny_1d_cnn_activity_classifier_1/conv1_1/convolution/Squeeze;tiny_1d_cnn_activity_classifier_1/conv1_1/Squeeze",
+      "dtype": "int8"
+    },
+    {
+      "index": 19,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv2_1/convolution/ExpandDims",
+      "dtype": "int8"
+    },
+    {
+      "index": 20,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv2_1/Relu;tiny_1d_cnn_activity_classifier_1/conv2_1/BiasAdd;tiny_1d_cnn_activity_classifier_1/conv2_1/convolution/Squeeze;tiny_1d_cnn_activity_classifier_1/conv2_1/Squeeze;tiny_1d_cnn_activity_classifier_1/conv2_1/convolution1",
+      "dtype": "int8"
+    },
+    {
+      "index": 21,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv2_1/Relu;tiny_1d_cnn_activity_classifier_1/conv2_1/BiasAdd;tiny_1d_cnn_activity_classifier_1/conv2_1/convolution/Squeeze;tiny_1d_cnn_activity_classifier_1/conv2_1/Squeeze",
+      "dtype": "int8"
+    },
+    {
+      "index": 22,
+      "name": "tiny_1d_cnn_activity_classifier_1/pool_1/MaxPool1d/ExpandDims",
+      "dtype": "int8"
+    },
+    {
+      "index": 23,
+      "name": "tiny_1d_cnn_activity_classifier_1/pool_1/MaxPool1d",
+      "dtype": "int8"
+    },
+    {
+      "index": 24,
+      "name": "tiny_1d_cnn_activity_classifier_1/pool_1/MaxPool1d/Squeeze",
+      "dtype": "int8"
+    },
+    {
+      "index": 25,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv3_1/convolution/ExpandDims",
+      "dtype": "int8"
+    },
+    {
+      "index": 26,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv3_1/Relu;tiny_1d_cnn_activity_classifier_1/conv3_1/BiasAdd;tiny_1d_cnn_activity_classifier_1/conv3_1/convolution/Squeeze;tiny_1d_cnn_activity_classifier_1/conv3_1/Squeeze;tiny_1d_cnn_activity_classifier_1/conv3_1/convolution1",
+      "dtype": "int8"
+    },
+    {
+      "index": 27,
+      "name": "tiny_1d_cnn_activity_classifier_1/conv3_1/Relu;tiny_1d_cnn_activity_classifier_1/conv3_1/BiasAdd;tiny_1d_cnn_activity_classifier_1/conv3_1/convolution/Squeeze;tiny_1d_cnn_activity_classifier_1/conv3_1/Squeeze",
+      "dtype": "int8"
+    },
+    {
+      "index": 28,
+      "name": "tiny_1d_cnn_activity_classifier_1/global_average_pool_1/Mean",
+      "dtype": "int8"
+    },
+    {
+      "index": 29,
+      "name": "tiny_1d_cnn_activity_classifier_1/dense_1/MatMul;tiny_1d_cnn_activity_classifier_1/dense_1/Relu;tiny_1d_cnn_activity_classifier_1/dense_1/BiasAdd",
+      "dtype": "int8"
+    },
+    {
+      "index": 30,
+      "name": "tiny_1d_cnn_activity_classifier_1/activity_class_1/MatMul;tiny_1d_cnn_activity_classifier_1/activity_class_1/BiasAdd",
+      "dtype": "int8"
+    },
+    {
+      "index": 31,
+      "name": "StatefulPartitionedCall_1:0",
+      "dtype": "int8"
+    }
+  ],
+  "weight_tensor_types": [
+    "int8"
+  ],
+  "bias_tensor_types": [
+    "int32"
+  ],
+  "parameter_count": 7302,
+  "macs_per_window": 506208,
+  "tflite_weight_tensor_bytes": 7200,
+  "tflite_bias_tensor_bytes": 408,
+  "operator_list": [
+    "EXPAND_DIMS",
+    "CONV_2D",
+    "RESHAPE",
+    "EXPAND_DIMS",
+    "CONV_2D",
+    "RESHAPE",
+    "EXPAND_DIMS",
+    "MAX_POOL_2D",
+    "RESHAPE",
+    "EXPAND_DIMS",
+    "CONV_2D",
+    "RESHAPE",
+    "MEAN",
+    "FULLY_CONNECTED",
+    "FULLY_CONNECTED",
+    "SOFTMAX"
+  ],
+  "tflm_compatibility": {
+    "all_operators_in_tflm_builtin_allowlist": true,
+    "operators_missing_from_allowlist": [],
+    "allowlist": [
+      "CONV_2D",
+      "DEQUANTIZE",
+      "EXPAND_DIMS",
+      "FULLY_CONNECTED",
+      "MAX_POOL_2D",
+      "MEAN",
+      "QUANTIZE",
+      "RESHAPE",
+      "SOFTMAX"
+    ],
+    "verification_scope": "Every emitted builtin is present in the TensorFlow Lite Micro mutable operator resolver and has a reference kernel for the model's INT8 path.",
+    "cortex_m4f_note": "The graph uses builtins suitable for a Cortex-M4F TFLM build. CMSIS-NN acceleration is build/operator-shape dependent and has not been compiled or measured here.",
+    "target_execution": "Not compiled or invoked on hardware/emulator; that verification belongs to Step 6."
+  },
+  "c_header_symbol": "g_model_int8",
+  "latency_ram_energy": "Not measured; reserved for the firmware profiling stage.",
+  "test_evaluation": {
+    "same_test_windows_as_fp32": true,
+    "test_subjects": [
+      "sub_09",
+      "sub_10",
+      "sub_16",
+      "sub_18",
+      "sub_24",
+      "sub_28"
+    ],
+    "test_window_count": 2075,
+    "fp32": {
+      "accuracy": 0.7951807228915663,
+      "macro_f1": 0.7957336793721049,
+      "per_class": [
+        {
+          "class": "WALKING",
+          "precision": 0.9603174603174603,
+          "recall": 0.7469135802469136,
+          "f1": 0.8402777777777779,
+          "support": 324
+        },
+        {
+          "class": "WALKING_UPSTAIRS",
+          "precision": 0.8546099290780141,
+          "recall": 0.765079365079365,
+          "f1": 0.8073701842546063,
+          "support": 315
+        },
+        {
+          "class": "WALKING_DOWNSTAIRS",
+          "precision": 0.6408450704225352,
+          "recall": 0.9646643109540636,
+          "f1": 0.770098730606488,
+          "support": 283
+        },
+        {
+          "class": "SITTING",
+          "precision": 0.7206349206349206,
+          "recall": 0.6135135135135135,
+          "f1": 0.6627737226277373,
+          "support": 370
+        },
+        {
+          "class": "STANDING",
+          "precision": 0.6921296296296297,
+          "recall": 0.770618556701031,
+          "f1": 0.7292682926829268,
+          "support": 388
+        },
+        {
+          "class": "LAYING",
+          "precision": 1.0,
+          "recall": 0.9316455696202531,
+          "f1": 0.964613368283093,
+          "support": 395
+        }
+      ],
+      "confusion_matrix": [
+        [
+          242,
+          2,
+          80,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          241,
+          73,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          2,
+          273,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          227,
+          133,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          88,
+          299,
+          0
+        ],
+        [
+          0,
+          27,
+          0,
+          0,
+          0,
+          368
+        ]
+      ]
+    },
+    "int8": {
+      "accuracy": 0.7932530120481928,
+      "macro_f1": 0.7940320219853371,
+      "per_class": [
+        {
+          "class": "WALKING",
+          "precision": 0.9455252918287937,
+          "recall": 0.75,
+          "f1": 0.8364888123924268,
+          "support": 324
+        },
+        {
+          "class": "WALKING_UPSTAIRS",
+          "precision": 0.8602150537634409,
+          "recall": 0.7619047619047619,
+          "f1": 0.8080808080808081,
+          "support": 315
+        },
+        {
+          "class": "WALKING_DOWNSTAIRS",
+          "precision": 0.6389548693586699,
+          "recall": 0.950530035335689,
+          "f1": 0.7642045454545455,
+          "support": 283
+        },
+        {
+          "class": "SITTING",
+          "precision": 0.7116564417177914,
+          "recall": 0.6270270270270271,
+          "f1": 0.6666666666666666,
+          "support": 370
+        },
+        {
+          "class": "STANDING",
+          "precision": 0.6933962264150944,
+          "recall": 0.7577319587628866,
+          "f1": 0.7241379310344828,
+          "support": 388
+        },
+        {
+          "class": "LAYING",
+          "precision": 1.0,
+          "recall": 0.9316455696202531,
+          "f1": 0.964613368283093,
+          "support": 395
+        }
+      ],
+      "confusion_matrix": [
+        [
+          243,
+          2,
+          79,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          240,
+          73,
+          0,
+          0,
+          0
+        ],
+        [
+          12,
+          2,
+          269,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          232,
+          130,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          94,
+          294,
+          0
+        ],
+        [
+          0,
+          27,
+          0,
+          0,
+          0,
+          368
+        ]
+      ]
+    },
+    "accuracy_change_percentage_points": -0.1927710843373509,
+    "macro_f1_change": -0.001701657386767863,
+    "prediction_agreement": {
+      "count": 2054,
+      "total": 2075,
+      "fraction": 0.9898795180722891,
+      "percent": 98.98795180722891,
+      "fp32_vs_int8_confusion_matrix": [
+        [
+          251,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          279,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          5,
+          0,
+          421,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          314,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          11,
+          421,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          368
+        ]
+      ]
+    },
+    "probability_error": {
+      "mae": 0.002665983745828271,
+      "rmse": 0.01201679278165102,
+      "max_absolute_error": 0.21055597066879272,
+      "absolute_error_percentiles": {
+        "50": 2.3456655071640853e-06,
+        "90": 0.0039052963256835938,
+        "95": 0.008753780275583267,
+        "99": 0.06034746766090393,
+        "100": 0.21055597066879272
+      },
+      "mean_absolute_error_per_class": [
+        0.00228837039321661,
+        0.0019991635344922543,
+        0.0025713564828038216,
+        0.0039742328226566315,
+        0.004474710673093796,
+        0.0006880526780150831
+      ],
+      "mean_max_probability_change_per_window": 0.009033318608999252,
+      "worst_case": {
+        "test_window_index": 648,
+        "true_class": "SITTING",
+        "fp32_predicted_class": "SITTING",
+        "int8_predicted_class": "STANDING",
+        "probability_class_with_largest_error": "STANDING",
+        "fp32_probability": 0.4144440293312073,
+        "int8_probability": 0.625,
+        "absolute_error": 0.21055597066879272
+      },
+      "interpretation": "Absolute differences between dequantized INT8 softmax probabilities and FP32 softmax probabilities on the same windows."
+    },
+    "io_quantization": {
+      "input_scale": 0.06036198139190674,
+      "input_zero_point": -4,
+      "output_scale": 0.00390625,
+      "output_zero_point": -128
+    }
+  }
+}

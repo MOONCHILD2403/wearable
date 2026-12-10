@@ -1,0 +1,49 @@
+{
+  "artifacts": [
+    {
+      "path": "phase-a/artifacts/quantization_report.json",
+      "size_bytes": 35402,
+      "sha256": "5af70b72f2b771613bc61f89c2f8324d7ba23c7519606309878d6e76bcf955c8"
+    },
+    {
+      "path": "phase-a/artifacts/slip_distillation_report.json",
+      "size_bytes": 34312,
+      "sha256": "218d7fc960e10059413c79f98c73cf43763244ab4d4a124f8d8f72377a867077"
+    },
+    {
+      "path": "phase-a/artifacts/slip_distillation_training.json",
+      "size_bytes": 8307,
+      "sha256": "9b83ab9c482b5f638ce525b4cfca75f3cefe5034e0bf0e5df89a5e18f6043f59"
+    },
+    {
+      "path": "phase-a/artifacts/slip_multitask_quantization_report.json",
+      "size_bytes": 21450,
+      "sha256": "ef03a2ff460c697e772eb3af2ad9da73af5c5fc369e166b222f0a46667439c12"
+    },
+    {
+      "path": "phase-a/student/model_int8.h",
+      "size_bytes": 116279,
+      "sha256": "bccfd4b4dee577fa8208dcfc511dea103e7b96660c24ca5762a9b3a64f8ec418"
+    },
+    {
+      "path": "phase-a/student/quantize.py",
+      "size_bytes": 12403,
+      "sha256": "6034921235779086e26b791f6dda092ec7749bb2497406942b65fe60476d511c"
+    },
+    {
+      "path": "phase-a/student/evaluate_quantized.py",
+      "size_bytes": 6402,
+      "sha256": "edd724a8890f83123d931faacc51a3f60ac9818ddadb9c4971263da63b44860d"
+    },
+    {
+      "path": "phase-a/student/evaluate_multitask_int8.py",
+      "size_bytes": 8504,
+      "sha256": "58ec247fd1595c88d2c7522b96569f39337a50b9a975598ac304c91e08b7fe3f"
+    },
+    {
+      "path": "phase-a/student/qat_multitask.py",
+      "size_bytes": 10592,
+      "sha256": "723a6b49e64169b79d4b8eaba6b906e9a410807c75323288ac4ebfdcd296a498"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "dataset": "UCI HAR",
+  "purpose": "held-out test parity only",
+  "test_subjects": [
+    "sub_09",
+    "sub_10",
+    "sub_16",
+    "sub_18",
+    "sub_24",
+    "sub_28"
+  ],
+  "window_count": 2075,
+  "shape": [
+    1,
+    100,
+    12
+  ],
+  "channel_order": [
+    "accel_x",
+    "accel_y",
+    "accel_z",
+    "gyro_x",
+    "gyro_y",
+    "gyro_z",
+    "accel_valid_x",
+    "accel_valid_y",
+    "accel_valid_z",
+    "gyro_valid_x",
+    "gyro_valid_y",
+    "gyro_valid_z"
+  ],
+  "normalization": "training-participant valid samples only; means and scales recorded in Phase A quantization report",
+  "training_normalization_means": [
+    0.8021920323371887,
+    0.03890248015522957,
+    0.10697632282972336,
+    0.06717345863580704,
+    -0.11966852098703384,
+    0.02351134456694126
+  ],
+  "training_normalization_scales": [
+    0.41647055745124817,
+    0.41619718074798584,
+    0.3260478675365448,
+    23.482563018798828,
+    22.037525177001953,
+    15.041505813598633
+  ],
+  "validity_masks": "preserved as channels 6-11; UCI HAR source adapter marks all six channels valid",
+  "input_dtype": "int8",
+  "input_scale": 0.06036198139190674,
+  "input_zero_point": -4,
+  "output_dtype": "int8",
+  "output_scale": 0.00390625,
+  "output_zero_point": -128,
+  "firmware_vectors": [
+    {
+      "test_index": 71,
+      "true_class_id": 0,
+      "class": "WALKING",
+      "subject": "sub_09"
+    },
+    {
+      "test_index": 104,
+      "true_class_id": 1,
+      "class": "WALKING_UPSTAIRS",
+      "subject": "sub_09"
+    },
+    {
+      "test_index": 97,
+      "true_class_id": 2,
+      "class": "WALKING_DOWNSTAIRS",
+      "subject": "sub_09"
+    },
+    {
+      "test_index": 22,
+      "true_class_id": 3,
+      "class": "SITTING",
+      "subject": "sub_09"
+    },
+    {
+      "test_index": 0,
+      "true_class_id": 4,
+      "class": "STANDING",
+      "subject": "sub_09"
+    },
+    {
+      "test_index": 47,
+      "true_class_id": 5,
+      "class": "LAYING",
+      "subject": "sub_09"
+    }
+  ],
+  "artifacts": {
+    "full_test_set": "virtual-watch\\testdata\\uci_har_test_int8.npz",
+    "firmware_header": "virtual-watch\\firmware\\generated\\uci_har_test_vectors.h"
+  }
+}

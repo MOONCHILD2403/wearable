@@ -1,0 +1,20 @@
+# Local dataset locations observed during the December 2026 integration audit.
+# Override bidsleep_root / ppg_dalia_archive with BIDSLEEP_ROOT / PPG_DALIA_ARCHIVE.
+# PPG-DaLiA remains in the original ZIP and is read participant-by-participant.
+datasets:
+  bidsleep:
+    root: "D:/Datasets/BIDSleep_subset_10"
+    label_source: "expert_label"
+    timezone: "America/New_York"
+    epoch_seconds: 30
+  ppg_dalia:
+    archive: "D:/Datasets/data.zip"
+    internal_root: "PPG_FieldStudy"
+    window_seconds: 8
+    step_seconds: 2
+  uci_har:
+    root: "phase-a/datasets/raw/uci_har"
+  pamap2:
+    root: "phase-a/datasets/raw/pamap2"
+  wesad:
+    root: "phase-a/datasets/raw/wesad"

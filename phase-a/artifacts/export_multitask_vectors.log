@@ -1,0 +1,347 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796757075.882223    8884 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796757081.213328    8884 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+C:\Users\hp\AppData\Roaming\Python\Python312\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+{
+  "source": "held-out test participant cache only",
+  "vector_count": 26,
+  "windows": [
+    {
+      "dataset": "uci_har",
+      "task": "uci_har",
+      "participant": "sub_09",
+      "window_index": 0,
+      "class_id": 4,
+      "label": "STANDING",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "uci_har",
+      "task": "uci_har",
+      "participant": "sub_09",
+      "window_index": 22,
+      "class_id": 3,
+      "label": "SITTING",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "uci_har",
+      "task": "uci_har",
+      "participant": "sub_09",
+      "window_index": 0,
+      "class_id": 2,
+      "label": "WALKING_DOWNSTAIRS",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "uci_har",
+      "task": "uci_har",
+      "participant": "sub_09",
+      "window_index": 8,
+      "class_id": 1,
+      "label": "WALKING_UPSTAIRS",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "uci_har",
+      "task": "uci_har",
+      "participant": "sub_16",
+      "window_index": 3,
+      "class_id": 5,
+      "label": "LAYING",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "uci_har",
+      "task": "uci_har",
+      "participant": "sub_18",
+      "window_index": 0,
+      "class_id": 0,
+      "label": "WALKING",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "pamap2",
+      "task": "pamap2",
+      "participant": "subject102",
+      "window_index": 0,
+      "class_id": 0,
+      "label": "LYING",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "pamap2",
+      "task": "pamap2",
+      "participant": "subject102",
+      "window_index": 0,
+      "class_id": 1,
+      "label": "SITTING",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "pamap2",
+      "task": "pamap2",
+      "participant": "subject102",
+      "window_index": 0,
+      "class_id": 2,
+      "label": "STANDING",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "pamap2",
+      "task": "pamap2",
+      "participant": "subject102",
+      "window_index": 0,
+      "class_id": 13,
+      "label": "IRONING",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "pamap2",
+      "task": "pamap2",
+      "participant": "subject102",
+      "window_index": 0,
+      "class_id": 12,
+      "label": "VACUUM_CLEANING",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "pamap2",
+      "task": "pamap2",
+      "participant": "subject102",
+      "window_index": 0,
+      "class_id": 10,
+      "label": "ASCENDING_STAIRS",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "pamap2",
+      "task": "pamap2",
+      "participant": "subject102",
+      "window_index": 26,
+      "class_id": 11,
+      "label": "DESCENDING_STAIRS",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "pamap2",
+      "task": "pamap2",
+      "participant": "subject102",
+      "window_index": 12,
+      "class_id": 3,
+      "label": "WALKING",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "pamap2",
+      "task": "pamap2",
+      "participant": "subject102",
+      "window_index": 0,
+      "class_id": 6,
+      "label": "NORDIC_WALKING",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "pamap2",
+      "task": "pamap2",
+      "participant": "subject102",
+      "window_index": 0,
+      "class_id": 5,
+      "label": "CYCLING",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "pamap2",
+      "task": "pamap2",
+      "participant": "subject102",
+      "window_index": 0,
+      "class_id": 4,
+      "label": "RUNNING",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "pamap2",
+      "task": "pamap2",
+      "participant": "subject102",
+      "window_index": 0,
+      "class_id": 17,
+      "label": "ROPE_JUMPING",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "bidsleep",
+      "task": "sleep",
+      "participant": "Bidslab07",
+      "window_index": 0,
+      "class_id": 0,
+      "label": "WAKE",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "bidsleep",
+      "task": "sleep",
+      "participant": "Bidslab07",
+      "window_index": 0,
+      "class_id": 3,
+      "label": "N3",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "bidsleep",
+      "task": "sleep",
+      "participant": "Bidslab07",
+      "window_index": 17,
+      "class_id": 1,
+      "label": "N1",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "bidsleep",
+      "task": "sleep",
+      "participant": "Bidslab07",
+      "window_index": 0,
+      "class_id": 2,
+      "label": "N2",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "bidsleep",
+      "task": "sleep",
+      "participant": "Bidslab07",
+      "window_index": 2,
+      "class_id": 4,
+      "label": "REM",
+      "heart_rate_bpm": null
+    },
+    {
+      "dataset": "ppg_dalia",
+      "task": "heart_rate",
+      "participant": "S1",
+      "window_index": 0,
+      "class_id": null,
+      "label": "HEART_RATE",
+      "heart_rate_bpm": 49.61137008666992
+    },
+    {
+      "dataset": "ppg_dalia",
+      "task": "heart_rate",
+      "participant": "S4",
+      "window_index": 0,
+      "class_id": null,
+      "label": "HEART_RATE",
+      "heart_rate_bpm": 69.33133697509766
+    },
+    {
+      "dataset": "ppg_dalia",
+      "task": "heart_rate",
+      "participant": "S6",
+      "window_index": 0,
+      "class_id": null,
+      "label": "HEART_RATE",
+      "heart_rate_bpm": 105.0360336303711
+    }
+  ],
+  "task_class_coverage": {
+    "uci_har": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "pamap2": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12,
+      13,
+      17
+    ],
+    "sleep": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "pamap2_classes_absent_from_locked_test_split": [
+    7,
+    8,
+    9,
+    14,
+    15,
+    16
+  ],
+  "inputs_int8": {
+    "valid": {
+      "scale": 0.003921568859368563,
+      "zero_point": -128,
+      "shape": [
+        1,
+        10,
+        256
+      ]
+    },
+    "signal": {
+      "scale": 0.1775122582912445,
+      "zero_point": -31,
+      "shape": [
+        1,
+        10,
+        256
+      ]
+    }
+  },
+  "outputs_int8": {
+    "pamap2": {
+      "scale": 0.1953796148300171,
+      "zero_point": 0,
+      "shape": [
+        1,
+        18
+      ]
+    },
+    "heart_rate": {
+      "scale": 1.0698684453964233,
+      "zero_point": 0,
+      "shape": [
+        1,
+        1
+      ]
+    },
+    "uci_har": {
+      "scale": 0.16848808526992798,
+      "zero_point": -1,
+      "shape": [
+        1,
+        6
+      ]
+    },
+    "sleep": {
+      "scale": 0.09721461683511734,
+      "zero_point": 0,
+      "shape": [
+        1,
+        5
+      ]
+    }
+  },
+  "tflite_size_bytes": 90584,
+  "embedded_vector_input_bytes": 133120,
+  "arrays": "D:\\web projects\\wearable\\virtual-watch\\firmware_multitask\\testdata\\multitask_heldout_int8.npz"
+}

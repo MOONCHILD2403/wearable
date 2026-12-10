@@ -1,0 +1,195 @@
+Preparing suites
+19:20:47.4022 [INFO] Loaded monitor commands from: /opt/renode/scripts/monitor.py
+19:20:47.4452 [INFO] Robot Framework remote server is listening on port 49152
+Starting suites
+Running suite on Renode pid 18 using port 49152: renode/integration.robot
++++++ Starting test 'integration.Embedded INT8 parity and integrated event pipeline'
+19:20:47.9988 [INFO] Including script(s): /workspace/virtual-watch/renode/watch.resc
+19:20:48.0277 [INFO] System bus created.
+19:20:48.8122 [INFO] Downloading https://dl.antmicro.com/projects/renode/svd/NRF52840.svd.gz.
+19:20:50.3568 [INFO] Download done.
+19:20:50.3576 [INFO] Decompressing file
+19:20:50.3664 [INFO] Decompression done
+19:20:50.6659 [INFO] sysbus: Loaded SVD: /tmp/renode-18/c11069db-4e84-4428-96f6-431bfc83c1f2.tmp. Name: nrf52840. Description: nRF52840 reference description for radio MCU with ARM 32-bit Cortex-M4 Microcontroller .
+19:20:50.7801 [INFO] sysbus: Loading block of 167140 bytes length at 0x0.
+19:20:50.7964 [INFO] sysbus: Loading block of 149500 bytes length at 0x28CE4.
+19:20:50.7966 [INFO] sysbus: Loading block of 12 bytes length at 0x4D4E0.
+19:20:50.7966 [INFO] sysbus: Loading block of 79296 bytes length at 0x20024800.
+19:20:51.6545 [WARNING] cpu: Patching PC 0x5268 for Thumb mode.
+19:20:51.6813 [INFO] cpu: Guessing VectorTableOffset value to be 0x0.
+19:20:51.6942 [INFO] virtual_watch: Machine started.
+19:20:51.7283 [WARNING] sysbus: [cpu: 0x1577E] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:20:51.7287 [WARNING] sysbus: [cpu: 0x1C9BA] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:20:51.7288 [WARNING] sysbus: [cpu: 0x1C9BA] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000. (3)
+19:20:51.7288 [WARNING] sysbus: [cpu: 0x15872] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:20:51.7288 [WARNING] sysbus: [cpu: 0x158AE] (tag: 'PSELRESET') ReadDoubleWord from non existing peripheral at 0x10001200, returning 0x00000000.
+19:20:51.7296 [WARNING] sysbus: [cpu: 0x158B6] ReadDoubleWord from non existing peripheral at 0x10001204.
+19:20:51.7671 [WARNING] nvic: Unhandled write to offset 0xD2C. Unhandled bits: [0-31] when writing value 0xFFFFFFFF. Tags: RESERVED (0x1), VECTTBL (0x1), RESERVED (0xFFFFFFF), FORCED (0x1), DEBUGEVT (0x1).
+19:20:51.7708 [WARNING] sysbus: [cpu: 0x5910] WriteDoubleWord of value 0x1 to an unimplemented register NVMC:ICACHECNF (0x4001E540) generated from SVD
+19:20:51.7765 [WARNING] clock: Unhandled write to offset 0x578 (TraceConfig+0x1c), value 0x1.
+19:20:51.7766 [WARNING] sysbus: [cpu: 0x5920] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:20:51.7767 [WARNING] clock: Unhandled write to offset 0x580 (TraceConfig+0x24), value 0x1.
+19:20:51.7769 [WARNING] sysbus: [cpu: 0x1CA7C] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:20:51.7797 [WARNING] uart0: Unhandled write to offset 0x514. Unhandled bits: [0-2, 4-31] when writing value 0x8. Tags: PIN (0x8), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:20:51.7866 [WARNING] uart0: Unhandled write to offset 0x508. Unhandled bits: [1, 3-31] when writing value 0x5. Tags: PIN (0x5), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:20:51.7871 [WARNING] uart0: Unhandled write to offset 0x510. Unhandled bits: [3-31] when writing value 0x7. Tags: PIN (0x7), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:20:51.7872 [WARNING] uart0: Unhandled write to offset 0x50C. Unhandled bits: [0, 3-31] when writing value 0x6. Tags: PIN (0x6), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:20:51.7914 [ERROR] ppi: Failed to register PPI from 0x40002120 for channel 19
+19:20:51.7933 [WARNING] uart0: Unhandled write to offset 0x50C. Unhandled bits: [0, 3-31] when writing value 0x6. Tags: PIN (0x6), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:20:51.7941 [WARNING] uart0: Unhandled write to offset 0x508. Unhandled bits: [1, 3-31] when writing value 0x5. Tags: PIN (0x5), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:20:51.7942 [WARNING] uart0: Unhandled write to offset 0x514. Unhandled bits: [0-2, 4-31] when writing value 0x8. Tags: PIN (0x8), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:20:51.7943 [WARNING] uart0: Unhandled write to offset 0x510. Unhandled bits: [3-31] when writing value 0x7. Tags: PIN (0x7), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:20:51.8011 [WARNING] rtc1: Unhandled write to offset 0x308. Unhandled bits: [1, 19] when writing value 0xF0003. Tags: OVRFLW (0x1).
+19:20:51.8012 [WARNING] rtc1: Unhandled write to offset 0x348. Unhandled bits: [0-1, 19] when writing value 0xF0003.
+19:20:51.8023 [WARNING] rtc1: Unhandled write to offset 0x304. Unhandled bits: [1] when writing value 0x2. Tags: OVRFLW (0x1).
+19:20:51.8104 [WARNING] clock: Unhandled read from offset 0x414 (LFCLKStartTriggered).
+{'Line': 'TENSOR_ARENA used_bytes=9460 capacity_bytes=65536', 'Timestamp': 1212.0, 'Groups': ['TENSOR_ARENA used_bytes=9460 capacity_bytes=65536'], 'IsFailingString': False}
+{'Line': 'PROFILE_CLOCK source=k_cycle_get_32 timer_hz=32768 timing_scope=Invoke_only', 'Timestamp': 1212.2, 'Groups': ['PROFILE_CLOCK source=k_cycle_get_32 timer_hz=32768 timing_scope=Invoke_only'], 'IsFailingString': False}
+{'Line': 'VECTOR_RESULT index=0 test_index=71 true_class=0 output=125,-128,-125,-128,-128,-128 predicted=0 timer_ticks=546 latency_us=16662', 'Timestamp': 2233.3, 'Groups': ['VECTOR_RESULT index=0 test_index=71 true_class=0 output=125,-128,-125,-128,-128,-128 predicted=0 timer_ticks=546 latency_us=16662'], 'IsFailingString': False}
+{'Line': 'VECTOR_RESULT index=1 test_index=104 true_class=1 output=-128,-126,126,-128,-128,-128 predicted=2 timer_ticks=544 latency_us=16601', 'Timestamp': 3257.7, 'Groups': ['VECTOR_RESULT index=1 test_index=104 true_class=1 output=-128,-126,126,-128,-128,-128 predicted=2 timer_ticks=544 latency_us=16601'], 'IsFailingString': False}
+{'Line': 'VECTOR_RESULT index=2 test_index=97 true_class=2 output=-126,-128,126,-128,-128,-128 predicted=2 timer_ticks=546 latency_us=16662', 'Timestamp': 4280.9, 'Groups': ['VECTOR_RESULT index=2 test_index=97 true_class=2 output=-126,-128,126,-128,-128,-128 predicted=2 timer_ticks=546 latency_us=16662'], 'IsFailingString': False}
+{'Line': 'VECTOR_RESULT index=3 test_index=22 true_class=3 output=-128,-128,-128,109,-109,-128 predicted=3 timer_ticks=546 latency_us=16662', 'Timestamp': 5302.2, 'Groups': ['VECTOR_RESULT index=3 test_index=22 true_class=3 output=-128,-128,-128,109,-109,-128 predicted=3 timer_ticks=546 latency_us=16662'], 'IsFailingString': False}
+{'Line': 'VECTOR_RESULT index=4 test_index=0 true_class=4 output=-128,-128,-128,-82,82,-128 predicted=4 timer_ticks=546 latency_us=16662', 'Timestamp': 6328.5, 'Groups': ['VECTOR_RESULT index=4 test_index=0 true_class=4 output=-128,-128,-128,-82,82,-128 predicted=4 timer_ticks=546 latency_us=16662'], 'IsFailingString': False}
+{'Line': 'VECTOR_RESULT index=5 test_index=47 true_class=5 output=-128,-128,-128,-128,-128,127 predicted=5 timer_ticks=548 latency_us=16723', 'Timestamp': 6350.9, 'Groups': ['VECTOR_RESULT index=5 test_index=47 true_class=5 output=-128,-128,-128,-128,-128,127 predicted=5 timer_ticks=548 latency_us=16723'], 'IsFailingString': False}
+{'Line': 'PIPELINE_STATUS accepted=700 rejected=0 quality_corrected=0 gaps=0 candidates=0 events=0 merged=0 suppressed=0 queue_depth=0 queue_saturated=0 context_overflow=0 cnn=6 cnn_masked=0 cnn_insufficient=99 inference_fail=0 retries=0 delivered=0 acc_buffer_used=350 acc_buffer_capacity=1001 gyro_buffer_used=350 gyro_buffer_capacity=1001 ppg_buffer_used=0 ppg_buffer_capacity=1001 acc_overwrite=0 gyro_overwrite=0 ppg_overwrite=0 barometer_overwrite=0 sensor_ring_bytes=99072 event_context_bytes=49824 pipeline_object_bytes=149184 event_record_bytes=144 event_pending=0', 'Timestamp': 44824.8, 'Groups': ['PIPELINE_STATUS accepted=700 rejected=0 quality_corrected=0 gaps=0 candidates=0 events=0 merged=0 suppressed=0 queue_depth=0 queue_saturated=0 context_overflow=0 cnn=6 cnn_masked=0 cnn_insufficient=99 inference_fail=0 retries=0 delivered=0 acc_buffer_used=350 acc_buffer_capacity=1001 gyro_buffer_used=350 gyro_buffer_capacity=1001 ppg_buffer_used=0 ppg_buffer_capacity=1001 acc_overwrite=0 gyro_overwrite=0 ppg_overwrite=0 barometer_overwrite=0 sensor_ring_bytes=99072 event_context_bytes=49824 pipeline_object_bytes=149184'], 'IsFailingString': False}
+{'Line': 'PIPELINE_STATUS accepted=902 rejected=0 quality_corrected=0 gaps=0 candidates=2 events=1 merged=1 suppressed=0 queue_depth=1 queue_saturated=0 context_overflow=0 cnn=8 cnn_masked=0 cnn_insufficient=99 inference_fail=0 retries=0 delivered=0 acc_buffer_used=451 acc_buffer_capacity=1001 gyro_buffer_used=451 gyro_buffer_capacity=1001 ppg_buffer_used=0 ppg_buffer_capacity=1001 acc_overwrite=0 gyro_overwrite=0 ppg_overwrite=0 barometer_overwrite=0 sensor_ring_bytes=99072 event_context_bytes=49824 pipeline_object_bytes=149184 event_record_bytes=144 event_pending=0', 'Timestamp': 58260.0, 'Groups': ['PIPELINE_STATUS accepted=902 rejected=0 quality_corrected=0 gaps=0 candidates=2 events=1 merged=1 suppressed=0 queue_depth=1 queue_saturated=0 context_overflow=0 cnn=8 cnn_masked=0 cnn_insufficient=99 inference_fail=0 retries=0 delivered=0 acc_buffer_used=451 acc_buffer_capacity=1001 gyro_buffer_used=451 gyro_buffer_capacity=1001 ppg_buffer_used=0 ppg_buffer_capacity=1001 acc_overwrite=0 gyro_overwrite=0 ppg_overwrite=0 barometer_overwrite=0 sensor_ring_bytes=99072 event_context_bytes=49824'], 'IsFailingString': False}
+{'Line': 'EVENT_RECORD id=EVT_00001 trigger_ts=8000000 start=3000000 end=10000000 trigger_mask=1 trigger_reason=accel_magnitude_peak modality=0 activity_class=5 confidence_q8=255 severity=1 feature=*float* threshold=*float* context_slot=0 retained_bytes=49824 retries=0 delivery=1 quality_valid=2106 quality_clipped=0 quality_degraded=0 quality_dropped=0 quality_sensor_off=0 quality_unavailable=0 samples_acc=351 samples_gyro=351 samples_ppg=0 samples_ecg=0 samples_eda=0 samples_temp=0 samples_baro=0 samples_light=0 samples_gps=0', 'Timestamp': 58261.0, 'Groups': ['EVENT_RECORD id=EVT_00001 trigger_ts=8000000 start=3000000 end=10000000 trigger_mask=1 trigger_reason=accel_magnitude_peak modality=0 activity_class=5 confidence_q8=255 severity=1 feature=*float* threshold=*float* context_slot=0 retained_bytes=49824 retries=0 delivery=1 quality_valid=2106 quality_clipped=0 quality_degraded=0 quality_dropped=0 quality_sensor_off=0 quality_unavailable=0 samples_acc=351 samples_gyro=351'], 'IsFailingString': False}
+{'Line': 'PIPELINE_STATUS accepted=904 rejected=0 quality_corrected=0 gaps=2 candidates=3 events=1 merged=1 suppressed=0 queue_depth=1 queue_saturated=1 context_overflow=1 cnn=8 cnn_masked=0 cnn_insufficient=99 inference_fail=0 retries=1 delivered=0 acc_buffer_used=452 acc_buffer_capacity=1001 gyro_buffer_used=452 gyro_buffer_capacity=1001 ppg_buffer_used=0 ppg_buffer_capacity=1001 acc_overwrite=0 gyro_overwrite=0 ppg_overwrite=0 barometer_overwrite=0 sensor_ring_bytes=99072 event_context_bytes=49824 pipeline_object_bytes=149184 event_record_bytes=144 event_pending=0', 'Timestamp': 62280.5, 'Groups': ['PIPELINE_STATUS accepted=904 rejected=0 quality_corrected=0 gaps=2 candidates=3 events=1 merged=1 suppressed=0 queue_depth=1 queue_saturated=1 context_overflow=1 cnn=8 cnn_masked=0 cnn_insufficient=99 inference_fail=0 retries=1'], 'IsFailingString': False}
+19:21:55.3541 [INFO] virtual_watch: Machine paused.
+19:21:55.3883 [INFO] virtual_watch: Disposed.
++++++ Finished test 'integration.Embedded INT8 parity and integrated event pipeline' in 67.43 seconds with status [92mOK[0m
++++++ Starting test 'integration.Replay validation rejects invalid input, preserves quality, and wraps bounded rings'
+19:21:55.4151 [INFO] Including script(s): /workspace/virtual-watch/renode/watch.resc
+19:21:55.4215 [INFO] System bus created.
+19:21:55.6913 [INFO] sysbus: Loaded SVD: /tmp/renode-18/ee8a3848-07a1-41f7-a4b5-6b0d412719ab.tmp. Name: nrf52840. Description: nRF52840 reference description for radio MCU with ARM 32-bit Cortex-M4 Microcontroller .
+19:21:55.7766 [INFO] sysbus: Loading block of 167140 bytes length at 0x0.
+19:21:55.7779 [INFO] sysbus: Loading block of 149500 bytes length at 0x28CE4.
+19:21:55.7782 [INFO] sysbus: Loading block of 12 bytes length at 0x4D4E0.
+19:21:55.7783 [INFO] sysbus: Loading block of 79296 bytes length at 0x20024800.
+19:21:56.2507 [WARNING] cpu: Patching PC 0x5268 for Thumb mode.
+19:21:56.2577 [INFO] cpu: Guessing VectorTableOffset value to be 0x0.
+19:21:56.2605 [INFO] virtual_watch: Machine started.
+19:21:56.2647 [WARNING] sysbus: [cpu: 0x1577E] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:21:56.2648 [WARNING] sysbus: [cpu: 0x1C9BA] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:21:56.2648 [WARNING] sysbus: [cpu: 0x1C9BA] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000. (3)
+19:21:56.2648 [WARNING] sysbus: [cpu: 0x15872] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:21:56.2648 [WARNING] sysbus: [cpu: 0x158AE] (tag: 'PSELRESET') ReadDoubleWord from non existing peripheral at 0x10001200, returning 0x00000000.
+19:21:56.2648 [WARNING] sysbus: [cpu: 0x158B6] ReadDoubleWord from non existing peripheral at 0x10001204.
+19:21:56.2786 [WARNING] nvic: Unhandled write to offset 0xD2C. Unhandled bits: [0-31] when writing value 0xFFFFFFFF. Tags: RESERVED (0x1), VECTTBL (0x1), RESERVED (0xFFFFFFF), FORCED (0x1), DEBUGEVT (0x1).
+19:21:56.2802 [WARNING] sysbus: [cpu: 0x5910] WriteDoubleWord of value 0x1 to an unimplemented register NVMC:ICACHECNF (0x4001E540) generated from SVD
+19:21:56.2803 [WARNING] clock: Unhandled write to offset 0x578 (TraceConfig+0x1c), value 0x1.
+19:21:56.2804 [WARNING] sysbus: [cpu: 0x5920] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:21:56.2804 [WARNING] clock: Unhandled write to offset 0x580 (TraceConfig+0x24), value 0x1.
+19:21:56.2806 [WARNING] sysbus: [cpu: 0x1CA7C] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:21:56.2824 [WARNING] uart0: Unhandled write to offset 0x514. Unhandled bits: [0-2, 4-31] when writing value 0x8. Tags: PIN (0x8), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:21:56.2825 [WARNING] uart0: Unhandled write to offset 0x508. Unhandled bits: [1, 3-31] when writing value 0x5. Tags: PIN (0x5), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:21:56.2826 [WARNING] uart0: Unhandled write to offset 0x510. Unhandled bits: [3-31] when writing value 0x7. Tags: PIN (0x7), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:21:56.2826 [WARNING] uart0: Unhandled write to offset 0x50C. Unhandled bits: [0, 3-31] when writing value 0x6. Tags: PIN (0x6), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:21:56.2831 [ERROR] ppi: Failed to register PPI from 0x40002120 for channel 19
+19:21:56.2832 [WARNING] uart0: Unhandled write to offset 0x50C. Unhandled bits: [0, 3-31] when writing value 0x6. Tags: PIN (0x6), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:21:56.2833 [WARNING] uart0: Unhandled write to offset 0x508. Unhandled bits: [1, 3-31] when writing value 0x5. Tags: PIN (0x5), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:21:56.2833 [WARNING] uart0: Unhandled write to offset 0x514. Unhandled bits: [0-2, 4-31] when writing value 0x8. Tags: PIN (0x8), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:21:56.2834 [WARNING] uart0: Unhandled write to offset 0x510. Unhandled bits: [3-31] when writing value 0x7. Tags: PIN (0x7), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:21:56.2841 [WARNING] rtc1: Unhandled write to offset 0x308. Unhandled bits: [1, 19] when writing value 0xF0003. Tags: OVRFLW (0x1).
+19:21:56.2842 [WARNING] rtc1: Unhandled write to offset 0x348. Unhandled bits: [0-1, 19] when writing value 0xF0003.
+19:21:56.2842 [WARNING] rtc1: Unhandled write to offset 0x304. Unhandled bits: [1] when writing value 0x2. Tags: OVRFLW (0x1).
+19:21:56.2856 [WARNING] clock: Unhandled read from offset 0x414 (LFCLKStartTriggered).
+{'Line': 'PIPELINE_STATUS accepted=101 rejected=1 quality_corrected=0 gaps=0 candidates=0 events=0 merged=0 suppressed=0 queue_depth=0 queue_saturated=0 context_overflow=0 cnn=0 cnn_masked=0 cnn_insufficient=51 inference_fail=0 retries=0 delivered=0 acc_buffer_used=51 acc_buffer_capacity=1001 gyro_buffer_used=50 gyro_buffer_capacity=1001 ppg_buffer_used=0 ppg_buffer_capacity=1001 acc_overwrite=0 gyro_overwrite=0 ppg_overwrite=0 barometer_overwrite=0 sensor_ring_bytes=99072 event_context_bytes=49824 pipeline_object_bytes=149184 event_record_bytes=144 event_pending=0', 'Timestamp': 10406.5, 'Groups': ['PIPELINE_STATUS accepted=101 rejected=1 quality_corrected=0 gaps=0 candidates=0 events=0 merged=0 suppressed=0 queue_depth=0 queue_saturated=0 context_overflow=0 cnn=0 cnn_masked=0 cnn_insufficient=51'], 'IsFailingString': False}
+{'Line': 'PIPELINE_STATUS accepted=201 rejected=1 quality_corrected=0 gaps=1 candidates=0 events=0 merged=0 suppressed=0 queue_depth=0 queue_saturated=0 context_overflow=0 cnn=2 cnn_masked=2 cnn_insufficient=99 inference_fail=0 retries=0 delivered=0 acc_buffer_used=151 acc_buffer_capacity=1001 gyro_buffer_used=50 gyro_buffer_capacity=1001 ppg_buffer_used=0 ppg_buffer_capacity=1001 acc_overwrite=0 gyro_overwrite=0 ppg_overwrite=0 barometer_overwrite=0 sensor_ring_bytes=99072 event_context_bytes=49824 pipeline_object_bytes=149184 event_record_bytes=144 event_pending=0', 'Timestamp': 21718.0, 'Groups': ['PIPELINE_STATUS accepted=201 rejected=1 quality_corrected=0 gaps=1 candidates=0 events=0 merged=0 suppressed=0 queue_depth=0 queue_saturated=0 context_overflow=0 cnn=2 cnn_masked=2'], 'IsFailingString': False}
+{'Line': 'PIPELINE_STATUS accepted=226 rejected=1 quality_corrected=0 gaps=1 candidates=0 events=0 merged=0 suppressed=0 queue_depth=0 queue_saturated=0 context_overflow=0 cnn=2 cnn_masked=2 cnn_insufficient=99 inference_fail=0 retries=0 delivered=0 acc_buffer_used=151 acc_buffer_capacity=1001 gyro_buffer_used=50 gyro_buffer_capacity=1001 ppg_buffer_used=0 ppg_buffer_capacity=1001 acc_overwrite=0 gyro_overwrite=0 ppg_overwrite=0 barometer_overwrite=4 sensor_ring_bytes=99072 event_context_bytes=49824 pipeline_object_bytes=149184 event_record_bytes=144 event_pending=0', 'Timestamp': 25791.9, 'Groups': ['PIPELINE_STATUS accepted=226 rejected=1 quality_corrected=0 gaps=1 candidates=0 events=0 merged=0 suppressed=0 queue_depth=0 queue_saturated=0 context_overflow=0 cnn=2 cnn_masked=2 cnn_insufficient=99 inference_fail=0 retries=0 delivered=0 acc_buffer_used=151 acc_buffer_capacity=1001 gyro_buffer_used=50 gyro_buffer_capacity=1001 ppg_buffer_used=0 ppg_buffer_capacity=1001 acc_overwrite=0 gyro_overwrite=0 ppg_overwrite=0 barometer_overwrite=4'], 'IsFailingString': False}
+19:22:22.1294 [INFO] virtual_watch: Machine paused.
+19:22:22.1434 [INFO] virtual_watch: Disposed.
++++++ Finished test 'integration.Replay validation rejects invalid input, preserves quality, and wraps bounded rings' in 26.74 seconds with status [92mOK[0m
++++++ Starting test 'integration.Repeated replay is deterministic'
+19:22:22.1572 [INFO] Including script(s): /workspace/virtual-watch/renode/watch.resc
+19:22:22.1640 [INFO] System bus created.
+19:22:22.3763 [INFO] sysbus: Loaded SVD: /tmp/renode-18/3ed5dff7-5656-4131-b0ae-f3197ed2b4ef.tmp. Name: nrf52840. Description: nRF52840 reference description for radio MCU with ARM 32-bit Cortex-M4 Microcontroller .
+19:22:22.4447 [INFO] sysbus: Loading block of 167140 bytes length at 0x0.
+19:22:22.4451 [INFO] sysbus: Loading block of 149500 bytes length at 0x28CE4.
+19:22:22.4451 [INFO] sysbus: Loading block of 12 bytes length at 0x4D4E0.
+19:22:22.4451 [INFO] sysbus: Loading block of 79296 bytes length at 0x20024800.
+19:22:22.9320 [WARNING] cpu: Patching PC 0x5268 for Thumb mode.
+19:22:22.9371 [INFO] cpu: Guessing VectorTableOffset value to be 0x0.
+19:22:22.9397 [INFO] virtual_watch: Machine started.
+19:22:22.9429 [WARNING] sysbus: [cpu: 0x1577E] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:22:22.9430 [WARNING] sysbus: [cpu: 0x1C9BA] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:22:22.9430 [WARNING] sysbus: [cpu: 0x1C9BA] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000. (3)
+19:22:22.9430 [WARNING] sysbus: [cpu: 0x15872] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:22:22.9431 [WARNING] sysbus: [cpu: 0x158AE] (tag: 'PSELRESET') ReadDoubleWord from non existing peripheral at 0x10001200, returning 0x00000000.
+19:22:22.9431 [WARNING] sysbus: [cpu: 0x158B6] ReadDoubleWord from non existing peripheral at 0x10001204.
+19:22:22.9562 [WARNING] nvic: Unhandled write to offset 0xD2C. Unhandled bits: [0-31] when writing value 0xFFFFFFFF. Tags: RESERVED (0x1), VECTTBL (0x1), RESERVED (0xFFFFFFF), FORCED (0x1), DEBUGEVT (0x1).
+19:22:22.9574 [WARNING] sysbus: [cpu: 0x5910] WriteDoubleWord of value 0x1 to an unimplemented register NVMC:ICACHECNF (0x4001E540) generated from SVD
+19:22:22.9575 [WARNING] clock: Unhandled write to offset 0x578 (TraceConfig+0x1c), value 0x1.
+19:22:22.9575 [WARNING] sysbus: [cpu: 0x5920] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:22:22.9575 [WARNING] clock: Unhandled write to offset 0x580 (TraceConfig+0x24), value 0x1.
+19:22:22.9576 [WARNING] sysbus: [cpu: 0x1CA7C] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:22:22.9594 [WARNING] uart0: Unhandled write to offset 0x514. Unhandled bits: [0-2, 4-31] when writing value 0x8. Tags: PIN (0x8), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:22.9596 [WARNING] uart0: Unhandled write to offset 0x508. Unhandled bits: [1, 3-31] when writing value 0x5. Tags: PIN (0x5), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:22.9597 [WARNING] uart0: Unhandled write to offset 0x510. Unhandled bits: [3-31] when writing value 0x7. Tags: PIN (0x7), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:22.9597 [WARNING] uart0: Unhandled write to offset 0x50C. Unhandled bits: [0, 3-31] when writing value 0x6. Tags: PIN (0x6), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:22.9602 [ERROR] ppi: Failed to register PPI from 0x40002120 for channel 19
+19:22:22.9605 [WARNING] uart0: Unhandled write to offset 0x50C. Unhandled bits: [0, 3-31] when writing value 0x6. Tags: PIN (0x6), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:22.9605 [WARNING] uart0: Unhandled write to offset 0x508. Unhandled bits: [1, 3-31] when writing value 0x5. Tags: PIN (0x5), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:22.9606 [WARNING] uart0: Unhandled write to offset 0x514. Unhandled bits: [0-2, 4-31] when writing value 0x8. Tags: PIN (0x8), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:22.9606 [WARNING] uart0: Unhandled write to offset 0x510. Unhandled bits: [3-31] when writing value 0x7. Tags: PIN (0x7), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:22.9613 [WARNING] rtc1: Unhandled write to offset 0x308. Unhandled bits: [1, 19] when writing value 0xF0003. Tags: OVRFLW (0x1).
+19:22:22.9614 [WARNING] rtc1: Unhandled write to offset 0x348. Unhandled bits: [0-1, 19] when writing value 0xF0003.
+19:22:22.9614 [WARNING] rtc1: Unhandled write to offset 0x304. Unhandled bits: [1] when writing value 0x2. Tags: OVRFLW (0x1).
+19:22:22.9627 [WARNING] clock: Unhandled read from offset 0x414 (LFCLKStartTriggered).
+{'Line': 'EVENT_RECORD id=EVT_00001 trigger_ts=1000000 start=0 end=3000000 trigger_mask=1 trigger_reason=accel_magnitude_peak modality=0 activity_class=5 confidence_q8=255 severity=1 feature=*float* threshold=*float* context_slot=0 retained_bytes=49824 retries=0 delivery=1 quality_valid=606 quality_clipped=0 quality_degraded=0 quality_dropped=0 quality_sensor_off=0 quality_unavailable=0 samples_acc=101 samples_gyro=101 samples_ppg=0 samples_ecg=0 samples_eda=0 samples_temp=0 samples_baro=0 samples_light=0 samples_gps=0', 'Timestamp': 15658.9, 'Groups': ['EVENT_RECORD id=EVT_00001 trigger_ts=1000000 start=0 end=3000000 trigger_mask=1 trigger_reason=accel_magnitude_peak modality=0 activity_class=5 confidence_q8=255 severity=1 feature=*float* threshold=*float* context_slot=0 retained_bytes=49824 retries=0 delivery=1 quality_valid=606 quality_clipped=0 quality_degraded=0 quality_dropped=0 quality_sensor_off=0 quality_unavailable=0 samples_acc=101 samples_gyro=101'], 'IsFailingString': False}
+{'Line': 'EVENT_RECORD id=EVT_00001 trigger_ts=1000000 start=0 end=3000000 trigger_mask=1 trigger_reason=accel_magnitude_peak modality=0 activity_class=5 confidence_q8=255 severity=1 feature=*float* threshold=*float* context_slot=0 retained_bytes=49824 retries=0 delivery=1 quality_valid=606 quality_clipped=0 quality_degraded=0 quality_dropped=0 quality_sensor_off=0 quality_unavailable=0 samples_acc=101 samples_gyro=101 samples_ppg=0 samples_ecg=0 samples_eda=0 samples_temp=0 samples_baro=0 samples_light=0 samples_gps=0', 'Timestamp': 31113.6, 'Groups': ['EVENT_RECORD id=EVT_00001 trigger_ts=1000000 start=0 end=3000000 trigger_mask=1 trigger_reason=accel_magnitude_peak modality=0 activity_class=5 confidence_q8=255 severity=1 feature=*float* threshold=*float* context_slot=0 retained_bytes=49824 retries=0 delivery=1 quality_valid=606 quality_clipped=0 quality_degraded=0 quality_dropped=0 quality_sensor_off=0 quality_unavailable=0 samples_acc=101 samples_gyro=101'], 'IsFailingString': False}
+19:22:56.0670 [INFO] virtual_watch: Machine paused.
+19:22:56.0743 [INFO] virtual_watch: Disposed.
++++++ Finished test 'integration.Repeated replay is deterministic' in 33.93 seconds with status [92mOK[0m
++++++ Starting test 'integration.Modality DSP triggers honor quality and slope thresholds'
+19:22:56.0860 [INFO] Including script(s): /workspace/virtual-watch/renode/watch.resc
+19:22:56.0909 [INFO] System bus created.
+19:22:56.2002 [INFO] sysbus: Loaded SVD: /tmp/renode-18/111a172b-3f0f-47ef-925e-e0e8d5ceac3f.tmp. Name: nrf52840. Description: nRF52840 reference description for radio MCU with ARM 32-bit Cortex-M4 Microcontroller .
+19:22:56.2743 [INFO] sysbus: Loading block of 167140 bytes length at 0x0.
+19:22:56.2758 [INFO] sysbus: Loading block of 149500 bytes length at 0x28CE4.
+19:22:56.2763 [INFO] sysbus: Loading block of 12 bytes length at 0x4D4E0.
+19:22:56.2763 [INFO] sysbus: Loading block of 79296 bytes length at 0x20024800.
+19:22:56.5926 [WARNING] cpu: Patching PC 0x5268 for Thumb mode.
+19:22:56.5966 [INFO] cpu: Guessing VectorTableOffset value to be 0x0.
+19:22:56.5984 [INFO] virtual_watch: Machine started.
+19:22:56.6016 [WARNING] sysbus: [cpu: 0x1577E] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:22:56.6017 [WARNING] sysbus: [cpu: 0x1C9BA] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:22:56.6017 [WARNING] sysbus: [cpu: 0x1C9BA] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000. (3)
+19:22:56.6017 [WARNING] sysbus: [cpu: 0x15872] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:22:56.6017 [WARNING] sysbus: [cpu: 0x158AE] (tag: 'PSELRESET') ReadDoubleWord from non existing peripheral at 0x10001200, returning 0x00000000.
+19:22:56.6017 [WARNING] sysbus: [cpu: 0x158B6] ReadDoubleWord from non existing peripheral at 0x10001204.
+19:22:56.6128 [WARNING] nvic: Unhandled write to offset 0xD2C. Unhandled bits: [0-31] when writing value 0xFFFFFFFF. Tags: RESERVED (0x1), VECTTBL (0x1), RESERVED (0xFFFFFFF), FORCED (0x1), DEBUGEVT (0x1).
+19:22:56.6139 [WARNING] sysbus: [cpu: 0x5910] WriteDoubleWord of value 0x1 to an unimplemented register NVMC:ICACHECNF (0x4001E540) generated from SVD
+19:22:56.6140 [WARNING] clock: Unhandled write to offset 0x578 (TraceConfig+0x1c), value 0x1.
+19:22:56.6140 [WARNING] sysbus: [cpu: 0x5920] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:22:56.6141 [WARNING] clock: Unhandled write to offset 0x580 (TraceConfig+0x24), value 0x1.
+19:22:56.6143 [WARNING] sysbus: [cpu: 0x1CA7C] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+19:22:56.6152 [WARNING] uart0: Unhandled write to offset 0x514. Unhandled bits: [0-2, 4-31] when writing value 0x8. Tags: PIN (0x8), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:56.6153 [WARNING] uart0: Unhandled write to offset 0x508. Unhandled bits: [1, 3-31] when writing value 0x5. Tags: PIN (0x5), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:56.6154 [WARNING] uart0: Unhandled write to offset 0x510. Unhandled bits: [3-31] when writing value 0x7. Tags: PIN (0x7), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:56.6154 [WARNING] uart0: Unhandled write to offset 0x50C. Unhandled bits: [0, 3-31] when writing value 0x6. Tags: PIN (0x6), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:56.6158 [ERROR] ppi: Failed to register PPI from 0x40002120 for channel 19
+19:22:56.6163 [WARNING] uart0: Unhandled write to offset 0x50C. Unhandled bits: [0, 3-31] when writing value 0x6. Tags: PIN (0x6), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:56.6163 [WARNING] uart0: Unhandled write to offset 0x508. Unhandled bits: [1, 3-31] when writing value 0x5. Tags: PIN (0x5), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:56.6164 [WARNING] uart0: Unhandled write to offset 0x514. Unhandled bits: [0-2, 4-31] when writing value 0x8. Tags: PIN (0x8), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:56.6164 [WARNING] uart0: Unhandled write to offset 0x510. Unhandled bits: [3-31] when writing value 0x7. Tags: PIN (0x7), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+19:22:56.6170 [WARNING] rtc1: Unhandled write to offset 0x308. Unhandled bits: [1, 19] when writing value 0xF0003. Tags: OVRFLW (0x1).
+19:22:56.6170 [WARNING] rtc1: Unhandled write to offset 0x348. Unhandled bits: [0-1, 19] when writing value 0xF0003.
+19:22:56.6170 [WARNING] rtc1: Unhandled write to offset 0x304. Unhandled bits: [1] when writing value 0x2. Tags: OVRFLW (0x1).
+19:22:56.6180 [WARNING] clock: Unhandled read from offset 0x414 (LFCLKStartTriggered).
+{'Line': 'PIPELINE_STATUS accepted=128 rejected=0 quality_corrected=0 gaps=0 candidates=1 events=0 merged=0 suppressed=0 queue_depth=0 queue_saturated=0 context_overflow=0 cnn=0 cnn_masked=0 cnn_insufficient=0 inference_fail=0 retries=0 delivered=0 acc_buffer_used=0 acc_buffer_capacity=1001 gyro_buffer_used=0 gyro_buffer_capacity=1001 ppg_buffer_used=128 ppg_buffer_capacity=1001 acc_overwrite=0 gyro_overwrite=0 ppg_overwrite=0 barometer_overwrite=0 sensor_ring_bytes=99072 event_context_bytes=49824 pipeline_object_bytes=149184 event_record_bytes=144 event_pending=1', 'Timestamp': 16567.5, 'Groups': ['PIPELINE_STATUS accepted=128 rejected=0 quality_corrected=0 gaps=0 candidates=1 events=0 merged=0 suppressed=0 queue_depth=0 queue_saturated=0 context_overflow=0 cnn=0 cnn_masked=0 cnn_insufficient=0 inference_fail=0 retries=0 delivered=0 acc_buffer_used=0 acc_buffer_capacity=1001 gyro_buffer_used=0 gyro_buffer_capacity=1001 ppg_buffer_used=128 ppg_buffer_capacity=1001 acc_overwrite=0 gyro_overwrite=0 ppg_overwrite=0 barometer_overwrite=0 sensor_ring_bytes=99072 event_context_bytes=49824 pipeline_object_bytes=149184 event_record_bytes=144 event_pending=1'], 'IsFailingString': False}
+{'Line': 'PIPELINE_STATUS accepted=2 rejected=0 quality_corrected=0 gaps=1 candidates=1 events=0 merged=0 suppressed=0 queue_depth=0 queue_saturated=0 context_overflow=0 cnn=0 cnn_masked=0 cnn_insufficient=0 inference_fail=0 retries=0 delivered=0 acc_buffer_used=0 acc_buffer_capacity=1001 gyro_buffer_used=0 gyro_buffer_capacity=1001 ppg_buffer_used=0 ppg_buffer_capacity=1001 acc_overwrite=0 gyro_overwrite=0 ppg_overwrite=0 barometer_overwrite=0 sensor_ring_bytes=99072 event_context_bytes=49824 pipeline_object_bytes=149184 event_record_bytes=144 event_pending=1', 'Timestamp': 20579.6, 'Groups': ['PIPELINE_STATUS accepted=2 rejected=0 quality_corrected=0 gaps=1 candidates=1 events=0 merged=0 suppressed=0 queue_depth=0 queue_saturated=0 context_overflow=0 cnn=0 cnn_masked=0 cnn_insufficient=0 inference_fail=0 retries=0 delivered=0 acc_buffer_used=0 acc_buffer_capacity=1001 gyro_buffer_used=0 gyro_buffer_capacity=1001 ppg_buffer_used=0 ppg_buffer_capacity=1001 acc_overwrite=0 gyro_overwrite=0 ppg_overwrite=0 barometer_overwrite=0 sensor_ring_bytes=99072 event_context_bytes=49824 pipeline_object_bytes=149184 event_record_bytes=144 event_pending=1'], 'IsFailingString': False}
+{'Line': 'PIPELINE_STATUS accepted=1 rejected=0 quality_corrected=0 gaps=0 candidates=1 events=0 merged=0 suppressed=0 queue_depth=0 queue_saturated=0 context_overflow=0 cnn=0 cnn_masked=0 cnn_insufficient=0 inference_fail=0 retries=0 delivered=0 acc_buffer_used=0 acc_buffer_capacity=1001 gyro_buffer_used=1 gyro_buffer_capacity=1001 ppg_buffer_used=0 ppg_buffer_capacity=1001 acc_overwrite=0 gyro_overwrite=0 ppg_overwrite=0 barometer_overwrite=0 sensor_ring_bytes=99072 event_context_bytes=49824 pipeline_object_bytes=149184 event_record_bytes=144 event_pending=1', 'Timestamp': 23589.3, 'Groups': ['PIPELINE_STATUS accepted=1 rejected=0 quality_corrected=0 gaps=0 candidates=1 events=0 merged=0 suppressed=0 queue_depth=0 queue_saturated=0 context_overflow=0 cnn=0 cnn_masked=0 cnn_insufficient=0 inference_fail=0 retries=0 delivered=0 acc_buffer_used=0 acc_buffer_capacity=1001 gyro_buffer_used=1 gyro_buffer_capacity=1001 ppg_buffer_used=0 ppg_buffer_capacity=1001 acc_overwrite=0 gyro_overwrite=0 ppg_overwrite=0 barometer_overwrite=0 sensor_ring_bytes=99072 event_context_bytes=49824 pipeline_object_bytes=149184 event_record_bytes=144 event_pending=1'], 'IsFailingString': False}
+19:23:20.2348 [INFO] virtual_watch: Machine paused.
+19:23:20.2426 [INFO] virtual_watch: Disposed.
++++++ Finished test 'integration.Modality DSP triggers honor quality and slope thresholds' in 24.17 seconds with status [92mOK[0m
+Suite renode/integration.robot finished successfully in 152.64 seconds.
+Cleaning up suites
+Closing Renode pid 18
+Renode pid 18 closed
+Aggregating all robot results
+Output:  /workspace/virtual-watch/firmware/build/renode-results/robot_output.xml
+Log:     /workspace/virtual-watch/firmware/build/renode-results/log.html
+Report:  /workspace/virtual-watch/firmware/build/renode-results/report.html
+Tests finished successfully :)
+TENSOR_ARENA_REPORT used=9460 reserved=65536 free=56076

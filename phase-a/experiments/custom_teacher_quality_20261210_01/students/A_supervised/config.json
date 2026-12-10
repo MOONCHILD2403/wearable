@@ -1,0 +1,51 @@
+{
+  "variant": "A_supervised",
+  "seed": 20261216,
+  "batch_size": 128,
+  "steps_per_task_per_epoch": 32,
+  "max_epochs": 32,
+  "patience": 8,
+  "tasks": [
+    "activity_uci",
+    "activity_pamap",
+    "sleep",
+    "hr",
+    "wesad"
+  ],
+  "student": "one mask-aware shared TCN; 32-D latent; five small task-conditioned affine adapters and dropout; separate dataset heads",
+  "split_policy": "locked manifests; BIDSleep 6/2/2 subset",
+  "batch_sampler": "participant-uniform with within-batch shard grouping and lazy cache capacity 256",
+  "class_weight_power": {
+    "activity_uci": 0.5,
+    "activity_pamap": 0.75,
+    "sleep": 1.0,
+    "wesad": 1.0
+  },
+  "teacher_weights": {
+    "activity_uci": {
+      "logit_kl": 0.15,
+      "feature_cosine": 0.05
+    },
+    "activity_pamap": {
+      "logit_kl": 0.15,
+      "feature_cosine": 0.05
+    },
+    "sleep": {
+      "logit_kl": 0.05,
+      "feature_cosine": 0.05
+    },
+    "hr": {
+      "logit_regression": 0.05,
+      "feature_cosine": 0.05
+    },
+    "wesad": {
+      "logit_kl": 0.15,
+      "feature_cosine": 0.05
+    },
+    "statistics_masked_mse": 0.02,
+    "structural_masked_mse": 0.02
+  },
+  "optimizer": "AdamW lr=8e-4 weight_decay=2e-4",
+  "scheduler": "ReduceLROnPlateau on validation selection score",
+  "teacher_targets_used": false
+}

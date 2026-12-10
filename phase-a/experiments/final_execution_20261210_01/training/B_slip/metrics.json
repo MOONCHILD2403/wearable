@@ -1,0 +1,5947 @@
+{
+  "variant": "B_slip",
+  "seed": 20261210,
+  "device": "NVIDIA GeForce GTX 1650",
+  "torch": "2.11.0+cu128",
+  "epochs_completed": 8,
+  "best_epoch": 7,
+  "best_validation_selection_score": 0.4107486876849914,
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "uci_har": {
+          "total": 1.4700258201360703,
+          "supervised": 1.4120430558919908,
+          "quality": 0.1305469219572842,
+          "stats": 0.16768928546458484,
+          "slip_kd": 0.48101636081933974,
+          "cnn_kd": 0.0
+        },
+        "pamap2": {
+          "total": 2.818635219335556,
+          "supervised": 2.7505117666721346,
+          "quality": 0.2315985695272684,
+          "stats": 0.18515012495219707,
+          "slip_kd": 0.5284051769971847,
+          "cnn_kd": 0.0
+        },
+        "sleep": {
+          "total": 1.7062500256299973,
+          "supervised": 1.6261974793672562,
+          "quality": 0.13249432608485223,
+          "stats": 0.24415748432278633,
+          "slip_kd": 0.6854468333721161,
+          "cnn_kd": 0.0
+        },
+        "heart_rate": {
+          "total": 2.3221521109342573,
+          "supervised": 2.2734027590975163,
+          "quality": 0.08405749487545108,
+          "stats": 0.1912355213984847,
+          "slip_kd": 0.40721774578094483,
+          "cnn_kd": 0.0
+        },
+        "representation_only": {
+          "total": 0.04018749784678221,
+          "supervised": 0.0,
+          "quality": 0.07957255334709772,
+          "stats": 0.1950159391015768,
+          "slip_kd": 0.3230855119228363,
+          "cnn_kd": 0.0
+        }
+      },
+      "train_batches_by_task": {
+        "uci_har": 100,
+        "pamap2": 100,
+        "sleep": 100,
+        "heart_rate": 100,
+        "representation_only": 100
+      },
+      "validation": {
+        "uci_har": {
+          "accuracy": 0.39684395090590296,
+          "macro_f1": 0.25703271154484675,
+          "per_class": [
+            {
+              "class": "WALKING",
+              "precision": 0.26805054151624547,
+              "recall": 1.0,
+              "f1": 0.42277580071174375,
+              "support": 297
+            },
+            {
+              "class": "WALKING_UPSTAIRS",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 270
+            },
+            {
+              "class": "WALKING_DOWNSTAIRS",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 250
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 278
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.7291666666666666,
+              "recall": 0.23026315789473684,
+              "f1": 0.35000000000000003,
+              "support": 304
+            },
+            {
+              "class": "LAYING",
+              "precision": 0.625250501002004,
+              "recall": 1.0,
+              "f1": 0.7694204685573366,
+              "support": 312
+            }
+          ],
+          "confusion_matrix": [
+            [
+              297,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              270,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              250,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              76,
+              0,
+              2,
+              0,
+              26,
+              174
+            ],
+            [
+              215,
+              0,
+              6,
+              0,
+              70,
+              13
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              312
+            ]
+          ],
+          "samples": 1711,
+          "sample_id_sha256": "1c892026983176cc43988408c62d00add4f31cfe1de1330b2f72fc6778ddc6d8"
+        },
+        "pamap2": {
+          "accuracy": 0.12062682215743441,
+          "macro_f1": 0.011968037024984633,
+          "per_class": [
+            {
+              "class": "LYING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 239
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 269
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 222
+            },
+            {
+              "class": "WALKING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 323
+            },
+            {
+              "class": "RUNNING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 249
+            },
+            {
+              "class": "CYCLING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 248
+            },
+            {
+              "class": "NORDIC_WALKING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 264
+            },
+            {
+              "class": "WATCHING_TV",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "COMPUTER_WORK",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "CAR_DRIVING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ASCENDING_STAIRS",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 145
+            },
+            {
+              "class": "DESCENDING_STAIRS",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 130
+            },
+            {
+              "class": "VACUUM_CLEANING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 247
+            },
+            {
+              "class": "IRONING",
+              "precision": 0.12071480671043035,
+              "recall": 1.0,
+              "f1": 0.21542466644972338,
+              "support": 331
+            },
+            {
+              "class": "FOLDING_LAUNDRY",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "HOUSE_CLEANING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "PLAYING_SOCCER",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ROPE_JUMPING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 77
+            }
+          ],
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              239,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              267,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              222,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              323,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              249,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              248,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              264,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              145,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              130,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              247,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              331,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              77,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "samples": 2744,
+          "sample_id_sha256": "46a4a84a8cac6c05f2c24d786fbf12ab3a6823cf65041f0e4a842dd2e3c5a84a"
+        },
+        "sleep": {
+          "accuracy": 0.19616445553658216,
+          "macro_f1": 0.08260842971295282,
+          "per_class": [
+            {
+              "class": "WAKE",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 3716
+            },
+            {
+              "class": "N1",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2985
+            },
+            {
+              "class": "N2",
+              "precision": 0.3419382141345747,
+              "recall": 0.0594511073504525,
+              "f1": 0.10129121223517613,
+              "support": 13591
+            },
+            {
+              "class": "N3",
+              "precision": 0.18651616155957648,
+              "recall": 0.9488458250213736,
+              "f1": 0.311750936329588,
+              "support": 7018
+            },
+            {
+              "class": "REM",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 10755
+            }
+          ],
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              246,
+              3470,
+              0
+            ],
+            [
+              0,
+              0,
+              206,
+              2779,
+              0
+            ],
+            [
+              0,
+              0,
+              808,
+              12783,
+              0
+            ],
+            [
+              0,
+              0,
+              359,
+              6659,
+              0
+            ],
+            [
+              0,
+              0,
+              744,
+              10011,
+              0
+            ]
+          ],
+          "samples": 38065,
+          "sample_id_sha256": "6fb054ceaa9cb242125cb76c6fbbb6a28cc4941d76a7332f79401e1821124576"
+        },
+        "heart_rate": {
+          "samples": 8376,
+          "mae": 18.568005099109843,
+          "rmse": 21.245842539941968,
+          "normalized_mae_by_train_std": 0.7938919708120052,
+          "sample_id_sha256": "8588748849577cd62c3141d7fffc2231244e2975670de52f6524cb581555e099"
+        },
+        "validation_selection_score": 0.22726408673415474
+      },
+      "selected_best": true,
+      "lr": 0.0007695518130045148,
+      "duration_seconds": 16.634410400001798,
+      "early_stopped_after_epoch": false
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "uci_har": {
+          "total": 1.090290520787239,
+          "supervised": 1.0442225551605224,
+          "quality": 0.08370812285225838,
+          "stats": 0.12824301410466432,
+          "slip_kd": 0.39317703396081927,
+          "cnn_kd": 0.0
+        },
+        "pamap2": {
+          "total": 2.5273735505342483,
+          "supervised": 2.4615501326322557,
+          "quality": 0.1613174518942833,
+          "stats": 0.18035033494234085,
+          "slip_kd": 0.5415054333209991,
+          "cnn_kd": 0.0
+        },
+        "sleep": {
+          "total": 1.704141902923584,
+          "supervised": 1.636390483379364,
+          "quality": 0.08302009508013725,
+          "stats": 0.21821064119460062,
+          "slip_kd": 0.5923619231581688,
+          "cnn_kd": 0.0
+        },
+        "heart_rate": {
+          "total": 0.42476383306086063,
+          "supervised": 0.38821398332715035,
+          "quality": 0.026113773850956933,
+          "stats": 0.19664752485230566,
+          "slip_kd": 0.3131121090054512,
+          "cnn_kd": 0.0
+        },
+        "representation_only": {
+          "total": 0.02761091638356447,
+          "supervised": 0.0,
+          "quality": 0.036070724196324594,
+          "stats": 0.18375609169714152,
+          "slip_kd": 0.22132257923483847,
+          "cnn_kd": 0.0
+        }
+      },
+      "train_batches_by_task": {
+        "uci_har": 100,
+        "pamap2": 100,
+        "sleep": 100,
+        "heart_rate": 100,
+        "representation_only": 100
+      },
+      "validation": {
+        "uci_har": {
+          "accuracy": 0.5879602571595558,
+          "macro_f1": 0.5180084571577614,
+          "per_class": [
+            {
+              "class": "WALKING",
+              "precision": 0.7857142857142857,
+              "recall": 0.37037037037037035,
+              "f1": 0.5034324942791761,
+              "support": 297
+            },
+            {
+              "class": "WALKING_UPSTAIRS",
+              "precision": 0.376453488372093,
+              "recall": 0.9592592592592593,
+              "f1": 0.5407098121085594,
+              "support": 270
+            },
+            {
+              "class": "WALKING_DOWNSTAIRS",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 250
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.6158536585365854,
+              "recall": 0.36330935251798563,
+              "f1": 0.45701357466063347,
+              "support": 278
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.7479674796747967,
+              "recall": 0.9078947368421053,
+              "f1": 0.8202080237741456,
+              "support": 304
+            },
+            {
+              "class": "LAYING",
+              "precision": 0.7449856733524355,
+              "recall": 0.8333333333333334,
+              "f1": 0.7866868381240544,
+              "support": 312
+            }
+          ],
+          "confusion_matrix": [
+            [
+              110,
+              187,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              259,
+              0,
+              0,
+              11,
+              0
+            ],
+            [
+              30,
+              220,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              13,
+              1,
+              101,
+              82,
+              81
+            ],
+            [
+              0,
+              9,
+              0,
+              11,
+              276,
+              8
+            ],
+            [
+              0,
+              0,
+              0,
+              52,
+              0,
+              260
+            ]
+          ],
+          "samples": 1711,
+          "sample_id_sha256": "1c892026983176cc43988408c62d00add4f31cfe1de1330b2f72fc6778ddc6d8"
+        },
+        "pamap2": {
+          "accuracy": 0.07179300291545189,
+          "macro_f1": 0.014082689126428858,
+          "per_class": [
+            {
+              "class": "LYING",
+              "precision": 0.015021459227467811,
+              "recall": 0.08786610878661087,
+              "f1": 0.025656689065363468,
+              "support": 239
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 269
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.1330309901738473,
+              "recall": 0.7927927927927928,
+              "f1": 0.22783171521035597,
+              "support": 222
+            },
+            {
+              "class": "WALKING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 323
+            },
+            {
+              "class": "RUNNING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 249
+            },
+            {
+              "class": "CYCLING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 248
+            },
+            {
+              "class": "NORDIC_WALKING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 264
+            },
+            {
+              "class": "WATCHING_TV",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "COMPUTER_WORK",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "CAR_DRIVING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ASCENDING_STAIRS",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 145
+            },
+            {
+              "class": "DESCENDING_STAIRS",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 130
+            },
+            {
+              "class": "VACUUM_CLEANING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 247
+            },
+            {
+              "class": "IRONING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 331
+            },
+            {
+              "class": "FOLDING_LAUNDRY",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "HOUSE_CLEANING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "PLAYING_SOCCER",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ROPE_JUMPING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 77
+            }
+          ],
+          "confusion_matrix": [
+            [
+              21,
+              0,
+              218,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              105,
+              0,
+              145,
+              0,
+              0,
+              19,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              44,
+              0,
+              176,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              138,
+              0,
+              185,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              248,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              71,
+              0,
+              177,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              250,
+              0,
+              14,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              20,
+              0,
+              125,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              59,
+              0,
+              71,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              189,
+              0,
+              57,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              182,
+              0,
+              149,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              71,
+              0,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "samples": 2744,
+          "sample_id_sha256": "46a4a84a8cac6c05f2c24d786fbf12ab3a6823cf65041f0e4a842dd2e3c5a84a"
+        },
+        "sleep": {
+          "accuracy": 0.35704715618021804,
+          "macro_f1": 0.10524237261886324,
+          "per_class": [
+            {
+              "class": "WAKE",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 3716
+            },
+            {
+              "class": "N1",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2985
+            },
+            {
+              "class": "N2",
+              "precision": 0.35704715618021804,
+              "recall": 1.0,
+              "f1": 0.5262118630943162,
+              "support": 13591
+            },
+            {
+              "class": "N3",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 7018
+            },
+            {
+              "class": "REM",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 10755
+            }
+          ],
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              3716,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2985,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              13591,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              7018,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              10755,
+              0,
+              0
+            ]
+          ],
+          "samples": 38065,
+          "sample_id_sha256": "6fb054ceaa9cb242125cb76c6fbbb6a28cc4941d76a7332f79401e1821124576"
+        },
+        "heart_rate": {
+          "samples": 8376,
+          "mae": 21.450986020544537,
+          "rmse": 23.730076482061513,
+          "normalized_mae_by_train_std": 0.9171564460916316,
+          "sample_id_sha256": "8588748849577cd62c3141d7fffc2231244e2975670de52f6524cb581555e099"
+        },
+        "validation_selection_score": 0.28973483992462035
+      },
+      "selected_best": true,
+      "lr": 0.000682842712474619,
+      "duration_seconds": 16.76378979999572,
+      "early_stopped_after_epoch": false
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "uci_har": {
+          "total": 0.9187720185518264,
+          "supervised": 0.8752572250366211,
+          "quality": 0.07337458712980151,
+          "stats": 0.13588305834680794,
+          "slip_kd": 0.3712839326262474,
+          "cnn_kd": 0.0
+        },
+        "pamap2": {
+          "total": 2.499806346297264,
+          "supervised": 2.4319379633665084,
+          "quality": 0.1180636777356267,
+          "stats": 0.163612240254879,
+          "slip_kd": 0.586929728090763,
+          "cnn_kd": 0.0
+        },
+        "sleep": {
+          "total": 1.6188282465934754,
+          "supervised": 1.5723027777671814,
+          "quality": 0.03115789814852178,
+          "stats": 0.1930333431251347,
+          "slip_kd": 0.41106900364160537,
+          "cnn_kd": 0.0
+        },
+        "heart_rate": {
+          "total": 0.46261155143380167,
+          "supervised": 0.4292614186555147,
+          "quality": 0.02972989975794917,
+          "stats": 0.15708691537380218,
+          "slip_kd": 0.2872189851105213,
+          "cnn_kd": 0.0
+        },
+        "representation_only": {
+          "total": 0.025487568285316228,
+          "supervised": 0.0,
+          "quality": 0.028312262980325614,
+          "stats": 0.15726199315860867,
+          "slip_kd": 0.20926714882254602,
+          "cnn_kd": 0.0
+        }
+      },
+      "train_batches_by_task": {
+        "uci_har": 100,
+        "pamap2": 100,
+        "sleep": 100,
+        "heart_rate": 100,
+        "representation_only": 100
+      },
+      "validation": {
+        "uci_har": {
+          "accuracy": 0.5300993571011104,
+          "macro_f1": 0.4854548745846679,
+          "per_class": [
+            {
+              "class": "WALKING",
+              "precision": 0.8775510204081632,
+              "recall": 0.2895622895622896,
+              "f1": 0.43544303797468353,
+              "support": 297
+            },
+            {
+              "class": "WALKING_UPSTAIRS",
+              "precision": 0.32569360675512665,
+              "recall": 1.0,
+              "f1": 0.4913557779799818,
+              "support": 270
+            },
+            {
+              "class": "WALKING_DOWNSTAIRS",
+              "precision": 0.6666666666666666,
+              "recall": 0.008,
+              "f1": 0.015810276679841896,
+              "support": 250
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.5238095238095238,
+              "recall": 0.5539568345323741,
+              "f1": 0.5384615384615385,
+              "support": 278
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.7535714285714286,
+              "recall": 0.694078947368421,
+              "f1": 0.7226027397260273,
+              "support": 304
+            },
+            {
+              "class": "LAYING",
+              "precision": 0.8888888888888888,
+              "recall": 0.5897435897435898,
+              "f1": 0.7090558766859344,
+              "support": 312
+            }
+          ],
+          "confusion_matrix": [
+            [
+              86,
+              211,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              270,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              236,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              32,
+              1,
+              154,
+              69,
+              22
+            ],
+            [
+              0,
+              80,
+              0,
+              12,
+              211,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              128,
+              0,
+              184
+            ]
+          ],
+          "samples": 1711,
+          "sample_id_sha256": "1c892026983176cc43988408c62d00add4f31cfe1de1330b2f72fc6778ddc6d8"
+        },
+        "pamap2": {
+          "accuracy": 0.08017492711370262,
+          "macro_f1": 0.01969130864042743,
+          "per_class": [
+            {
+              "class": "LYING",
+              "precision": 0.010526315789473684,
+              "recall": 0.0041841004184100415,
+              "f1": 0.005988023952095809,
+              "support": 239
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 269
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 222
+            },
+            {
+              "class": "WALKING",
+              "precision": 0.012711864406779662,
+              "recall": 0.009287925696594427,
+              "f1": 0.010733452593917711,
+              "support": 323
+            },
+            {
+              "class": "RUNNING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 249
+            },
+            {
+              "class": "CYCLING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 248
+            },
+            {
+              "class": "NORDIC_WALKING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 264
+            },
+            {
+              "class": "WATCHING_TV",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "COMPUTER_WORK",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "CAR_DRIVING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ASCENDING_STAIRS",
+              "precision": 0.029197080291970802,
+              "recall": 0.027586206896551724,
+              "f1": 0.028368794326241134,
+              "support": 145
+            },
+            {
+              "class": "DESCENDING_STAIRS",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 130
+            },
+            {
+              "class": "VACUUM_CLEANING",
+              "precision": 0.08091908091908091,
+              "recall": 0.6558704453441295,
+              "f1": 0.144064028457092,
+              "support": 247
+            },
+            {
+              "class": "IRONING",
+              "precision": 0.18248175182481752,
+              "recall": 0.1510574018126888,
+              "f1": 0.1652892561983471,
+              "support": 331
+            },
+            {
+              "class": "FOLDING_LAUNDRY",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "HOUSE_CLEANING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "PLAYING_SOCCER",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ROPE_JUMPING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 77
+            }
+          ],
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              204,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              7,
+              0,
+              24,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              57,
+              0,
+              0,
+              11,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              40,
+              0,
+              141,
+              20,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              10,
+              0,
+              195,
+              7,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              311,
+              7,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              5,
+              0,
+              150,
+              85,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              6,
+              0,
+              211,
+              28,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              6,
+              0,
+              255,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              0,
+              136,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              26,
+              0,
+              88,
+              11,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              16,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              9,
+              0,
+              162,
+              56,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              22,
+              0,
+              253,
+              50,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              76,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "samples": 2744,
+          "sample_id_sha256": "46a4a84a8cac6c05f2c24d786fbf12ab3a6823cf65041f0e4a842dd2e3c5a84a"
+        },
+        "sleep": {
+          "accuracy": 0.35704715618021804,
+          "macro_f1": 0.10524237261886324,
+          "per_class": [
+            {
+              "class": "WAKE",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 3716
+            },
+            {
+              "class": "N1",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2985
+            },
+            {
+              "class": "N2",
+              "precision": 0.35704715618021804,
+              "recall": 1.0,
+              "f1": 0.5262118630943162,
+              "support": 13591
+            },
+            {
+              "class": "N3",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 7018
+            },
+            {
+              "class": "REM",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 10755
+            }
+          ],
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              3716,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2985,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              13591,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              7018,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              10755,
+              0,
+              0
+            ]
+          ],
+          "samples": 38065,
+          "sample_id_sha256": "6fb054ceaa9cb242125cb76c6fbbb6a28cc4941d76a7332f79401e1821124576"
+        },
+        "heart_rate": {
+          "samples": 8376,
+          "mae": 15.412673241543336,
+          "rmse": 18.15123462643723,
+          "normalized_mae_by_train_std": 0.6589828831852752,
+          "sample_id_sha256": "8588748849577cd62c3141d7fffc2231244e2975670de52f6524cb581555e099"
+        },
+        "validation_selection_score": 0.30329188242934646
+      },
+      "selected_best": true,
+      "lr": 0.000553073372946036,
+      "duration_seconds": 16.860750100007863,
+      "early_stopped_after_epoch": false
+    },
+    {
+      "epoch": 4,
+      "train": {
+        "uci_har": {
+          "total": 0.726187678873539,
+          "supervised": 0.6841564771533012,
+          "quality": 0.07762890497222542,
+          "stats": 0.1448600810021162,
+          "slip_kd": 0.35252557396888734,
+          "cnn_kd": 0.0
+        },
+        "pamap2": {
+          "total": 2.4260956764221193,
+          "supervised": 2.3586278796195983,
+          "quality": 0.1189083981513977,
+          "stats": 0.16489900834858418,
+          "slip_kd": 0.5822439670562745,
+          "cnn_kd": 0.0
+        },
+        "sleep": {
+          "total": 1.6411163330078125,
+          "supervised": 1.5971423614025115,
+          "quality": 0.03243011713027954,
+          "stats": 0.1717618775909068,
+          "slip_kd": 0.3891722492873669,
+          "cnn_kd": 0.0
+        },
+        "heart_rate": {
+          "total": 0.4422719205915928,
+          "supervised": 0.41185138043016195,
+          "quality": 0.006886145818862132,
+          "stats": 0.15728652257472275,
+          "slip_kd": 0.2693049976229668,
+          "cnn_kd": 0.0
+        },
+        "representation_only": {
+          "total": 0.023583737220615148,
+          "supervised": 0.0,
+          "quality": 0.005968120544857811,
+          "stats": 0.1361794696561992,
+          "slip_kd": 0.20561741501092912,
+          "cnn_kd": 0.0
+        }
+      },
+      "train_batches_by_task": {
+        "uci_har": 100,
+        "pamap2": 100,
+        "sleep": 100,
+        "heart_rate": 100,
+        "representation_only": 100
+      },
+      "validation": {
+        "uci_har": {
+          "accuracy": 0.6838106370543542,
+          "macro_f1": 0.6624553330677003,
+          "per_class": [
+            {
+              "class": "WALKING",
+              "precision": 0.9248554913294798,
+              "recall": 0.5387205387205387,
+              "f1": 0.6808510638297872,
+              "support": 297
+            },
+            {
+              "class": "WALKING_UPSTAIRS",
+              "precision": 0.9921259842519685,
+              "recall": 0.4666666666666667,
+              "f1": 0.6347607052896725,
+              "support": 270
+            },
+            {
+              "class": "WALKING_DOWNSTAIRS",
+              "precision": 0.4853801169590643,
+              "recall": 0.996,
+              "f1": 0.6526867627785059,
+              "support": 250
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.5957446808510638,
+              "recall": 0.302158273381295,
+              "f1": 0.4009546539379475,
+              "support": 278
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.7440633245382586,
+              "recall": 0.9276315789473685,
+              "f1": 0.8257686676427526,
+              "support": 304
+            },
+            {
+              "class": "LAYING",
+              "precision": 0.7116402116402116,
+              "recall": 0.8621794871794872,
+              "f1": 0.7797101449275362,
+              "support": 312
+            }
+          ],
+          "confusion_matrix": [
+            [
+              160,
+              1,
+              136,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              126,
+              111,
+              0,
+              21,
+              0
+            ],
+            [
+              1,
+              0,
+              249,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              15,
+              84,
+              76,
+              103
+            ],
+            [
+              0,
+              0,
+              2,
+              14,
+              282,
+              6
+            ],
+            [
+              0,
+              0,
+              0,
+              43,
+              0,
+              269
+            ]
+          ],
+          "samples": 1711,
+          "sample_id_sha256": "1c892026983176cc43988408c62d00add4f31cfe1de1330b2f72fc6778ddc6d8"
+        },
+        "pamap2": {
+          "accuracy": 0.09620991253644315,
+          "macro_f1": 0.01344510981979481,
+          "per_class": [
+            {
+              "class": "LYING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 239
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 269
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 222
+            },
+            {
+              "class": "WALKING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 323
+            },
+            {
+              "class": "RUNNING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 249
+            },
+            {
+              "class": "CYCLING",
+              "precision": 0.011583011583011582,
+              "recall": 0.024193548387096774,
+              "f1": 0.015665796344647518,
+              "support": 248
+            },
+            {
+              "class": "NORDIC_WALKING",
+              "precision": 0.11959050721265704,
+              "recall": 0.9734848484848485,
+              "f1": 0.21301284707832574,
+              "support": 264
+            },
+            {
+              "class": "WATCHING_TV",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "COMPUTER_WORK",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "CAR_DRIVING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ASCENDING_STAIRS",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 145
+            },
+            {
+              "class": "DESCENDING_STAIRS",
+              "precision": 0.05,
+              "recall": 0.007692307692307693,
+              "f1": 0.013333333333333334,
+              "support": 130
+            },
+            {
+              "class": "VACUUM_CLEANING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 247
+            },
+            {
+              "class": "IRONING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 331
+            },
+            {
+              "class": "FOLDING_LAUNDRY",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "HOUSE_CLEANING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "PLAYING_SOCCER",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ROPE_JUMPING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 77
+            }
+          ],
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              4,
+              232,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              16,
+              0,
+              62,
+              190,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              0,
+              11,
+              202,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              323,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              0,
+              231,
+              8,
+              0,
+              0,
+              0,
+              0,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              6,
+              242,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              5,
+              257,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              144,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              15,
+              0,
+              0,
+              114,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              83,
+              159,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              7,
+              0,
+              49,
+              271,
+              0,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              67,
+              7,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "samples": 2744,
+          "sample_id_sha256": "46a4a84a8cac6c05f2c24d786fbf12ab3a6823cf65041f0e4a842dd2e3c5a84a"
+        },
+        "sleep": {
+          "accuracy": 0.35709969788519635,
+          "macro_f1": 0.10585063210285853,
+          "per_class": [
+            {
+              "class": "WAKE",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 3716
+            },
+            {
+              "class": "N1",
+              "precision": 1.0,
+              "recall": 0.00033500837520938025,
+              "f1": 0.0006697923643670462,
+              "support": 2985
+            },
+            {
+              "class": "N2",
+              "precision": 0.3571259500828446,
+              "recall": 0.999117062762122,
+              "f1": 0.5261750687797885,
+              "support": 13591
+            },
+            {
+              "class": "N3",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 7018
+            },
+            {
+              "class": "REM",
+              "precision": 0.3170731707317073,
+              "recall": 0.001208740120874012,
+              "f1": 0.0024082993701370877,
+              "support": 10755
+            }
+          ],
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              3708,
+              0,
+              8
+            ],
+            [
+              0,
+              1,
+              2979,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              13579,
+              0,
+              12
+            ],
+            [
+              0,
+              0,
+              7015,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              10742,
+              0,
+              13
+            ]
+          ],
+          "samples": 38065,
+          "sample_id_sha256": "6fb054ceaa9cb242125cb76c6fbbb6a28cc4941d76a7332f79401e1821124576"
+        },
+        "heart_rate": {
+          "samples": 8376,
+          "mae": 21.590154279838206,
+          "rmse": 26.361166771350213,
+          "normalized_mae_by_train_std": 0.9231067117801316,
+          "sample_id_sha256": "8588748849577cd62c3141d7fffc2231244e2975670de52f6524cb581555e099"
+        },
+        "validation_selection_score": 0.32543575506244377
+      },
+      "selected_best": true,
+      "lr": 0.0004,
+      "duration_seconds": 16.8281205999956,
+      "early_stopped_after_epoch": false
+    },
+    {
+      "epoch": 5,
+      "train": {
+        "uci_har": {
+          "total": 0.5813897649943829,
+          "supervised": 0.5422101244330406,
+          "quality": 0.055977547019720075,
+          "stats": 0.1317640545591712,
+          "slip_kd": 0.3374548104405403,
+          "cnn_kd": 0.0
+        },
+        "pamap2": {
+          "total": 2.3994112682342528,
+          "supervised": 2.336490217447281,
+          "quality": 0.09691006382927299,
+          "stats": 0.1426735296845436,
+          "slip_kd": 0.5522208020091057,
+          "cnn_kd": 0.0
+        },
+        "sleep": {
+          "total": 1.611246073246002,
+          "supervised": 1.5743524515628815,
+          "quality": 0.02444621656090021,
+          "stats": 0.17045081317424773,
+          "slip_kd": 0.32262297615408897,
+          "cnn_kd": 0.0
+        },
+        "heart_rate": {
+          "total": 0.4900122906640172,
+          "supervised": 0.4605747643020004,
+          "quality": 0.002236573220579885,
+          "stats": 0.12278014285489917,
+          "slip_kd": 0.26870101094245913,
+          "cnn_kd": 0.0
+        },
+        "representation_only": {
+          "total": 0.024287909166887403,
+          "supervised": 0.0,
+          "quality": 0.001918516847799765,
+          "stats": 0.1379847921198234,
+          "slip_kd": 0.21432287320494653,
+          "cnn_kd": 0.0
+        }
+      },
+      "train_batches_by_task": {
+        "uci_har": 100,
+        "pamap2": 100,
+        "sleep": 100,
+        "heart_rate": 100,
+        "representation_only": 100
+      },
+      "validation": {
+        "uci_har": {
+          "accuracy": 0.7995324371712449,
+          "macro_f1": 0.7851100926394968,
+          "per_class": [
+            {
+              "class": "WALKING",
+              "precision": 0.7612359550561798,
+              "recall": 0.9124579124579124,
+              "f1": 0.8300153139356815,
+              "support": 297
+            },
+            {
+              "class": "WALKING_UPSTAIRS",
+              "precision": 0.889261744966443,
+              "recall": 0.9814814814814815,
+              "f1": 0.9330985915492958,
+              "support": 270
+            },
+            {
+              "class": "WALKING_DOWNSTAIRS",
+              "precision": 0.8950276243093923,
+              "recall": 0.648,
+              "f1": 0.7517401392111369,
+              "support": 250
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.6882352941176471,
+              "recall": 0.420863309352518,
+              "f1": 0.5223214285714286,
+              "support": 278
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.7988668555240793,
+              "recall": 0.9276315789473685,
+              "f1": 0.858447488584475,
+              "support": 304
+            },
+            {
+              "class": "LAYING",
+              "precision": 0.7677053824362606,
+              "recall": 0.8685897435897436,
+              "f1": 0.8150375939849623,
+              "support": 312
+            }
+          ],
+          "confusion_matrix": [
+            [
+              271,
+              24,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              265,
+              3,
+              1,
+              1,
+              0
+            ],
+            [
+              85,
+              3,
+              162,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              14,
+              117,
+              70,
+              76
+            ],
+            [
+              0,
+              5,
+              0,
+              11,
+              282,
+              6
+            ],
+            [
+              0,
+              0,
+              0,
+              41,
+              0,
+              271
+            ]
+          ],
+          "samples": 1711,
+          "sample_id_sha256": "1c892026983176cc43988408c62d00add4f31cfe1de1330b2f72fc6778ddc6d8"
+        },
+        "pamap2": {
+          "accuracy": 0.0619533527696793,
+          "macro_f1": 0.022363126074631416,
+          "per_class": [
+            {
+              "class": "LYING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 239
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.08333333333333333,
+              "recall": 0.03345724907063197,
+              "f1": 0.04774535809018567,
+              "support": 269
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.07277882797731569,
+              "recall": 0.34684684684684686,
+              "f1": 0.12031249999999999,
+              "support": 222
+            },
+            {
+              "class": "WALKING",
+              "precision": 0.1935483870967742,
+              "recall": 0.03715170278637771,
+              "f1": 0.06233766233766234,
+              "support": 323
+            },
+            {
+              "class": "RUNNING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 249
+            },
+            {
+              "class": "CYCLING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 248
+            },
+            {
+              "class": "NORDIC_WALKING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 264
+            },
+            {
+              "class": "WATCHING_TV",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "COMPUTER_WORK",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "CAR_DRIVING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ASCENDING_STAIRS",
+              "precision": 0.08264462809917356,
+              "recall": 0.06896551724137931,
+              "f1": 0.07518796992481204,
+              "support": 145
+            },
+            {
+              "class": "DESCENDING_STAIRS",
+              "precision": 0.04746835443037975,
+              "recall": 0.46153846153846156,
+              "f1": 0.08608321377331421,
+              "support": 130
+            },
+            {
+              "class": "VACUUM_CLEANING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 247
+            },
+            {
+              "class": "IRONING",
+              "precision": 0.05405405405405406,
+              "recall": 0.006042296072507553,
+              "f1": 0.010869565217391306,
+              "support": 331
+            },
+            {
+              "class": "FOLDING_LAUNDRY",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "HOUSE_CLEANING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "PLAYING_SOCCER",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ROPE_JUMPING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 77
+            }
+          ],
+          "confusion_matrix": [
+            [
+              0,
+              80,
+              147,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              10,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              51,
+              9,
+              155,
+              13,
+              0,
+              7,
+              0,
+              0,
+              0,
+              0,
+              12,
+              22,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              2,
+              77,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              126,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              216,
+              12,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              50,
+              35,
+              0,
+              10,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              1,
+              1,
+              4,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              232,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              111,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              126,
+              0,
+              8,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              51,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              206,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              94,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              10,
+              37,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              32,
+              18,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              11,
+              60,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              4,
+              51,
+              4,
+              0,
+              13,
+              0,
+              0,
+              0,
+              0,
+              11,
+              155,
+              0,
+              6,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              119,
+              7,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              19,
+              182,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              73,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "samples": 2744,
+          "sample_id_sha256": "46a4a84a8cac6c05f2c24d786fbf12ab3a6823cf65041f0e4a842dd2e3c5a84a"
+        },
+        "sleep": {
+          "accuracy": 0.3570734270327072,
+          "macro_f1": 0.10558502286420204,
+          "per_class": [
+            {
+              "class": "WAKE",
+              "precision": 0.17647058823529413,
+              "recall": 0.0008073196986006459,
+              "f1": 0.0016072863648540047,
+              "support": 3716
+            },
+            {
+              "class": "N1",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2985
+            },
+            {
+              "class": "N2",
+              "precision": 0.3571635082923752,
+              "recall": 0.999852843793687,
+              "f1": 0.5263178279561562,
+              "support": 13591
+            },
+            {
+              "class": "N3",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 7018
+            },
+            {
+              "class": "REM",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 10755
+            }
+          ],
+          "confusion_matrix": [
+            [
+              3,
+              0,
+              3712,
+              0,
+              1
+            ],
+            [
+              5,
+              0,
+              2980,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              13589,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              7017,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              10749,
+              0,
+              0
+            ]
+          ],
+          "samples": 38065,
+          "sample_id_sha256": "6fb054ceaa9cb242125cb76c6fbbb6a28cc4941d76a7332f79401e1821124576"
+        },
+        "heart_rate": {
+          "samples": 8376,
+          "mae": 11.139970337650041,
+          "rmse": 15.718026788662765,
+          "normalized_mae_by_train_std": 0.47629957870747525,
+          "sample_id_sha256": "8588748849577cd62c3141d7fffc2231244e2975670de52f6524cb581555e099"
+        },
+        "validation_selection_score": 0.3976068833253248
+      },
+      "selected_best": true,
+      "lr": 0.0002469266270539641,
+      "duration_seconds": 16.872884199998225,
+      "early_stopped_after_epoch": false
+    },
+    {
+      "epoch": 6,
+      "train": {
+        "uci_har": {
+          "total": 0.44994099825620654,
+          "supervised": 0.41470838218927386,
+          "quality": 0.03464695476926863,
+          "stats": 0.1161578593403101,
+          "slip_kd": 0.3117711292207241,
+          "cnn_kd": 0.0
+        },
+        "pamap2": {
+          "total": 2.2442609304189682,
+          "supervised": 2.183677209019661,
+          "quality": 0.07979683518409729,
+          "stats": 0.12240881755948067,
+          "slip_kd": 0.5414571318030358,
+          "cnn_kd": 0.0
+        },
+        "sleep": {
+          "total": 1.6156900024414063,
+          "supervised": 1.5779524695873262,
+          "quality": 0.028423283826559783,
+          "stats": 0.17072421378688887,
+          "slip_kd": 0.32901894390583036,
+          "cnn_kd": 0.0
+        },
+        "heart_rate": {
+          "total": 0.41810123059898613,
+          "supervised": 0.38890752140432594,
+          "quality": 0.0016555862597306258,
+          "stats": 0.12959635574370623,
+          "slip_kd": 0.26519004210829733,
+          "cnn_kd": 0.0
+        },
+        "representation_only": {
+          "total": 0.021071256259456276,
+          "supervised": 0.0,
+          "quality": 0.0010273770987987518,
+          "stats": 0.1352207386121154,
+          "slip_kd": 0.18315472304821015,
+          "cnn_kd": 0.0
+        }
+      },
+      "train_batches_by_task": {
+        "uci_har": 100,
+        "pamap2": 100,
+        "sleep": 100,
+        "heart_rate": 100,
+        "representation_only": 100
+      },
+      "validation": {
+        "uci_har": {
+          "accuracy": 0.7837521917007598,
+          "macro_f1": 0.7869633388204887,
+          "per_class": [
+            {
+              "class": "WALKING",
+              "precision": 0.9661016949152542,
+              "recall": 0.7676767676767676,
+              "f1": 0.8555347091932458,
+              "support": 297
+            },
+            {
+              "class": "WALKING_UPSTAIRS",
+              "precision": 0.8387096774193549,
+              "recall": 0.8666666666666667,
+              "f1": 0.8524590163934426,
+              "support": 270
+            },
+            {
+              "class": "WALKING_DOWNSTAIRS",
+              "precision": 0.8661710037174721,
+              "recall": 0.932,
+              "f1": 0.8978805394990367,
+              "support": 250
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.49700598802395207,
+              "recall": 0.5971223021582733,
+              "f1": 0.5424836601307189,
+              "support": 278
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.7694369973190348,
+              "recall": 0.944078947368421,
+              "f1": 0.8478581979320531,
+              "support": 304
+            },
+            {
+              "class": "LAYING",
+              "precision": 0.8772727272727273,
+              "recall": 0.6185897435897436,
+              "f1": 0.7255639097744361,
+              "support": 312
+            }
+          ],
+          "confusion_matrix": [
+            [
+              228,
+              39,
+              30,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              234,
+              1,
+              29,
+              6,
+              0
+            ],
+            [
+              8,
+              4,
+              233,
+              4,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              5,
+              166,
+              79,
+              27
+            ],
+            [
+              0,
+              1,
+              0,
+              16,
+              287,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              119,
+              0,
+              193
+            ]
+          ],
+          "samples": 1711,
+          "sample_id_sha256": "1c892026983176cc43988408c62d00add4f31cfe1de1330b2f72fc6778ddc6d8"
+        },
+        "pamap2": {
+          "accuracy": 0.18877551020408162,
+          "macro_f1": 0.060154165128681436,
+          "per_class": [
+            {
+              "class": "LYING",
+              "precision": 0.46336206896551724,
+              "recall": 0.899581589958159,
+              "f1": 0.6116642958748223,
+              "support": 239
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 269
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.058823529411764705,
+              "recall": 0.009009009009009009,
+              "f1": 0.015625,
+              "support": 222
+            },
+            {
+              "class": "WALKING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 323
+            },
+            {
+              "class": "RUNNING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 249
+            },
+            {
+              "class": "CYCLING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 248
+            },
+            {
+              "class": "NORDIC_WALKING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 264
+            },
+            {
+              "class": "WATCHING_TV",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "COMPUTER_WORK",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "CAR_DRIVING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ASCENDING_STAIRS",
+              "precision": 0.11517165005537099,
+              "recall": 0.7172413793103448,
+              "f1": 0.19847328244274806,
+              "support": 145
+            },
+            {
+              "class": "DESCENDING_STAIRS",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 130
+            },
+            {
+              "class": "VACUUM_CLEANING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 247
+            },
+            {
+              "class": "IRONING",
+              "precision": 0.1638935108153078,
+              "recall": 0.595166163141994,
+              "f1": 0.2570123939986954,
+              "support": 331
+            },
+            {
+              "class": "FOLDING_LAUNDRY",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "HOUSE_CLEANING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "PLAYING_SOCCER",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ROPE_JUMPING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 77
+            }
+          ],
+          "confusion_matrix": [
+            [
+              215,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              9,
+              0,
+              0,
+              15,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              99,
+              0,
+              18,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              34,
+              0,
+              0,
+              117,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              23,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              55,
+              0,
+              0,
+              142,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              296,
+              0,
+              0,
+              27,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              17,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              107,
+              0,
+              122,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              114,
+              0,
+              0,
+              124,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              59,
+              0,
+              0,
+              195,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              104,
+              0,
+              0,
+              35,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              26,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              44,
+              0,
+              0,
+              60,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              30,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              91,
+              2,
+              0,
+              124,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              32,
+              0,
+              10,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              92,
+              0,
+              0,
+              197,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              31,
+              0,
+              44,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "samples": 2744,
+          "sample_id_sha256": "46a4a84a8cac6c05f2c24d786fbf12ab3a6823cf65041f0e4a842dd2e3c5a84a"
+        },
+        "sleep": {
+          "accuracy": 0.28241166425850517,
+          "macro_f1": 0.08898649471111059,
+          "per_class": [
+            {
+              "class": "WAKE",
+              "precision": 0.3333333333333333,
+              "recall": 0.0008073196986006459,
+              "f1": 0.001610738255033557,
+              "support": 3716
+            },
+            {
+              "class": "N1",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2985
+            },
+            {
+              "class": "N2",
+              "precision": 0.17592592592592593,
+              "recall": 0.001397983959973512,
+              "f1": 0.0027739251040221915,
+              "support": 13591
+            },
+            {
+              "class": "N3",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 7018
+            },
+            {
+              "class": "REM",
+              "precision": 0.28270264572572995,
+              "recall": 0.9974895397489539,
+              "f1": 0.4405478101964972,
+              "support": 10755
+            }
+          ],
+          "confusion_matrix": [
+            [
+              3,
+              0,
+              35,
+              0,
+              3678
+            ],
+            [
+              3,
+              0,
+              15,
+              0,
+              2967
+            ],
+            [
+              0,
+              0,
+              19,
+              0,
+              13572
+            ],
+            [
+              1,
+              0,
+              14,
+              0,
+              7003
+            ],
+            [
+              2,
+              0,
+              25,
+              0,
+              10728
+            ]
+          ],
+          "samples": 38065,
+          "sample_id_sha256": "6fb054ceaa9cb242125cb76c6fbbb6a28cc4941d76a7332f79401e1821124576"
+        },
+        "heart_rate": {
+          "samples": 8376,
+          "mae": 14.17217218932814,
+          "rmse": 16.851407747054964,
+          "normalized_mae_by_train_std": 0.6059441307786044,
+          "sample_id_sha256": "8588748849577cd62c3141d7fffc2231244e2975670de52f6524cb581555e099"
+        },
+        "validation_selection_score": 0.3896976666979659
+      },
+      "selected_best": false,
+      "lr": 0.00011715728752538102,
+      "duration_seconds": 17.200534999996307,
+      "early_stopped_after_epoch": false
+    },
+    {
+      "epoch": 7,
+      "train": {
+        "uci_har": {
+          "total": 0.4014884170144796,
+          "supervised": 0.3685850440338254,
+          "quality": 0.02753347179852426,
+          "stats": 0.10129027228802442,
+          "slip_kd": 0.2950089631974697,
+          "cnn_kd": 0.0
+        },
+        "pamap2": {
+          "total": 2.076671889722347,
+          "supervised": 2.0204376325011255,
+          "quality": 0.08038165379315615,
+          "stats": 0.12092037625610828,
+          "slip_kd": 0.4979676255583763,
+          "cnn_kd": 0.0
+        },
+        "sleep": {
+          "total": 1.5386938571929931,
+          "supervised": 1.5030703830718994,
+          "quality": 0.021214824188500642,
+          "stats": 0.15863192255375907,
+          "slip_kd": 0.31390094131231305,
+          "cnn_kd": 0.0
+        },
+        "heart_rate": {
+          "total": 0.35333843298256395,
+          "supervised": 0.32551020465791225,
+          "quality": 0.0011670051264809445,
+          "stats": 0.1173972437530756,
+          "slip_kd": 0.25421933084726334,
+          "cnn_kd": 0.0
+        },
+        "representation_only": {
+          "total": 0.022795003578066825,
+          "supervised": 0.0,
+          "quality": 0.0009400003188056871,
+          "stats": 0.14257083032280207,
+          "slip_kd": 0.1989658670127392,
+          "cnn_kd": 0.0
+        }
+      },
+      "train_batches_by_task": {
+        "uci_har": 100,
+        "pamap2": 100,
+        "sleep": 100,
+        "heart_rate": 100,
+        "representation_only": 100
+      },
+      "validation": {
+        "uci_har": {
+          "accuracy": 0.831092928112215,
+          "macro_f1": 0.824569176273663,
+          "per_class": [
+            {
+              "class": "WALKING",
+              "precision": 0.9666666666666667,
+              "recall": 0.8787878787878788,
+              "f1": 0.9206349206349207,
+              "support": 297
+            },
+            {
+              "class": "WALKING_UPSTAIRS",
+              "precision": 0.9728682170542635,
+              "recall": 0.9296296296296296,
+              "f1": 0.9507575757575757,
+              "support": 270
+            },
+            {
+              "class": "WALKING_DOWNSTAIRS",
+              "precision": 0.8247422680412371,
+              "recall": 0.96,
+              "f1": 0.8872458410351202,
+              "support": 250
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.6428571428571429,
+              "recall": 0.45323741007194246,
+              "f1": 0.5316455696202532,
+              "support": 278
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.7605263157894737,
+              "recall": 0.9506578947368421,
+              "f1": 0.845029239766082,
+              "support": 304
+            },
+            {
+              "class": "LAYING",
+              "precision": 0.8069620253164557,
+              "recall": 0.8173076923076923,
+              "f1": 0.8121019108280254,
+              "support": 312
+            }
+          ],
+          "confusion_matrix": [
+            [
+              261,
+              4,
+              32,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              251,
+              7,
+              0,
+              12,
+              0
+            ],
+            [
+              9,
+              0,
+              240,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              12,
+              126,
+              79,
+              60
+            ],
+            [
+              0,
+              2,
+              0,
+              12,
+              289,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              57,
+              0,
+              255
+            ]
+          ],
+          "samples": 1711,
+          "sample_id_sha256": "1c892026983176cc43988408c62d00add4f31cfe1de1330b2f72fc6778ddc6d8"
+        },
+        "pamap2": {
+          "accuracy": 0.18513119533527697,
+          "macro_f1": 0.061223287267352475,
+          "per_class": [
+            {
+              "class": "LYING",
+              "precision": 0.4964871194379391,
+              "recall": 0.8870292887029289,
+              "f1": 0.6366366366366366,
+              "support": 239
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.46153846153846156,
+              "recall": 0.022304832713754646,
+              "f1": 0.042553191489361694,
+              "support": 269
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.09090909090909091,
+              "recall": 0.013513513513513514,
+              "f1": 0.023529411764705885,
+              "support": 222
+            },
+            {
+              "class": "WALKING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 323
+            },
+            {
+              "class": "RUNNING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 249
+            },
+            {
+              "class": "CYCLING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 248
+            },
+            {
+              "class": "NORDIC_WALKING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 264
+            },
+            {
+              "class": "WATCHING_TV",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "COMPUTER_WORK",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "CAR_DRIVING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ASCENDING_STAIRS",
+              "precision": 0.09896907216494845,
+              "recall": 0.3310344827586207,
+              "f1": 0.1523809523809524,
+              "support": 145
+            },
+            {
+              "class": "DESCENDING_STAIRS",
+              "precision": 0.008,
+              "recall": 0.007692307692307693,
+              "f1": 0.007843137254901962,
+              "support": 130
+            },
+            {
+              "class": "VACUUM_CLEANING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 247
+            },
+            {
+              "class": "IRONING",
+              "precision": 0.14337349397590363,
+              "recall": 0.7190332326283988,
+              "f1": 0.23907584128578604,
+              "support": 331
+            },
+            {
+              "class": "FOLDING_LAUNDRY",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "HOUSE_CLEANING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "PLAYING_SOCCER",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ROPE_JUMPING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 77
+            }
+          ],
+          "confusion_matrix": [
+            [
+              212,
+              1,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              24,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              91,
+              6,
+              15,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              20,
+              0,
+              0,
+              136,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              21,
+              1,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              16,
+              2,
+              0,
+              179,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              251,
+              0,
+              0,
+              72,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              15,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              91,
+              0,
+              141,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              27,
+              0,
+              0,
+              214,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              15,
+              1,
+              0,
+              240,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              48,
+              0,
+              0,
+              91,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              25,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              26,
+              1,
+              0,
+              78,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              21,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              27,
+              2,
+              0,
+              195,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              25,
+              2,
+              10,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              53,
+              3,
+              0,
+              238,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              25,
+              0,
+              52,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "samples": 2744,
+          "sample_id_sha256": "46a4a84a8cac6c05f2c24d786fbf12ab3a6823cf65041f0e4a842dd2e3c5a84a"
+        },
+        "sleep": {
+          "accuracy": 0.31519768816498095,
+          "macro_f1": 0.14235636111490813,
+          "per_class": [
+            {
+              "class": "WAKE",
+              "precision": 0.2857142857142857,
+              "recall": 0.0005382131324004305,
+              "f1": 0.0010744023636852001,
+              "support": 3716
+            },
+            {
+              "class": "N1",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2985
+            },
+            {
+              "class": "N2",
+              "precision": 0.3491300916234858,
+              "recall": 0.7485836215142374,
+              "f1": 0.4761771038097913,
+              "support": 13591
+            },
+            {
+              "class": "N3",
+              "precision": 0.20146352618339813,
+              "recall": 0.2510686805357652,
+              "f1": 0.22354732301446334,
+              "support": 7018
+            },
+            {
+              "class": "REM",
+              "precision": 0.3508771929824561,
+              "recall": 0.005578800557880056,
+              "f1": 0.010982976386600769,
+              "support": 10755
+            }
+          ],
+          "confusion_matrix": [
+            [
+              2,
+              0,
+              2808,
+              878,
+              28
+            ],
+            [
+              3,
+              0,
+              2357,
+              601,
+              24
+            ],
+            [
+              1,
+              0,
+              10174,
+              3375,
+              41
+            ],
+            [
+              1,
+              0,
+              5237,
+              1762,
+              18
+            ],
+            [
+              0,
+              0,
+              8565,
+              2130,
+              60
+            ]
+          ],
+          "samples": 38065,
+          "sample_id_sha256": "6fb054ceaa9cb242125cb76c6fbbb6a28cc4941d76a7332f79401e1821124576"
+        },
+        "heart_rate": {
+          "samples": 8376,
+          "mae": 14.651160743880977,
+          "rmse": 17.19995677236177,
+          "normalized_mae_by_train_std": 0.6264237227186441,
+          "sample_id_sha256": "8588748849577cd62c3141d7fffc2231244e2975670de52f6524cb581555e099"
+        },
+        "validation_selection_score": 0.4107486876849914
+      },
+      "selected_best": true,
+      "lr": 3.0448186995485306e-05,
+      "duration_seconds": 16.993763000005856,
+      "early_stopped_after_epoch": false
+    },
+    {
+      "epoch": 8,
+      "train": {
+        "uci_har": {
+          "total": 0.3561001744866371,
+          "supervised": 0.32451441330835223,
+          "quality": 0.023252476463094352,
+          "stats": 0.09928861916065217,
+          "slip_kd": 0.2843736532330513,
+          "cnn_kd": 0.0
+        },
+        "pamap2": {
+          "total": 2.001229785680771,
+          "supervised": 1.9460638201236724,
+          "quality": 0.07440541749820113,
+          "stats": 0.11210797414183617,
+          "slip_kd": 0.49203538864851,
+          "cnn_kd": 0.0
+        },
+        "sleep": {
+          "total": 1.5948388063907624,
+          "supervised": 1.5595856249332427,
+          "quality": 0.02260477346368134,
+          "stats": 0.16873100890778006,
+          "slip_kd": 0.30748316407203674,
+          "cnn_kd": 0.0
+        },
+        "heart_rate": {
+          "total": 0.5241509030014276,
+          "supervised": 0.4970404385961592,
+          "quality": 0.0008697025131550617,
+          "stats": 0.10629644207656383,
+          "slip_kd": 0.2494104939699173,
+          "cnn_kd": 0.0
+        },
+        "representation_only": {
+          "total": 0.02209373190999031,
+          "supervised": 0.0,
+          "quality": 0.0007524268087581731,
+          "stats": 0.12135953348129988,
+          "slip_kd": 0.19628919467329978,
+          "cnn_kd": 0.0
+        }
+      },
+      "train_batches_by_task": {
+        "uci_har": 100,
+        "pamap2": 100,
+        "sleep": 100,
+        "heart_rate": 100,
+        "representation_only": 100
+      },
+      "validation": {
+        "uci_har": {
+          "accuracy": 0.8270017533606079,
+          "macro_f1": 0.8223366269631942,
+          "per_class": [
+            {
+              "class": "WALKING",
+              "precision": 0.9333333333333333,
+              "recall": 0.8956228956228957,
+              "f1": 0.9140893470790378,
+              "support": 297
+            },
+            {
+              "class": "WALKING_UPSTAIRS",
+              "precision": 0.9626865671641791,
+              "recall": 0.9555555555555556,
+              "f1": 0.9591078066914499,
+              "support": 270
+            },
+            {
+              "class": "WALKING_DOWNSTAIRS",
+              "precision": 0.8461538461538461,
+              "recall": 0.924,
+              "f1": 0.8833652007648184,
+              "support": 250
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.6036036036036037,
+              "recall": 0.48201438848920863,
+              "f1": 0.5359999999999999,
+              "support": 278
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.7741935483870968,
+              "recall": 0.9473684210526315,
+              "f1": 0.8520710059171597,
+              "support": 304
+            },
+            {
+              "class": "LAYING",
+              "precision": 0.8178694158075601,
+              "recall": 0.7628205128205128,
+              "f1": 0.7893864013266997,
+              "support": 312
+            }
+          ],
+          "confusion_matrix": [
+            [
+              266,
+              6,
+              25,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              258,
+              6,
+              1,
+              5,
+              0
+            ],
+            [
+              19,
+              0,
+              231,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              11,
+              134,
+              79,
+              52
+            ],
+            [
+              0,
+              2,
+              0,
+              13,
+              288,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              74,
+              0,
+              238
+            ]
+          ],
+          "samples": 1711,
+          "sample_id_sha256": "1c892026983176cc43988408c62d00add4f31cfe1de1330b2f72fc6778ddc6d8"
+        },
+        "pamap2": {
+          "accuracy": 0.18622448979591838,
+          "macro_f1": 0.059997601924569204,
+          "per_class": [
+            {
+              "class": "LYING",
+              "precision": 0.4555084745762712,
+              "recall": 0.899581589958159,
+              "f1": 0.6047819971870605,
+              "support": 239
+            },
+            {
+              "class": "SITTING",
+              "precision": 0.3333333333333333,
+              "recall": 0.01486988847583643,
+              "f1": 0.028469750889679714,
+              "support": 269
+            },
+            {
+              "class": "STANDING",
+              "precision": 0.21428571428571427,
+              "recall": 0.013513513513513514,
+              "f1": 0.025423728813559324,
+              "support": 222
+            },
+            {
+              "class": "WALKING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 323
+            },
+            {
+              "class": "RUNNING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 249
+            },
+            {
+              "class": "CYCLING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 248
+            },
+            {
+              "class": "NORDIC_WALKING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 264
+            },
+            {
+              "class": "WATCHING_TV",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "COMPUTER_WORK",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "CAR_DRIVING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ASCENDING_STAIRS",
+              "precision": 0.1065989847715736,
+              "recall": 0.2896551724137931,
+              "f1": 0.15584415584415584,
+              "support": 145
+            },
+            {
+              "class": "DESCENDING_STAIRS",
+              "precision": 0.003389830508474576,
+              "recall": 0.007692307692307693,
+              "f1": 0.004705882352941176,
+              "support": 130
+            },
+            {
+              "class": "VACUUM_CLEANING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 247
+            },
+            {
+              "class": "IRONING",
+              "precision": 0.15809768637532134,
+              "recall": 0.743202416918429,
+              "f1": 0.26073131955484896,
+              "support": 331
+            },
+            {
+              "class": "FOLDING_LAUNDRY",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "HOUSE_CLEANING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "PLAYING_SOCCER",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            {
+              "class": "ROPE_JUMPING",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 77
+            }
+          ],
+          "confusion_matrix": [
+            [
+              215,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              24,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              104,
+              4,
+              5,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              13,
+              1,
+              0,
+              142,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              23,
+              1,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              13,
+              1,
+              0,
+              181,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              238,
+              0,
+              0,
+              85,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              15,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              224,
+              0,
+              10,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              15,
+              0,
+              0,
+              225,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              9,
+              1,
+              0,
+              246,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              42,
+              0,
+              0,
+              97,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              30,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              17,
+              1,
+              0,
+              81,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              32,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              12,
+              2,
+              0,
+              200,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              34,
+              4,
+              4,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              35,
+              7,
+              0,
+              246,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              58,
+              0,
+              19,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "samples": 2744,
+          "sample_id_sha256": "46a4a84a8cac6c05f2c24d786fbf12ab3a6823cf65041f0e4a842dd2e3c5a84a"
+        },
+        "sleep": {
+          "accuracy": 0.35783528175489293,
+          "macro_f1": 0.10982333243710762,
+          "per_class": [
+            {
+              "class": "WAKE",
+              "precision": 0.48,
+              "recall": 0.0032292787944025836,
+              "f1": 0.006415396952686447,
+              "support": 3716
+            },
+            {
+              "class": "N1",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2985
+            },
+            {
+              "class": "N2",
+              "precision": 0.3582291225095379,
+              "recall": 0.994849532779045,
+              "f1": 0.5267751047043927,
+              "support": 13591
+            },
+            {
+              "class": "N3",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 7018
+            },
+            {
+              "class": "REM",
+              "precision": 0.2972972972972973,
+              "recall": 0.008182240818224083,
+              "f1": 0.015926160528458962,
+              "support": 10755
+            }
+          ],
+          "confusion_matrix": [
+            [
+              12,
+              0,
+              3644,
+              0,
+              60
+            ],
+            [
+              4,
+              0,
+              2935,
+              0,
+              46
+            ],
+            [
+              1,
+              0,
+              13521,
+              0,
+              69
+            ],
+            [
+              2,
+              0,
+              6983,
+              0,
+              33
+            ],
+            [
+              6,
+              0,
+              10661,
+              0,
+              88
+            ]
+          ],
+          "samples": 38065,
+          "sample_id_sha256": "6fb054ceaa9cb242125cb76c6fbbb6a28cc4941d76a7332f79401e1821124576"
+        },
+        "heart_rate": {
+          "samples": 8376,
+          "mae": 12.692576803701085,
+          "rmse": 15.922607736654204,
+          "normalized_mae_by_train_std": 0.5426826823661347,
+          "sample_id_sha256": "8588748849577cd62c3141d7fffc2231244e2975670de52f6524cb581555e099"
+        },
+        "validation_selection_score": 0.4100947519798979
+      },
+      "selected_best": false,
+      "lr": 0.0,
+      "duration_seconds": 16.948057799992966,
+      "early_stopped_after_epoch": false
+    }
+  ]
+}

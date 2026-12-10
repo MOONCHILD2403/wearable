@@ -1,0 +1,119 @@
+
+ slip_distillation_report.json keys ['held_out_split', 'participant_manifests', 'teacher_parameter_count_sensor_path', 'teacher_full_unique_parameter_count', 'variants', 'peak_working_set_bytes', 'resource_summary', 'split_window_counts', 'heart_rate_target_availability', 'generated_utc']
+{
+  "held_out_split": "test",
+  "participant_manifests": "D:\\web projects\\wearable\\phase-a\\artifacts\\participant_split_manifests.json",
+  "teacher_parameter_count_sensor_path": 123220736,
+  "teacher_full_unique_parameter_count": 401585793,
+  "variants": {
+    "supervised": {
+      "parameter_count": 139774,
+      "fp32_model_file_size_bytes": 567242,
+      "test_metrics": {
+        "activity": {
+          "uci_har": {
+            "samples": 2075,
+            "accuracy": 0.2742168674698795,
+            "macro_f1": 0.1751847530458559,
+            "per_class": {
+              "WALKING": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0,
+                "support": 324
+              },
+              "WALKING_UPSTAIRS": {
+                "precision": 0.17766497461928935,
+                "recall": 0.2222222222222222,
+                "f1": 0.1974612129760226,
+                "support": 315
+              },
+              "WALKING_DOWNSTAIRS": {
+                "precision": 0.23496659242761692,
+                "recall": 0.7455830388692579,
+                "f1": 0.35732430143945804,
+                "support": 283
+              },
+              "SITTING": {
+                "precision": 0.14285714285714285,
+                "recall": 0.002702702702702703,
+                "f1": 0.005305039787798409,
+                "support": 370
+              },
+              "STANDING": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0,
+                "support": 388
+              },
+              "LAYING": {
+                "precision": 0.3708010335917313,
+                "recall": 0.7265822784810126,
+                "f1": 0.49101796407185627,
+                "support": 395
+              }
+            },
+            "confusion_matrix": [
+              [
+                0,
+                24,
+                226,
+                0,
+                0,
+                74
+              ],
+              [
+                0,
+                70,
+                174,
+                0,
+                0,
+                71
+              ],
+              [
+                0,
+                16,
+               
+
+ slip_distillation_training.json keys ['seed', 'device', 'torch_version', 'started_utc', 'variants', 'finished_utc']
+supervised 606.7634964000026 694599680 139774 567242
+distilled 540.7365119000024 710082560 139774 567215
+
+ slip_multitask_quantization_evaluation.json keys ['held_out_split', 'fp32_checkpoint', 'same_windows_for_fp32_and_int8', 'tasks', 'input_saturation_fraction']
+uci_har fp 0.5146987951807229 0.49012419789090517 i8 0.5180722891566265 0.4965165278740529
+pamap2 fp 0.1890566037735849 0.10205146306557294 i8 0.1949056603773585 0.10351101967906828
+sleep fp 0.37782855621616823 0.15466095810189812 i8 0.3779172952347147 0.15831174743799878
+heart_rate fp mae 9.52111995257573 i8 mae 9.503203380145269
+
+ slip_multitask_qat_report.json keys ['source_checkpoint', 'qat_weights', 'train_split_only', 'calibration_window_count', 'calibration_split', 'training_window_limit', 'training_split', 'epochs', 'steps', 'batch_size', 'training_seconds', 'mean_training_loss', 'validation_sample_limit', 'validation_loss_before', 'validation_loss_after', 'qat_selected_by_validation', 'activation_ranges']
+{
+  "source_checkpoint": "D:\\web projects\\wearable\\phase-a\\student\\checkpoints\\slip_multitask_distilled.pt",
+  "qat_weights": "D:\\web projects\\wearable\\phase-a\\student\\checkpoints\\slip_multitask_distilled_qat.weights.h5",
+  "train_split_only": true,
+  "calibration_window_count": 512,
+  "calibration_split": "train",
+  "training_window_limit": 20000,
+  "training_split": "train",
+  "epochs": 1,
+  "steps": 1563,
+  "batch_size": 128,
+  "training_seconds": 143.87905640000827,
+  "mean_training_loss": 3.1008227254363563,
+  "validation_sample_limit": 20000,
+  "validation_loss_before": {
+    "uci_har": 0.921543630816517,
+    "pamap2": 2.2821086565190085,
+    "bidsleep": 1.4549632977059417,
+    "ppg_dalia": 8.949711940438474
+  },
+  "validation_loss_after": {
+    "uci_har": 0.8616483419489122,
+    "pamap2": 2.079070072479915,
+    "bidsleep": 1.4522107371946622,
+    "ppg_dalia": 8.775196151629526
+  },
+  "qat_selected_by_validation": true,
+  "activation_ranges": "D:\\web projects\\wearab
+
+ student_evaluation_report.json keys ['benchmark', 'task', 'primary_output', 'event_detection', 'created_at_utc', 'seed', 'split_subjects', 'split_window_counts', 'normalization', 'training', 'test', 'model_resources', 'latency_energy', 'model_path']
+CNN model resources {'parameter_count': 7302, 'macs_per_window': 506208, 'fp32_weights_bytes': 29208, 'activation_memory_method': 'static FP32 layer-output accounting; sum is an upper bound without buffer reuse', 'activation_bytes_upper_bound': 37016, 'largest_single_activation_bytes': 12800, 'input_shape': [100, 12], 'deployment_size_bytes': 131352, 'deployment_size_note': 'Set to the actual saved .keras file size after serialization; includes model metadata.'} test 0.7951807228915663 0.7957336793721049

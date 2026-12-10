@@ -1,0 +1,40 @@
+{
+  "run_id": "overnight_research_sprint_20261210_01",
+  "seed": 1042,
+  "datasets": ["wesad", "pamap2"],
+  "excluded_datasets": {
+    "ppg_dalia": "Listed in NormWear pretraining corpus; excluded from comparative metrics.",
+    "bidsleep": "No valid direct mapping to the tested three-axis, uniform-rate NormWear input; not probed."
+  },
+  "source": {
+    "repository": "https://github.com/Mobile-Sensing-and-UbiComp-Laboratory/NormWear",
+    "tag": "v1.0.0-alpha",
+    "commit": "ae87d940d907e1a0d104d313bde968aa8ce23099",
+    "checkpoint_file": "checkpoints/normwear_pretrain_ckpt.pth",
+    "checkpoint_sha256": "36d0bca18356ccfc8e8916058bf838f26f1212a646f5780b487ad78581a92561",
+    "checkpoint_load": "bare state dict loaded into backbone with strict=True"
+  },
+  "inputs": {
+    "channels": ["accel_x", "accel_y", "accel_z"],
+    "window_seconds": 2,
+    "native_rates_hz": {"wesad": 32, "pamap2": 100},
+    "target_rate_hz": 65,
+    "steps": ["polyphase resampling", "linear detrend", "Gaussian smoothing sigma=1.3 at 65Hz"],
+    "mask_policy": "drop windows unless every accelerometer cell has VALID quality and finite value",
+    "imputation": "none",
+    "normwear_embedding": "CLS patch token averaged across the three real channels; 768 dimensions",
+    "slip_embedding": "existing frozen cache; 640 dimensions",
+    "normwear_patch_size_time_frequency": [9, 5]
+  },
+  "sampling": {
+    "limit": "at most 4 evenly spaced windows per participant and class",
+    "participants_and_splits": "locked phase-a/artifacts/participant_split_manifests.json",
+    "test_windows": {"wesad": 48, "pamap2": 96},
+    "selection": "frozen linear layer; train-only feature standardization; validation macro-F1 selects checkpoint",
+    "epochs_max": 25,
+    "patience": 5,
+    "batch_size": 64,
+    "epoch_checkpoints": "probe_checkpoints/{dataset}/{teacher}/epoch_NN.pt"
+  },
+  "preservation": ["No dataset regeneration", "No SLIP cache modification", "No full student training", "No firmware or QAT changes"]
+}

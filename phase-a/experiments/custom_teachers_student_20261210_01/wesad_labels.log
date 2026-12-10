@@ -1,0 +1,34 @@
+train S11 labels=3029 time_s=2.5 peak_rss=614768640
+train S13 labels=3031 time_s=2.8 peak_rss=621879296
+train S14 labels=3031 time_s=2.7 peak_rss=621879296
+train S15 labels=3037 time_s=2.6 peak_rss=621879296
+train S16 labels=3023 time_s=2.8 peak_rss=621879296
+train S17 labels=3017 time_s=3.0 peak_rss=621879296
+train S3 labels=2945 time_s=3.2 peak_rss=639975424
+train S5 labels=3021 time_s=3.4 peak_rss=639975424
+train S7 labels=2998 time_s=2.6 peak_rss=639975424
+train S8 labels=3015 time_s=2.8 peak_rss=651034624
+validation S2 labels=2899 time_s=3.1 peak_rss=756252672
+validation S9 labels=3000 time_s=2.6 peak_rss=756252672
+{
+  "splits": {
+    "train": {
+      "S11": 3029,
+      "S13": 3031,
+      "S14": 3031,
+      "S15": 3037,
+      "S16": 3023,
+      "S17": 3017,
+      "S3": 2945,
+      "S5": 3021,
+      "S7": 2998,
+      "S8": 3015
+    },
+    "validation": {
+      "S2": 2899,
+      "S9": 3000
+    }
+  },
+  "peak_rss_bytes": 756252672,
+  "test_labels_processed": false
+}

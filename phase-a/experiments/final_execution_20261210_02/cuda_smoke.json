@@ -1,0 +1,5 @@
+{
+  "batch": 64,
+  "loss": 3.163792133331299,
+  "finite_forward_backward": true
+}

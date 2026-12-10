@@ -1,0 +1,25 @@
+A_supervised epoch=1/8 val_score=0.2148 uci=0.1950 pamap=0.0168 sleep=0.0954 hr_mae=18.99 t=11.8s
+A_supervised epoch=2/8 val_score=0.2528 uci=0.3232 pamap=0.0101 sleep=0.1292 hr_mae=19.22 t=11.8s
+A_supervised epoch=3/8 val_score=0.2656 uci=0.3755 pamap=0.0233 sleep=0.0972 hr_mae=17.89 t=11.8s
+A_supervised epoch=4/8 val_score=0.3190 uci=0.5552 pamap=0.0151 sleep=0.1503 hr_mae=18.71 t=12.1s
+A_supervised epoch=5/8 val_score=0.3447 uci=0.5945 pamap=0.0155 sleep=0.1007 hr_mae=11.61 t=12.0s
+A_supervised epoch=6/8 val_score=0.3442 uci=0.6147 pamap=0.0362 sleep=0.1079 hr_mae=14.46 t=12.0s
+A_supervised epoch=7/8 val_score=0.3442 uci=0.6251 pamap=0.0350 sleep=0.1078 hr_mae=15.02 t=12.0s
+A_supervised epoch=8/8 val_score=0.3537 uci=0.6417 pamap=0.0295 sleep=0.1070 hr_mae=13.36 t=12.0s
+B_slip epoch=1/8 val_score=0.2222 uci=0.2413 pamap=0.0240 sleep=0.0758 hr_mae=19.29 t=13.4s
+B_slip epoch=2/8 val_score=0.2624 uci=0.3424 pamap=0.0101 sleep=0.1389 hr_mae=18.52 t=13.5s
+B_slip epoch=3/8 val_score=0.2668 uci=0.3915 pamap=0.0218 sleep=0.0641 hr_mae=16.27 t=13.7s
+B_slip epoch=4/8 val_score=0.2808 uci=0.4942 pamap=0.0183 sleep=0.0974 hr_mae=22.18 t=13.3s
+B_slip epoch=5/8 val_score=0.3775 uci=0.6633 pamap=0.0647 sleep=0.1070 hr_mae=11.25 t=13.3s
+B_slip epoch=6/8 val_score=0.3887 uci=0.7473 pamap=0.0831 sleep=0.1070 hr_mae=14.50 t=13.4s
+B_slip epoch=7/8 val_score=0.3884 uci=0.7485 pamap=0.0825 sleep=0.1070 hr_mae=14.61 t=13.7s
+B_slip epoch=8/8 val_score=0.4050 uci=0.7946 pamap=0.0694 sleep=0.1070 hr_mae=12.66 t=14.1s
+C_combined epoch=1/8 val_score=0.2546 uci=0.3435 pamap=0.0163 sleep=0.1113 hr_mae=19.35 t=13.8s
+C_combined epoch=2/8 val_score=0.2782 uci=0.4547 pamap=0.0115 sleep=0.1293 hr_mae=21.83 t=13.8s
+C_combined epoch=3/8 val_score=0.3025 uci=0.4991 pamap=0.0204 sleep=0.0968 hr_mae=16.00 t=14.3s
+C_combined epoch=4/8 val_score=0.2978 uci=0.4960 pamap=0.0141 sleep=0.1531 hr_mae=20.89 t=14.7s
+C_combined epoch=5/8 val_score=0.3809 uci=0.7358 pamap=0.0143 sleep=0.1070 hr_mae=11.70 t=14.3s
+C_combined epoch=6/8 val_score=0.3740 uci=0.7325 pamap=0.0407 sleep=0.1072 hr_mae=14.60 t=14.0s
+C_combined epoch=7/8 val_score=0.3858 uci=0.7746 pamap=0.0473 sleep=0.1070 hr_mae=14.68 t=14.1s
+C_combined epoch=8/8 val_score=0.3942 uci=0.7794 pamap=0.0468 sleep=0.1070 hr_mae=12.94 t=14.3s
+SELECTED_BY_VALIDATION=B_slip score=0.40495

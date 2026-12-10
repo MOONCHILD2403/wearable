@@ -1,0 +1,24 @@
+{
+  "files": 1063,
+  "bytes": 29983842434,
+  "duplicate_groups": 0,
+  "selected": {
+    "train": [
+      "Bidslab55",
+      "Bidslab49",
+      "Bidslab06",
+      "Bidslab18",
+      "Bidslab13",
+      "Bidslab30"
+    ],
+    "validation": [
+      "Bidslab11",
+      "Bidslab14"
+    ],
+    "test": [
+      "Bidslab07",
+      "Bidslab56"
+    ]
+  },
+  "output": "D:\\web projects\\wearable\\phase-a\\experiments\\bidsleep_reduction_20261210"
+}

@@ -1,0 +1,8 @@
+Collecting psutil
+  Downloading psutil-7.2.2-cp37-abi3-win_amd64.whl.metadata (22 kB)
+Downloading psutil-7.2.2-cp37-abi3-win_amd64.whl (137 kB)
+Installing collected packages: psutil
+Successfully installed psutil-7.2.2
+
+[notice] A new release of pip is available: 24.2 -> 26.3
+[notice] To update, run: D:\venvs\wearable-torch-cu128\Scripts\python.exe -m pip install --upgrade pip

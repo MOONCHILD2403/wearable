@@ -1,0 +1,715 @@
+{
+  "schema_version": 1,
+  "audit_started_unix": 1796619336.9713233,
+  "bidsleep": {
+    "root": "D:\\Datasets\\BIDSleep\\physionet.org\\files\\bidsleep-dataset\\1.0.1",
+    "participant_count": 47,
+    "night_count": 253,
+    "night_counts_by_split": {
+      "train": 155,
+      "validation": 45,
+      "test": 53
+    },
+    "source_size_gib_including_listing_html": 27.92,
+    "official_checksum": {
+      "checked": 761,
+      "matched": 761,
+      "mismatched": [],
+      "missing": []
+    },
+    "missing_night_files": [],
+    "expert_label_counts": {
+      "0": 23850,
+      "1": 15414,
+      "2": 80881,
+      "3": 39908,
+      "4": 55861,
+      "5": 2363
+    },
+    "expert_label_counts_by_split": {
+      "train": {
+        "0": 14488,
+        "1": 9017,
+        "2": 50203,
+        "3": 24344,
+        "4": 34012,
+        "5": 1749
+      },
+      "validation": {
+        "0": 3852,
+        "1": 3106,
+        "2": 13886,
+        "3": 7068,
+        "4": 10862,
+        "5": 447
+      },
+      "test": {
+        "0": 5510,
+        "1": 3291,
+        "2": 16792,
+        "3": 8496,
+        "4": 10987,
+        "5": 167
+      }
+    },
+    "csv_scan": {
+      "files": 506,
+      "rows": 406175524,
+      "invalid_cells": 6,
+      "invalid_by_stream": {
+        "motion": 5,
+        "hr": 1
+      },
+      "median_rate_hz": {
+        "motion": 50.13032,
+        "hr": 0.2
+      }
+    },
+    "elapsed_seconds": 253.98,
+    "process_peak_working_set_mb": 174.7
+  },
+  "ppg_dalia": {
+    "archive": "D:\\Datasets\\data.zip",
+    "archive_size_gib": 2.67,
+    "uncompressed_size_gib": 22.48,
+    "outer_crc_bad_member": null,
+    "inner_e4_bad_members": [],
+    "participant_count": 15,
+    "participants": [
+      {
+        "id": "S1",
+        "label_windows": 4603,
+        "expected_windows_from_bvp_length": 4603,
+        "window_alignment_ok": true,
+        "signal_lengths": {
+          "ppg": [
+            589568,
+            1
+          ],
+          "accelerometer": [
+            294784,
+            3
+          ],
+          "eda": [
+            36848,
+            1
+          ],
+          "temperature": [
+            36848,
+            1
+          ],
+          "ecg": [
+            6448400,
+            1
+          ],
+          "heart_rate_labels": [
+            4603
+          ]
+        },
+        "rpeak_count": 11431,
+        "elapsed_seconds": 9.63
+      },
+      {
+        "id": "S2",
+        "label_windows": 4099,
+        "expected_windows_from_bvp_length": 4099,
+        "window_alignment_ok": true,
+        "signal_lengths": {
+          "ppg": [
+            525120,
+            1
+          ],
+          "accelerometer": [
+            262560,
+            3
+          ],
+          "eda": [
+            32820,
+            1
+          ],
+          "temperature": [
+            32820,
+            1
+          ],
+          "ecg": [
+            5743500,
+            1
+          ],
+          "heart_rate_labels": [
+            4099
+          ]
+        },
+        "rpeak_count": 11247,
+        "elapsed_seconds": 8.5
+      },
+      {
+        "id": "S3",
+        "label_windows": 4367,
+        "expected_windows_from_bvp_length": 4367,
+        "window_alignment_ok": true,
+        "signal_lengths": {
+          "ppg": [
+            559424,
+            1
+          ],
+          "accelerometer": [
+            279712,
+            3
+          ],
+          "eda": [
+            34964,
+            1
+          ],
+          "temperature": [
+            34964,
+            1
+          ],
+          "ecg": [
+            6118700,
+            1
+          ],
+          "heart_rate_labels": [
+            4367
+          ]
+        },
+        "rpeak_count": 12928,
+        "elapsed_seconds": 8.76
+      },
+      {
+        "id": "S4",
+        "label_windows": 4572,
+        "expected_windows_from_bvp_length": 4572,
+        "window_alignment_ok": true,
+        "signal_lengths": {
+          "ppg": [
+            585600,
+            1
+          ],
+          "accelerometer": [
+            292800,
+            3
+          ],
+          "eda": [
+            36600,
+            1
+          ],
+          "temperature": [
+            36600,
+            1
+          ],
+          "ecg": [
+            6405000,
+            1
+          ],
+          "heart_rate_labels": [
+            4572
+          ]
+        },
+        "rpeak_count": 13364,
+        "elapsed_seconds": 9.22
+      },
+      {
+        "id": "S5",
+        "label_windows": 4649,
+        "expected_windows_from_bvp_length": 4649,
+        "window_alignment_ok": true,
+        "signal_lengths": {
+          "ppg": [
+            595520,
+            1
+          ],
+          "accelerometer": [
+            297760,
+            3
+          ],
+          "eda": [
+            37220,
+            1
+          ],
+          "temperature": [
+            37220,
+            1
+          ],
+          "ecg": [
+            6513500,
+            1
+          ],
+          "heart_rate_labels": [
+            4649
+          ]
+        },
+        "rpeak_count": 19506,
+        "elapsed_seconds": 9.33
+      },
+      {
+        "id": "S6",
+        "label_windows": 2622,
+        "expected_windows_from_bvp_length": 2622,
+        "window_alignment_ok": true,
+        "signal_lengths": {
+          "ppg": [
+            336000,
+            1
+          ],
+          "accelerometer": [
+            168000,
+            3
+          ],
+          "eda": [
+            21000,
+            1
+          ],
+          "temperature": [
+            21000,
+            1
+          ],
+          "ecg": [
+            3675000,
+            1
+          ],
+          "heart_rate_labels": [
+            2622
+          ]
+        },
+        "rpeak_count": 10439,
+        "elapsed_seconds": 5.39
+      },
+      {
+        "id": "S7",
+        "label_windows": 4668,
+        "expected_windows_from_bvp_length": 4668,
+        "window_alignment_ok": true,
+        "signal_lengths": {
+          "ppg": [
+            597952,
+            1
+          ],
+          "accelerometer": [
+            298976,
+            3
+          ],
+          "eda": [
+            37372,
+            1
+          ],
+          "temperature": [
+            37372,
+            1
+          ],
+          "ecg": [
+            6540100,
+            1
+          ],
+          "heart_rate_labels": [
+            4668
+          ]
+        },
+        "rpeak_count": 13415,
+        "elapsed_seconds": 9.28
+      },
+      {
+        "id": "S8",
+        "label_windows": 4037,
+        "expected_windows_from_bvp_length": 4037,
+        "window_alignment_ok": true,
+        "signal_lengths": {
+          "ppg": [
+            517120,
+            1
+          ],
+          "accelerometer": [
+            258560,
+            3
+          ],
+          "eda": [
+            32320,
+            1
+          ],
+          "temperature": [
+            32320,
+            1
+          ],
+          "ecg": [
+            5656000,
+            1
+          ],
+          "heart_rate_labels": [
+            4037
+          ]
+        },
+        "rpeak_count": 9798,
+        "elapsed_seconds": 8.23
+      },
+      {
+        "id": "S9",
+        "label_windows": 4277,
+        "expected_windows_from_bvp_length": 4277,
+        "window_alignment_ok": true,
+        "signal_lengths": {
+          "ppg": [
+            547840,
+            1
+          ],
+          "accelerometer": [
+            273920,
+            3
+          ],
+          "eda": [
+            34240,
+            1
+          ],
+          "temperature": [
+            34240,
+            1
+          ],
+          "ecg": [
+            5992000,
+            1
+          ],
+          "heart_rate_labels": [
+            4277
+          ]
+        },
+        "rpeak_count": 12434,
+        "elapsed_seconds": 8.64
+      },
+      {
+        "id": "S10",
+        "label_windows": 5321,
+        "expected_windows_from_bvp_length": 5321,
+        "window_alignment_ok": true,
+        "signal_lengths": {
+          "ppg": [
+            681472,
+            1
+          ],
+          "accelerometer": [
+            340736,
+            3
+          ],
+          "eda": [
+            42592,
+            1
+          ],
+          "temperature": [
+            42592,
+            1
+          ],
+          "ecg": [
+            7453600,
+            1
+          ],
+          "heart_rate_labels": [
+            5321
+          ]
+        },
+        "rpeak_count": 15495,
+        "elapsed_seconds": 10.97
+      },
+      {
+        "id": "S11",
+        "label_windows": 4521,
+        "expected_windows_from_bvp_length": 4521,
+        "window_alignment_ok": true,
+        "signal_lengths": {
+          "ppg": [
+            579072,
+            1
+          ],
+          "accelerometer": [
+            289536,
+            3
+          ],
+          "eda": [
+            36192,
+            1
+          ],
+          "temperature": [
+            36192,
+            1
+          ],
+          "ecg": [
+            6333600,
+            1
+          ],
+          "heart_rate_labels": [
+            4521
+          ]
+        },
+        "rpeak_count": 15445,
+        "elapsed_seconds": 9.15
+      },
+      {
+        "id": "S12",
+        "label_windows": 3954,
+        "expected_windows_from_bvp_length": 3954,
+        "window_alignment_ok": true,
+        "signal_lengths": {
+          "ppg": [
+            506496,
+            1
+          ],
+          "accelerometer": [
+            253248,
+            3
+          ],
+          "eda": [
+            31656,
+            1
+          ],
+          "temperature": [
+            31656,
+            1
+          ],
+          "ecg": [
+            5539800,
+            1
+          ],
+          "heart_rate_labels": [
+            3954
+          ]
+        },
+        "rpeak_count": 9402,
+        "elapsed_seconds": 8.01
+      },
+      {
+        "id": "S13",
+        "label_windows": 4565,
+        "expected_windows_from_bvp_length": 4565,
+        "window_alignment_ok": true,
+        "signal_lengths": {
+          "ppg": [
+            584704,
+            1
+          ],
+          "accelerometer": [
+            292352,
+            3
+          ],
+          "eda": [
+            36544,
+            1
+          ],
+          "temperature": [
+            36544,
+            1
+          ],
+          "ecg": [
+            6395200,
+            1
+          ],
+          "heart_rate_labels": [
+            4565
+          ]
+        },
+        "rpeak_count": 13536,
+        "elapsed_seconds": 9.06
+      },
+      {
+        "id": "S14",
+        "label_windows": 4476,
+        "expected_windows_from_bvp_length": 4476,
+        "window_alignment_ok": true,
+        "signal_lengths": {
+          "ppg": [
+            573312,
+            1
+          ],
+          "accelerometer": [
+            286656,
+            3
+          ],
+          "eda": [
+            35832,
+            1
+          ],
+          "temperature": [
+            35832,
+            1
+          ],
+          "ecg": [
+            6270600,
+            1
+          ],
+          "heart_rate_labels": [
+            4476
+          ]
+        },
+        "rpeak_count": 13275,
+        "elapsed_seconds": 9.02
+      },
+      {
+        "id": "S15",
+        "label_windows": 3966,
+        "expected_windows_from_bvp_length": 3966,
+        "window_alignment_ok": true,
+        "signal_lengths": {
+          "ppg": [
+            508096,
+            1
+          ],
+          "accelerometer": [
+            254048,
+            3
+          ],
+          "eda": [
+            31756,
+            1
+          ],
+          "temperature": [
+            31756,
+            1
+          ],
+          "ecg": [
+            5557300,
+            1
+          ],
+          "heart_rate_labels": [
+            3966
+          ]
+        },
+        "rpeak_count": 10514,
+        "elapsed_seconds": 8.05
+      }
+    ],
+    "split_windows": {
+      "train": 44524,
+      "validation": 8376,
+      "test": 11797
+    },
+    "missing_or_nonfinite_values": {
+      "S1": {
+        "ppg": 0,
+        "accelerometer": 0,
+        "eda": 0,
+        "temperature": 0,
+        "ecg": 0,
+        "heart_rate_labels": 0
+      },
+      "S2": {
+        "ppg": 0,
+        "accelerometer": 0,
+        "eda": 0,
+        "temperature": 0,
+        "ecg": 0,
+        "heart_rate_labels": 0
+      },
+      "S3": {
+        "ppg": 0,
+        "accelerometer": 0,
+        "eda": 0,
+        "temperature": 0,
+        "ecg": 0,
+        "heart_rate_labels": 0
+      },
+      "S4": {
+        "ppg": 0,
+        "accelerometer": 0,
+        "eda": 0,
+        "temperature": 0,
+        "ecg": 0,
+        "heart_rate_labels": 0
+      },
+      "S5": {
+        "ppg": 0,
+        "accelerometer": 0,
+        "eda": 0,
+        "temperature": 0,
+        "ecg": 0,
+        "heart_rate_labels": 0
+      },
+      "S6": {
+        "ppg": 0,
+        "accelerometer": 0,
+        "eda": 0,
+        "temperature": 0,
+        "ecg": 0,
+        "heart_rate_labels": 0
+      },
+      "S7": {
+        "ppg": 0,
+        "accelerometer": 0,
+        "eda": 0,
+        "temperature": 0,
+        "ecg": 0,
+        "heart_rate_labels": 0
+      },
+      "S8": {
+        "ppg": 0,
+        "accelerometer": 0,
+        "eda": 0,
+        "temperature": 0,
+        "ecg": 0,
+        "heart_rate_labels": 0
+      },
+      "S9": {
+        "ppg": 0,
+        "accelerometer": 0,
+        "eda": 0,
+        "temperature": 0,
+        "ecg": 0,
+        "heart_rate_labels": 0
+      },
+      "S10": {
+        "ppg": 0,
+        "accelerometer": 0,
+        "eda": 0,
+        "temperature": 0,
+        "ecg": 0,
+        "heart_rate_labels": 0
+      },
+      "S11": {
+        "ppg": 0,
+        "accelerometer": 0,
+        "eda": 0,
+        "temperature": 0,
+        "ecg": 0,
+        "heart_rate_labels": 0
+      },
+      "S12": {
+        "ppg": 0,
+        "accelerometer": 0,
+        "eda": 0,
+        "temperature": 0,
+        "ecg": 0,
+        "heart_rate_labels": 0
+      },
+      "S13": {
+        "ppg": 0,
+        "accelerometer": 0,
+        "eda": 0,
+        "temperature": 0,
+        "ecg": 0,
+        "heart_rate_labels": 0
+      },
+      "S14": {
+        "ppg": 0,
+        "accelerometer": 0,
+        "eda": 0,
+        "temperature": 0,
+        "ecg": 0,
+        "heart_rate_labels": 0
+      },
+      "S15": {
+        "ppg": 0,
+        "accelerometer": 0,
+        "eda": 0,
+        "temperature": 0,
+        "ecg": 0,
+        "heart_rate_labels": 0
+      }
+    },
+    "participant_errors": [],
+    "file_count": 76,
+    "file_types": {
+      ".pdf": 1,
+      ".pkl": 15,
+      ".csv": 30,
+      ".zip": 15,
+      ".h5": 15
+    },
+    "inner_e4_archive_count": 15,
+    "elapsed_seconds": 184.72,
+    "process_peak_working_set_mb": 1600.8
+  }
+}

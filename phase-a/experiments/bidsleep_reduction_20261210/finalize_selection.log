@@ -1,0 +1,64 @@
+{
+  "replacement": [
+    "Bidslab49",
+    "Bidslab50"
+  ],
+  "old_missing_accel_fraction": 0.311101730688054,
+  "new_missing_accel_fraction": 0.002302820955670697,
+  "label_counts_by_split": {
+    "train": {
+      "WAKE": 3271,
+      "N1": 1816,
+      "N2": 9948,
+      "N3": 4783,
+      "REM": 7109
+    },
+    "validation": {
+      "WAKE": 1110,
+      "N1": 977,
+      "N2": 4047,
+      "N3": 2117,
+      "REM": 2815
+    },
+    "test": {
+      "WAKE": 1225,
+      "N1": 882,
+      "N2": 3702,
+      "N3": 1902,
+      "REM": 2477
+    }
+  },
+  "plan": {
+    "source_root": "D:\\Datasets\\BIDSleep\\physionet.org\\files\\bidsleep-dataset\\1.0.1",
+    "subset_root": "D:\\Datasets\\BIDSleep_subset_10",
+    "retained_participants_by_existing_split": {
+      "train": [
+        "Bidslab55",
+        "Bidslab50",
+        "Bidslab06",
+        "Bidslab18",
+        "Bidslab13",
+        "Bidslab30"
+      ],
+      "validation": [
+        "Bidslab11",
+        "Bidslab14"
+      ],
+      "test": [
+        "Bidslab07",
+        "Bidslab56"
+      ]
+    },
+    "retained_file_entries_including_root_metadata": 238,
+    "retained_logical_bytes": 6413326054,
+    "proposed_delete_file_entries": 825,
+    "proposed_delete_logical_bytes": 23570516380,
+    "expected_physical_bytes_recovered_if_approved": 23570516380,
+    "source_and_destination_same_ntfs_volume": true,
+    "all_source_checksum_entries_verified_now": 761,
+    "hardlinks_created": true,
+    "deletion_performed": false,
+    "approval_required_before_any_source_deletion": true,
+    "delete_scope": "Only exact paths in proposed_deletion_manifest.csv; root-level metadata is excluded."
+  }
+}

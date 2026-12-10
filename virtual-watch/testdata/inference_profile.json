@@ -1,0 +1,36 @@
+{
+  "timing_source": "Zephyr k_cycle_get_32 backed by the nRF RTC system timer in Renode",
+  "timing_classification": "Renode simulated timer measurement; 32.768 kHz tick resolution, not physical nRF52840 timing",
+  "timer_frequency_hz": 32768,
+  "scope": "TFLM Invoke only; input copy and UART excluded",
+  "cpu_cycle_count": null,
+  "cpu_cycle_count_status": "Cortex-M DWT CYCCNT is not implemented by the current Renode nRF52840 platform.",
+  "system_timer_ticks": {
+    "minimum": 544,
+    "median": 547.0,
+    "maximum": 548,
+    "per_vector": [
+      548,
+      547,
+      547,
+      547,
+      547,
+      544
+    ]
+  },
+  "renode_simulated_latency_us": {
+    "minimum": 16601,
+    "median": 16693.0,
+    "maximum": 16723
+  },
+  "energy": {
+    "value": null,
+    "status": "not estimated; no calibrated target power model"
+  },
+  "stack": {
+    "source": "Zephyr main-thread stack sentinel high-water estimate sampled after each Invoke",
+    "sampled_peak_used_bytes": 4320,
+    "configured_bytes": 8192,
+    "minimum_unused_bytes": 3872
+  }
+}

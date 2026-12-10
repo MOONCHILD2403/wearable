@@ -1,0 +1,3136 @@
+{
+  "source_root": "D:\\Datasets\\BIDSleep\\physionet.org\\files\\bidsleep-dataset\\1.0.1",
+  "official_audit_reference": "761/761 checksums matched on 2026-12-07",
+  "file_count": 1063,
+  "logical_bytes": 29983842434,
+  "participant_file_bytes": 29983745838,
+  "root_metadata_file_bytes": 96596,
+  "duplicate_groups": [],
+  "duplicate_group_count": 0,
+  "split_manifest_participant_counts": {
+    "train": 30,
+    "validation": 8,
+    "test": 9
+  },
+  "participant_storage_and_label_coverage": {
+    "Bidslab00": {
+      "split": "train",
+      "files": 29,
+      "logical_bytes": 796586532,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 103878937
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 214117399
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 109866364
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 98608315
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 96453134
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 99060858
+        },
+        "7": {
+          "files": 4,
+          "logical_bytes": 74600517
+        }
+      },
+      "label_counts": {
+        "WAKE": 322,
+        "N1": 284,
+        "N2": 2464,
+        "N3": 1608,
+        "REM": 1493,
+        "UNKNOWN": 1
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab01": {
+      "split": "train",
+      "files": 21,
+      "logical_bytes": 621312709,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 118338414
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 120433471
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 82597074
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 175791385
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 124151571
+        }
+      },
+      "label_counts": {
+        "WAKE": 341,
+        "N1": 215,
+        "N2": 2124,
+        "N3": 975,
+        "REM": 659,
+        "UNKNOWN": 24
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab02": {
+      "split": "train",
+      "files": 25,
+      "logical_bytes": 898521092,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 118887536
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 115776313
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 113058187
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 211866535
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 101714827
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 237216793
+        }
+      },
+      "label_counts": {
+        "WAKE": 1181,
+        "N1": 402,
+        "N2": 1650,
+        "N3": 1003,
+        "REM": 1044,
+        "UNKNOWN": 0
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab06": {
+      "split": "train",
+      "files": 17,
+      "logical_bytes": 372189014,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 93670030
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 94027141
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 81467640
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 103023516
+        }
+      },
+      "label_counts": {
+        "WAKE": 335,
+        "N1": 284,
+        "N2": 1339,
+        "N3": 485,
+        "REM": 874,
+        "UNKNOWN": 0
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab07": {
+      "split": "test",
+      "files": 29,
+      "logical_bytes": 1118093686,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 212772577
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 305925664
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 206494552
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 109855309
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 92171599
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 84463667
+        },
+        "7": {
+          "files": 4,
+          "logical_bytes": 106409310
+        }
+      },
+      "label_counts": {
+        "WAKE": 642,
+        "N1": 568,
+        "N2": 2335,
+        "N3": 1134,
+        "REM": 1472,
+        "UNKNOWN": 4
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab08": {
+      "split": "train",
+      "files": 29,
+      "logical_bytes": 984828052,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 243789632
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 130126574
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 214804310
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 101027324
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 187324843
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 92986545
+        },
+        "7": {
+          "files": 4,
+          "logical_bytes": 14767816
+        }
+      },
+      "label_counts": {
+        "WAKE": 435,
+        "N1": 356,
+        "N2": 1756,
+        "N3": 1121,
+        "REM": 1950,
+        "UNKNOWN": 10
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab09": {
+      "split": "train",
+      "files": 21,
+      "logical_bytes": 470133284,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 129923493
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 76667350
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 78790587
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 92481562
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 92269498
+        }
+      },
+      "label_counts": {
+        "WAKE": 431,
+        "N1": 204,
+        "N2": 1347,
+        "N3": 581,
+        "REM": 1135,
+        "UNKNOWN": 71
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab10": {
+      "split": "validation",
+      "files": 25,
+      "logical_bytes": 748532830,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 114385019
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 99352723
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 109434995
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 215642370
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 107193803
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 102523019
+        }
+      },
+      "label_counts": {
+        "WAKE": 576,
+        "N1": 404,
+        "N2": 2034,
+        "N3": 801,
+        "REM": 1725,
+        "UNKNOWN": 0
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab11": {
+      "split": "validation",
+      "files": 21,
+      "logical_bytes": 550882212,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 80263205
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 64848720
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 126972742
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 121929191
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 156867560
+        }
+      },
+      "label_counts": {
+        "WAKE": 447,
+        "N1": 498,
+        "N2": 1889,
+        "N3": 826,
+        "REM": 1201,
+        "UNKNOWN": 65
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab13": {
+      "split": "train",
+      "files": 29,
+      "logical_bytes": 701372058,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 118362467
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 105870238
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 96481112
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 100632954
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 112895213
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 83787655
+        },
+        "7": {
+          "files": 4,
+          "logical_bytes": 83341411
+        }
+      },
+      "label_counts": {
+        "WAKE": 820,
+        "N1": 361,
+        "N2": 2526,
+        "N3": 1283,
+        "REM": 1402,
+        "UNKNOWN": 0
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab14": {
+      "split": "validation",
+      "files": 29,
+      "logical_bytes": 823699044,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 119420155
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 106411005
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 177744915
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 73815785
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 87903721
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 97003298
+        },
+        "7": {
+          "files": 4,
+          "logical_bytes": 161399157
+        }
+      },
+      "label_counts": {
+        "WAKE": 663,
+        "N1": 479,
+        "N2": 2158,
+        "N3": 1291,
+        "REM": 1614,
+        "UNKNOWN": 0
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab15": {
+      "split": "train",
+      "files": 13,
+      "logical_bytes": 353299113,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 87681329
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 187719228
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 77897976
+        }
+      },
+      "label_counts": {
+        "WAKE": 484,
+        "N1": 152,
+        "N2": 902,
+        "N3": 26,
+        "REM": 732,
+        "UNKNOWN": 131
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab16": {
+      "split": "test",
+      "files": 29,
+      "logical_bytes": 710377115,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 181936130
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 21676694
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 111565978
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 78906086
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 109115029
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 89860596
+        },
+        "7": {
+          "files": 4,
+          "logical_bytes": 117315594
+        }
+      },
+      "label_counts": {
+        "WAKE": 1106,
+        "N1": 550,
+        "N2": 2387,
+        "N3": 600,
+        "REM": 1593,
+        "UNKNOWN": 32
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab17": {
+      "split": "train",
+      "files": 25,
+      "logical_bytes": 578451504,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 106436455
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 87268586
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 50972586
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 108199210
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 105521929
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 120051837
+        }
+      },
+      "label_counts": {
+        "WAKE": 342,
+        "N1": 174,
+        "N2": 2153,
+        "N3": 1002,
+        "REM": 1244,
+        "UNKNOWN": 17
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab18": {
+      "split": "train",
+      "files": 25,
+      "logical_bytes": 516772930,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 77567911
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 76121291
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 92513999
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 79148206
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 111122388
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 80298234
+        }
+      },
+      "label_counts": {
+        "WAKE": 541,
+        "N1": 263,
+        "N2": 1616,
+        "N3": 862,
+        "REM": 1382,
+        "UNKNOWN": 129
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab19": {
+      "split": "validation",
+      "files": 25,
+      "logical_bytes": 672039846,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 115106668
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 107598146
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 113656894
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 99284173
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 117610538
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 118782526
+        }
+      },
+      "label_counts": {
+        "WAKE": 549,
+        "N1": 522,
+        "N2": 1824,
+        "N3": 556,
+        "REM": 1397,
+        "UNKNOWN": 41
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab20": {
+      "split": "train",
+      "files": 21,
+      "logical_bytes": 714074917,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 216763250
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 109704392
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 126066403
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 158136606
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 103403472
+        }
+      },
+      "label_counts": {
+        "WAKE": 808,
+        "N1": 297,
+        "N2": 1993,
+        "N3": 546,
+        "REM": 986,
+        "UNKNOWN": 252
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab22": {
+      "split": "train",
+      "files": 25,
+      "logical_bytes": 856970104,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 216066187
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 148449122
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 71132203
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 229450266
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 140816680
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 51054745
+        }
+      },
+      "label_counts": {
+        "WAKE": 649,
+        "N1": 164,
+        "N2": 1191,
+        "N3": 1045,
+        "REM": 1066,
+        "UNKNOWN": 1
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab30": {
+      "split": "train",
+      "files": 29,
+      "logical_bytes": 941795834,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 193659371
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 95313977
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 99455292
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 182399293
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 80903771
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 192382382
+        },
+        "7": {
+          "files": 4,
+          "logical_bytes": 97680740
+        }
+      },
+      "label_counts": {
+        "WAKE": 589,
+        "N1": 505,
+        "N2": 2167,
+        "N3": 968,
+        "REM": 1782,
+        "UNKNOWN": 49
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab31": {
+      "split": "test",
+      "files": 25,
+      "logical_bytes": 820228374,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 159413824
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 72405670
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 246419417
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 209653228
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 53481752
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 78853582
+        }
+      },
+      "label_counts": {
+        "WAKE": 345,
+        "N1": 491,
+        "N2": 1723,
+        "N3": 1185,
+        "REM": 1107,
+        "UNKNOWN": 0
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab32": {
+      "split": "train",
+      "files": 29,
+      "logical_bytes": 892755679,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 110072201
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 121019325
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 113384172
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 109534435
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 215205623
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 115889504
+        },
+        "7": {
+          "files": 4,
+          "logical_bytes": 107649411
+        }
+      },
+      "label_counts": {
+        "WAKE": 750,
+        "N1": 366,
+        "N2": 3248,
+        "N3": 1285,
+        "REM": 1474,
+        "UNKNOWN": 27
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab34": {
+      "split": "train",
+      "files": 21,
+      "logical_bytes": 584928363,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 87346893
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 119982729
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 123141051
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 106596458
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 147860438
+        }
+      },
+      "label_counts": {
+        "WAKE": 1211,
+        "N1": 315,
+        "N2": 1837,
+        "N3": 331,
+        "REM": 1863,
+        "UNKNOWN": 5
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab35": {
+      "split": "validation",
+      "files": 25,
+      "logical_bytes": 532969998,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 93954665
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 68250229
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 67535245
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 160191156
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 69952937
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 73084865
+        }
+      },
+      "label_counts": {
+        "WAKE": 308,
+        "N1": 203,
+        "N2": 1522,
+        "N3": 646,
+        "REM": 1453,
+        "UNKNOWN": 44
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab36": {
+      "split": "train",
+      "files": 25,
+      "logical_bytes": 591870205,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 87123577
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 110640748
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 134357730
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 97784673
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 91079428
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 70883148
+        }
+      },
+      "label_counts": {
+        "WAKE": 480,
+        "N1": 214,
+        "N2": 2369,
+        "N3": 795,
+        "REM": 1421,
+        "UNKNOWN": 3
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab38": {
+      "split": "test",
+      "files": 13,
+      "logical_bytes": 428548130,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 212432772
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 75372731
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 140742047
+        }
+      },
+      "label_counts": {
+        "WAKE": 75,
+        "N1": 136,
+        "N2": 804,
+        "N3": 449,
+        "REM": 528,
+        "UNKNOWN": 0
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab39": {
+      "split": "train",
+      "files": 17,
+      "logical_bytes": 579363896,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 213290117
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 121985449
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 170570711
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 73516932
+        }
+      },
+      "label_counts": {
+        "WAKE": 494,
+        "N1": 219,
+        "N2": 962,
+        "N3": 595,
+        "REM": 1156,
+        "UNKNOWN": 20
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab40": {
+      "split": "test",
+      "files": 29,
+      "logical_bytes": 998336812,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 243979682
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 120752469
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 186261008
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 113280525
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 156720318
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 76482516
+        },
+        "7": {
+          "files": 4,
+          "logical_bytes": 100859286
+        }
+      },
+      "label_counts": {
+        "WAKE": 1177,
+        "N1": 275,
+        "N2": 2153,
+        "N3": 1083,
+        "REM": 1623,
+        "UNKNOWN": 0
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab41": {
+      "split": "test",
+      "files": 29,
+      "logical_bytes": 1004132493,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 93804612
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 176950715
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 145689550
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 95106495
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 224601082
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 118303167
+        },
+        "7": {
+          "files": 4,
+          "logical_bytes": 149675864
+        }
+      },
+      "label_counts": {
+        "WAKE": 610,
+        "N1": 421,
+        "N2": 2279,
+        "N3": 1613,
+        "REM": 1834,
+        "UNKNOWN": 93
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab42": {
+      "split": "train",
+      "files": 21,
+      "logical_bytes": 305909728,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 27334641
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 105396701
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 984143
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 85040444
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 87153005
+        }
+      },
+      "label_counts": {
+        "WAKE": 155,
+        "N1": 234,
+        "N2": 1261,
+        "N3": 1088,
+        "REM": 1339,
+        "UNKNOWN": 0
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab43": {
+      "split": "train",
+      "files": 21,
+      "logical_bytes": 515401252,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 100064738
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 114124955
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 110231842
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 96934720
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 94044203
+        }
+      },
+      "label_counts": {
+        "WAKE": 436,
+        "N1": 317,
+        "N2": 1603,
+        "N3": 1344,
+        "REM": 1446,
+        "UNKNOWN": 192
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab44": {
+      "split": "validation",
+      "files": 25,
+      "logical_bytes": 722906423,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 218977578
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 98861566
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 92774470
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 121295372
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 83899422
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 107097114
+        }
+      },
+      "label_counts": {
+        "WAKE": 717,
+        "N1": 579,
+        "N2": 2125,
+        "N3": 1150,
+        "REM": 1263,
+        "UNKNOWN": 97
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab45": {
+      "split": "train",
+      "files": 25,
+      "logical_bytes": 622439357,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 113563051
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 102157070
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 113528768
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 105977169
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 94181891
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 93030507
+        }
+      },
+      "label_counts": {
+        "WAKE": 199,
+        "N1": 601,
+        "N2": 2135,
+        "N3": 919,
+        "REM": 1226,
+        "UNKNOWN": 2
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab47": {
+      "split": "train",
+      "files": 21,
+      "logical_bytes": 750906121,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 205494791
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 102893009
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 214705274
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 111157478
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 116654775
+        }
+      },
+      "label_counts": {
+        "WAKE": 574,
+        "N1": 750,
+        "N2": 2045,
+        "N3": 875,
+        "REM": 615,
+        "UNKNOWN": 0
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab49": {
+      "split": "train",
+      "files": 13,
+      "logical_bytes": 355809927,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 74580275
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 195568910
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 85660162
+        }
+      },
+      "label_counts": {
+        "WAKE": 258,
+        "N1": 152,
+        "N2": 806,
+        "N3": 599,
+        "REM": 554,
+        "UNKNOWN": 0
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab50": {
+      "split": "train",
+      "files": 17,
+      "logical_bytes": 449614459,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 161518582
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 96207108
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 110813909
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 81074173
+        }
+      },
+      "label_counts": {
+        "WAKE": 672,
+        "N1": 210,
+        "N2": 1039,
+        "N3": 672,
+        "REM": 765,
+        "UNKNOWN": 116
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab51": {
+      "split": "validation",
+      "files": 17,
+      "logical_bytes": 563655085,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 183014259
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 78568337
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 190601417
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 111470385
+        }
+      },
+      "label_counts": {
+        "WAKE": 352,
+        "N1": 304,
+        "N2": 1130,
+        "N3": 915,
+        "REM": 682,
+        "UNKNOWN": 0
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab52": {
+      "split": "test",
+      "files": 25,
+      "logical_bytes": 996481120,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 230669453
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 109121790
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 213207598
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 111520066
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 217410796
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 114550516
+        }
+      },
+      "label_counts": {
+        "WAKE": 725,
+        "N1": 337,
+        "N2": 2239,
+        "N3": 865,
+        "REM": 888,
+        "UNKNOWN": 26
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab53": {
+      "split": "train",
+      "files": 17,
+      "logical_bytes": 459118901,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 96251687
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 117605727
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 124934081
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 120326719
+        }
+      },
+      "label_counts": {
+        "WAKE": 266,
+        "N1": 418,
+        "N2": 1218,
+        "N3": 428,
+        "REM": 794,
+        "UNKNOWN": 350
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab55": {
+      "split": "train",
+      "files": 17,
+      "logical_bytes": 428460741,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 85881925
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 129722116
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 114047828
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 98808185
+        }
+      },
+      "label_counts": {
+        "WAKE": 314,
+        "N1": 193,
+        "N2": 1261,
+        "N3": 513,
+        "REM": 904,
+        "UNKNOWN": 95
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab56": {
+      "split": "test",
+      "files": 21,
+      "logical_bytes": 510349480,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 124233420
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 105142307
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 101221820
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 88208583
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 91542556
+        }
+      },
+      "label_counts": {
+        "WAKE": 583,
+        "N1": 314,
+        "N2": 1367,
+        "N3": 768,
+        "REM": 1005,
+        "UNKNOWN": 12
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab60": {
+      "split": "train",
+      "files": 29,
+      "logical_bytes": 765770019,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 37223547
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 124697915
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 106382958
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 127285140
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 103206738
+        },
+        "6": {
+          "files": 4,
+          "logical_bytes": 118460867
+        },
+        "7": {
+          "files": 4,
+          "logical_bytes": 148511846
+        }
+      },
+      "label_counts": {
+        "WAKE": 403,
+        "N1": 642,
+        "N2": 2292,
+        "N3": 1193,
+        "REM": 1674,
+        "UNKNOWN": 0
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab62": {
+      "split": "validation",
+      "files": 21,
+      "logical_bytes": 463468469,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 86321301
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 101262450
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 103651966
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 85538020
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 86693938
+        }
+      },
+      "label_counts": {
+        "WAKE": 240,
+        "N1": 117,
+        "N2": 1204,
+        "N3": 883,
+        "REM": 1527,
+        "UNKNOWN": 200
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab63": {
+      "split": "train",
+      "files": 13,
+      "logical_bytes": 264907265,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 95483023
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 83995949
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 85427713
+        }
+      },
+      "label_counts": {
+        "WAKE": 166,
+        "N1": 128,
+        "N2": 556,
+        "N3": 540,
+        "REM": 449,
+        "UNKNOWN": 177
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab64": {
+      "split": "test",
+      "files": 21,
+      "logical_bytes": 502005093,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 115830480
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 104667559
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 98673094
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 84796106
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 98037060
+        }
+      },
+      "label_counts": {
+        "WAKE": 247,
+        "N1": 199,
+        "N2": 1505,
+        "N3": 799,
+        "REM": 937,
+        "UNKNOWN": 0
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab65": {
+      "split": "train",
+      "files": 17,
+      "logical_bytes": 348445892,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 126941270
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 67572104
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 68788230
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 85143601
+        }
+      },
+      "label_counts": {
+        "WAKE": 298,
+        "N1": 200,
+        "N2": 1201,
+        "N3": 403,
+        "REM": 515,
+        "UNKNOWN": 49
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab66": {
+      "split": "train",
+      "files": 21,
+      "logical_bytes": 480871212,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 103286067
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 94702130
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 85477682
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 83692512
+        },
+        "5": {
+          "files": 4,
+          "logical_bytes": 113712027
+        }
+      },
+      "label_counts": {
+        "WAKE": 265,
+        "N1": 225,
+        "N2": 1801,
+        "N3": 726,
+        "REM": 1316,
+        "UNKNOWN": 28
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    },
+    "Bidslab68": {
+      "split": "train",
+      "files": 17,
+      "logical_bytes": 614159468,
+      "nights": {
+        "1": {
+          "files": 4,
+          "logical_bytes": 221756821
+        },
+        "2": {
+          "files": 4,
+          "logical_bytes": 108257644
+        },
+        "3": {
+          "files": 4,
+          "logical_bytes": 190210104
+        },
+        "4": {
+          "files": 4,
+          "logical_bytes": 93934212
+        }
+      },
+      "label_counts": {
+        "WAKE": 269,
+        "N1": 172,
+        "N2": 1341,
+        "N3": 533,
+        "REM": 752,
+        "UNKNOWN": 0
+      },
+      "quality": {
+        "csv_rows": 0,
+        "invalid_cells": 0,
+        "invalid_timestamps": 0,
+        "nonincreasing_timestamps": 0,
+        "csv_files": 0
+      }
+    }
+  },
+  "storage_by_modality": {
+    "metadata": {
+      "files": 300,
+      "logical_bytes": 192056
+    },
+    "heart_rate": {
+      "files": 253,
+      "logical_bytes": 38093639
+    },
+    "sleep_labels": {
+      "files": 253,
+      "logical_bytes": 132541
+    },
+    "accelerometer": {
+      "files": 253,
+      "logical_bytes": 29945327602
+    }
+  },
+  "storage_by_file_type": {
+    ".txt": {
+      "files": 2,
+      "logical_bytes": 86334
+    },
+    ".md": {
+      "files": 1,
+      "logical_bytes": 4269
+    },
+    ".html": {
+      "files": 301,
+      "logical_bytes": 198049
+    },
+    ".csv": {
+      "files": 506,
+      "logical_bytes": 29983421241
+    },
+    ".mat": {
+      "files": 253,
+      "logical_bytes": 132541
+    }
+  },
+  "storage_by_night": {
+    "Bidslab00/1": {
+      "files": 4,
+      "logical_bytes": 103878937
+    },
+    "Bidslab00/2": {
+      "files": 4,
+      "logical_bytes": 214117399
+    },
+    "Bidslab00/3": {
+      "files": 4,
+      "logical_bytes": 109866364
+    },
+    "Bidslab00/4": {
+      "files": 4,
+      "logical_bytes": 98608315
+    },
+    "Bidslab00/5": {
+      "files": 4,
+      "logical_bytes": 96453134
+    },
+    "Bidslab00/6": {
+      "files": 4,
+      "logical_bytes": 99060858
+    },
+    "Bidslab00/7": {
+      "files": 4,
+      "logical_bytes": 74600517
+    },
+    "Bidslab01/1": {
+      "files": 4,
+      "logical_bytes": 118338414
+    },
+    "Bidslab01/2": {
+      "files": 4,
+      "logical_bytes": 120433471
+    },
+    "Bidslab01/3": {
+      "files": 4,
+      "logical_bytes": 82597074
+    },
+    "Bidslab01/4": {
+      "files": 4,
+      "logical_bytes": 175791385
+    },
+    "Bidslab01/5": {
+      "files": 4,
+      "logical_bytes": 124151571
+    },
+    "Bidslab02/1": {
+      "files": 4,
+      "logical_bytes": 118887536
+    },
+    "Bidslab02/2": {
+      "files": 4,
+      "logical_bytes": 115776313
+    },
+    "Bidslab02/3": {
+      "files": 4,
+      "logical_bytes": 113058187
+    },
+    "Bidslab02/4": {
+      "files": 4,
+      "logical_bytes": 211866535
+    },
+    "Bidslab02/5": {
+      "files": 4,
+      "logical_bytes": 101714827
+    },
+    "Bidslab02/6": {
+      "files": 4,
+      "logical_bytes": 237216793
+    },
+    "Bidslab06/1": {
+      "files": 4,
+      "logical_bytes": 93670030
+    },
+    "Bidslab06/2": {
+      "files": 4,
+      "logical_bytes": 94027141
+    },
+    "Bidslab06/3": {
+      "files": 4,
+      "logical_bytes": 81467640
+    },
+    "Bidslab06/4": {
+      "files": 4,
+      "logical_bytes": 103023516
+    },
+    "Bidslab07/1": {
+      "files": 4,
+      "logical_bytes": 212772577
+    },
+    "Bidslab07/2": {
+      "files": 4,
+      "logical_bytes": 305925664
+    },
+    "Bidslab07/3": {
+      "files": 4,
+      "logical_bytes": 206494552
+    },
+    "Bidslab07/4": {
+      "files": 4,
+      "logical_bytes": 109855309
+    },
+    "Bidslab07/5": {
+      "files": 4,
+      "logical_bytes": 92171599
+    },
+    "Bidslab07/6": {
+      "files": 4,
+      "logical_bytes": 84463667
+    },
+    "Bidslab07/7": {
+      "files": 4,
+      "logical_bytes": 106409310
+    },
+    "Bidslab08/1": {
+      "files": 4,
+      "logical_bytes": 243789632
+    },
+    "Bidslab08/2": {
+      "files": 4,
+      "logical_bytes": 130126574
+    },
+    "Bidslab08/3": {
+      "files": 4,
+      "logical_bytes": 214804310
+    },
+    "Bidslab08/4": {
+      "files": 4,
+      "logical_bytes": 101027324
+    },
+    "Bidslab08/5": {
+      "files": 4,
+      "logical_bytes": 187324843
+    },
+    "Bidslab08/6": {
+      "files": 4,
+      "logical_bytes": 92986545
+    },
+    "Bidslab08/7": {
+      "files": 4,
+      "logical_bytes": 14767816
+    },
+    "Bidslab09/1": {
+      "files": 4,
+      "logical_bytes": 129923493
+    },
+    "Bidslab09/2": {
+      "files": 4,
+      "logical_bytes": 76667350
+    },
+    "Bidslab09/3": {
+      "files": 4,
+      "logical_bytes": 78790587
+    },
+    "Bidslab09/4": {
+      "files": 4,
+      "logical_bytes": 92481562
+    },
+    "Bidslab09/5": {
+      "files": 4,
+      "logical_bytes": 92269498
+    },
+    "Bidslab10/1": {
+      "files": 4,
+      "logical_bytes": 114385019
+    },
+    "Bidslab10/2": {
+      "files": 4,
+      "logical_bytes": 99352723
+    },
+    "Bidslab10/3": {
+      "files": 4,
+      "logical_bytes": 109434995
+    },
+    "Bidslab10/4": {
+      "files": 4,
+      "logical_bytes": 215642370
+    },
+    "Bidslab10/5": {
+      "files": 4,
+      "logical_bytes": 107193803
+    },
+    "Bidslab10/6": {
+      "files": 4,
+      "logical_bytes": 102523019
+    },
+    "Bidslab11/1": {
+      "files": 4,
+      "logical_bytes": 80263205
+    },
+    "Bidslab11/2": {
+      "files": 4,
+      "logical_bytes": 64848720
+    },
+    "Bidslab11/3": {
+      "files": 4,
+      "logical_bytes": 126972742
+    },
+    "Bidslab11/4": {
+      "files": 4,
+      "logical_bytes": 121929191
+    },
+    "Bidslab11/5": {
+      "files": 4,
+      "logical_bytes": 156867560
+    },
+    "Bidslab13/1": {
+      "files": 4,
+      "logical_bytes": 118362467
+    },
+    "Bidslab13/2": {
+      "files": 4,
+      "logical_bytes": 105870238
+    },
+    "Bidslab13/3": {
+      "files": 4,
+      "logical_bytes": 96481112
+    },
+    "Bidslab13/4": {
+      "files": 4,
+      "logical_bytes": 100632954
+    },
+    "Bidslab13/5": {
+      "files": 4,
+      "logical_bytes": 112895213
+    },
+    "Bidslab13/6": {
+      "files": 4,
+      "logical_bytes": 83787655
+    },
+    "Bidslab13/7": {
+      "files": 4,
+      "logical_bytes": 83341411
+    },
+    "Bidslab14/1": {
+      "files": 4,
+      "logical_bytes": 119420155
+    },
+    "Bidslab14/2": {
+      "files": 4,
+      "logical_bytes": 106411005
+    },
+    "Bidslab14/3": {
+      "files": 4,
+      "logical_bytes": 177744915
+    },
+    "Bidslab14/4": {
+      "files": 4,
+      "logical_bytes": 73815785
+    },
+    "Bidslab14/5": {
+      "files": 4,
+      "logical_bytes": 87903721
+    },
+    "Bidslab14/6": {
+      "files": 4,
+      "logical_bytes": 97003298
+    },
+    "Bidslab14/7": {
+      "files": 4,
+      "logical_bytes": 161399157
+    },
+    "Bidslab15/1": {
+      "files": 4,
+      "logical_bytes": 87681329
+    },
+    "Bidslab15/2": {
+      "files": 4,
+      "logical_bytes": 187719228
+    },
+    "Bidslab15/3": {
+      "files": 4,
+      "logical_bytes": 77897976
+    },
+    "Bidslab16/1": {
+      "files": 4,
+      "logical_bytes": 181936130
+    },
+    "Bidslab16/2": {
+      "files": 4,
+      "logical_bytes": 21676694
+    },
+    "Bidslab16/3": {
+      "files": 4,
+      "logical_bytes": 111565978
+    },
+    "Bidslab16/4": {
+      "files": 4,
+      "logical_bytes": 78906086
+    },
+    "Bidslab16/5": {
+      "files": 4,
+      "logical_bytes": 109115029
+    },
+    "Bidslab16/6": {
+      "files": 4,
+      "logical_bytes": 89860596
+    },
+    "Bidslab16/7": {
+      "files": 4,
+      "logical_bytes": 117315594
+    },
+    "Bidslab17/1": {
+      "files": 4,
+      "logical_bytes": 106436455
+    },
+    "Bidslab17/2": {
+      "files": 4,
+      "logical_bytes": 87268586
+    },
+    "Bidslab17/3": {
+      "files": 4,
+      "logical_bytes": 50972586
+    },
+    "Bidslab17/4": {
+      "files": 4,
+      "logical_bytes": 108199210
+    },
+    "Bidslab17/5": {
+      "files": 4,
+      "logical_bytes": 105521929
+    },
+    "Bidslab17/6": {
+      "files": 4,
+      "logical_bytes": 120051837
+    },
+    "Bidslab18/1": {
+      "files": 4,
+      "logical_bytes": 77567911
+    },
+    "Bidslab18/2": {
+      "files": 4,
+      "logical_bytes": 76121291
+    },
+    "Bidslab18/3": {
+      "files": 4,
+      "logical_bytes": 92513999
+    },
+    "Bidslab18/4": {
+      "files": 4,
+      "logical_bytes": 79148206
+    },
+    "Bidslab18/5": {
+      "files": 4,
+      "logical_bytes": 111122388
+    },
+    "Bidslab18/6": {
+      "files": 4,
+      "logical_bytes": 80298234
+    },
+    "Bidslab19/1": {
+      "files": 4,
+      "logical_bytes": 115106668
+    },
+    "Bidslab19/2": {
+      "files": 4,
+      "logical_bytes": 107598146
+    },
+    "Bidslab19/3": {
+      "files": 4,
+      "logical_bytes": 113656894
+    },
+    "Bidslab19/4": {
+      "files": 4,
+      "logical_bytes": 99284173
+    },
+    "Bidslab19/5": {
+      "files": 4,
+      "logical_bytes": 117610538
+    },
+    "Bidslab19/6": {
+      "files": 4,
+      "logical_bytes": 118782526
+    },
+    "Bidslab20/1": {
+      "files": 4,
+      "logical_bytes": 216763250
+    },
+    "Bidslab20/2": {
+      "files": 4,
+      "logical_bytes": 109704392
+    },
+    "Bidslab20/3": {
+      "files": 4,
+      "logical_bytes": 126066403
+    },
+    "Bidslab20/4": {
+      "files": 4,
+      "logical_bytes": 158136606
+    },
+    "Bidslab20/5": {
+      "files": 4,
+      "logical_bytes": 103403472
+    },
+    "Bidslab22/1": {
+      "files": 4,
+      "logical_bytes": 216066187
+    },
+    "Bidslab22/2": {
+      "files": 4,
+      "logical_bytes": 148449122
+    },
+    "Bidslab22/3": {
+      "files": 4,
+      "logical_bytes": 71132203
+    },
+    "Bidslab22/4": {
+      "files": 4,
+      "logical_bytes": 229450266
+    },
+    "Bidslab22/5": {
+      "files": 4,
+      "logical_bytes": 140816680
+    },
+    "Bidslab22/6": {
+      "files": 4,
+      "logical_bytes": 51054745
+    },
+    "Bidslab30/1": {
+      "files": 4,
+      "logical_bytes": 193659371
+    },
+    "Bidslab30/2": {
+      "files": 4,
+      "logical_bytes": 95313977
+    },
+    "Bidslab30/3": {
+      "files": 4,
+      "logical_bytes": 99455292
+    },
+    "Bidslab30/4": {
+      "files": 4,
+      "logical_bytes": 182399293
+    },
+    "Bidslab30/5": {
+      "files": 4,
+      "logical_bytes": 80903771
+    },
+    "Bidslab30/6": {
+      "files": 4,
+      "logical_bytes": 192382382
+    },
+    "Bidslab30/7": {
+      "files": 4,
+      "logical_bytes": 97680740
+    },
+    "Bidslab31/1": {
+      "files": 4,
+      "logical_bytes": 159413824
+    },
+    "Bidslab31/2": {
+      "files": 4,
+      "logical_bytes": 72405670
+    },
+    "Bidslab31/3": {
+      "files": 4,
+      "logical_bytes": 246419417
+    },
+    "Bidslab31/4": {
+      "files": 4,
+      "logical_bytes": 209653228
+    },
+    "Bidslab31/5": {
+      "files": 4,
+      "logical_bytes": 53481752
+    },
+    "Bidslab31/6": {
+      "files": 4,
+      "logical_bytes": 78853582
+    },
+    "Bidslab32/1": {
+      "files": 4,
+      "logical_bytes": 110072201
+    },
+    "Bidslab32/2": {
+      "files": 4,
+      "logical_bytes": 121019325
+    },
+    "Bidslab32/3": {
+      "files": 4,
+      "logical_bytes": 113384172
+    },
+    "Bidslab32/4": {
+      "files": 4,
+      "logical_bytes": 109534435
+    },
+    "Bidslab32/5": {
+      "files": 4,
+      "logical_bytes": 215205623
+    },
+    "Bidslab32/6": {
+      "files": 4,
+      "logical_bytes": 115889504
+    },
+    "Bidslab32/7": {
+      "files": 4,
+      "logical_bytes": 107649411
+    },
+    "Bidslab34/1": {
+      "files": 4,
+      "logical_bytes": 87346893
+    },
+    "Bidslab34/2": {
+      "files": 4,
+      "logical_bytes": 119982729
+    },
+    "Bidslab34/3": {
+      "files": 4,
+      "logical_bytes": 123141051
+    },
+    "Bidslab34/4": {
+      "files": 4,
+      "logical_bytes": 106596458
+    },
+    "Bidslab34/5": {
+      "files": 4,
+      "logical_bytes": 147860438
+    },
+    "Bidslab35/1": {
+      "files": 4,
+      "logical_bytes": 93954665
+    },
+    "Bidslab35/2": {
+      "files": 4,
+      "logical_bytes": 68250229
+    },
+    "Bidslab35/3": {
+      "files": 4,
+      "logical_bytes": 67535245
+    },
+    "Bidslab35/4": {
+      "files": 4,
+      "logical_bytes": 160191156
+    },
+    "Bidslab35/5": {
+      "files": 4,
+      "logical_bytes": 69952937
+    },
+    "Bidslab35/6": {
+      "files": 4,
+      "logical_bytes": 73084865
+    },
+    "Bidslab36/1": {
+      "files": 4,
+      "logical_bytes": 87123577
+    },
+    "Bidslab36/2": {
+      "files": 4,
+      "logical_bytes": 110640748
+    },
+    "Bidslab36/3": {
+      "files": 4,
+      "logical_bytes": 134357730
+    },
+    "Bidslab36/4": {
+      "files": 4,
+      "logical_bytes": 97784673
+    },
+    "Bidslab36/5": {
+      "files": 4,
+      "logical_bytes": 91079428
+    },
+    "Bidslab36/6": {
+      "files": 4,
+      "logical_bytes": 70883148
+    },
+    "Bidslab38/1": {
+      "files": 4,
+      "logical_bytes": 212432772
+    },
+    "Bidslab38/2": {
+      "files": 4,
+      "logical_bytes": 75372731
+    },
+    "Bidslab38/3": {
+      "files": 4,
+      "logical_bytes": 140742047
+    },
+    "Bidslab39/1": {
+      "files": 4,
+      "logical_bytes": 213290117
+    },
+    "Bidslab39/2": {
+      "files": 4,
+      "logical_bytes": 121985449
+    },
+    "Bidslab39/3": {
+      "files": 4,
+      "logical_bytes": 170570711
+    },
+    "Bidslab39/4": {
+      "files": 4,
+      "logical_bytes": 73516932
+    },
+    "Bidslab40/1": {
+      "files": 4,
+      "logical_bytes": 243979682
+    },
+    "Bidslab40/2": {
+      "files": 4,
+      "logical_bytes": 120752469
+    },
+    "Bidslab40/3": {
+      "files": 4,
+      "logical_bytes": 186261008
+    },
+    "Bidslab40/4": {
+      "files": 4,
+      "logical_bytes": 113280525
+    },
+    "Bidslab40/5": {
+      "files": 4,
+      "logical_bytes": 156720318
+    },
+    "Bidslab40/6": {
+      "files": 4,
+      "logical_bytes": 76482516
+    },
+    "Bidslab40/7": {
+      "files": 4,
+      "logical_bytes": 100859286
+    },
+    "Bidslab41/1": {
+      "files": 4,
+      "logical_bytes": 93804612
+    },
+    "Bidslab41/2": {
+      "files": 4,
+      "logical_bytes": 176950715
+    },
+    "Bidslab41/3": {
+      "files": 4,
+      "logical_bytes": 145689550
+    },
+    "Bidslab41/4": {
+      "files": 4,
+      "logical_bytes": 95106495
+    },
+    "Bidslab41/5": {
+      "files": 4,
+      "logical_bytes": 224601082
+    },
+    "Bidslab41/6": {
+      "files": 4,
+      "logical_bytes": 118303167
+    },
+    "Bidslab41/7": {
+      "files": 4,
+      "logical_bytes": 149675864
+    },
+    "Bidslab42/1": {
+      "files": 4,
+      "logical_bytes": 27334641
+    },
+    "Bidslab42/2": {
+      "files": 4,
+      "logical_bytes": 105396701
+    },
+    "Bidslab42/3": {
+      "files": 4,
+      "logical_bytes": 984143
+    },
+    "Bidslab42/4": {
+      "files": 4,
+      "logical_bytes": 85040444
+    },
+    "Bidslab42/5": {
+      "files": 4,
+      "logical_bytes": 87153005
+    },
+    "Bidslab43/1": {
+      "files": 4,
+      "logical_bytes": 100064738
+    },
+    "Bidslab43/2": {
+      "files": 4,
+      "logical_bytes": 114124955
+    },
+    "Bidslab43/3": {
+      "files": 4,
+      "logical_bytes": 110231842
+    },
+    "Bidslab43/4": {
+      "files": 4,
+      "logical_bytes": 96934720
+    },
+    "Bidslab43/5": {
+      "files": 4,
+      "logical_bytes": 94044203
+    },
+    "Bidslab44/1": {
+      "files": 4,
+      "logical_bytes": 218977578
+    },
+    "Bidslab44/2": {
+      "files": 4,
+      "logical_bytes": 98861566
+    },
+    "Bidslab44/3": {
+      "files": 4,
+      "logical_bytes": 92774470
+    },
+    "Bidslab44/4": {
+      "files": 4,
+      "logical_bytes": 121295372
+    },
+    "Bidslab44/5": {
+      "files": 4,
+      "logical_bytes": 83899422
+    },
+    "Bidslab44/6": {
+      "files": 4,
+      "logical_bytes": 107097114
+    },
+    "Bidslab45/1": {
+      "files": 4,
+      "logical_bytes": 113563051
+    },
+    "Bidslab45/2": {
+      "files": 4,
+      "logical_bytes": 102157070
+    },
+    "Bidslab45/3": {
+      "files": 4,
+      "logical_bytes": 113528768
+    },
+    "Bidslab45/4": {
+      "files": 4,
+      "logical_bytes": 105977169
+    },
+    "Bidslab45/5": {
+      "files": 4,
+      "logical_bytes": 94181891
+    },
+    "Bidslab45/6": {
+      "files": 4,
+      "logical_bytes": 93030507
+    },
+    "Bidslab47/1": {
+      "files": 4,
+      "logical_bytes": 205494791
+    },
+    "Bidslab47/2": {
+      "files": 4,
+      "logical_bytes": 102893009
+    },
+    "Bidslab47/3": {
+      "files": 4,
+      "logical_bytes": 214705274
+    },
+    "Bidslab47/4": {
+      "files": 4,
+      "logical_bytes": 111157478
+    },
+    "Bidslab47/5": {
+      "files": 4,
+      "logical_bytes": 116654775
+    },
+    "Bidslab49/1": {
+      "files": 4,
+      "logical_bytes": 74580275
+    },
+    "Bidslab49/2": {
+      "files": 4,
+      "logical_bytes": 195568910
+    },
+    "Bidslab49/3": {
+      "files": 4,
+      "logical_bytes": 85660162
+    },
+    "Bidslab50/1": {
+      "files": 4,
+      "logical_bytes": 161518582
+    },
+    "Bidslab50/2": {
+      "files": 4,
+      "logical_bytes": 96207108
+    },
+    "Bidslab50/3": {
+      "files": 4,
+      "logical_bytes": 110813909
+    },
+    "Bidslab50/4": {
+      "files": 4,
+      "logical_bytes": 81074173
+    },
+    "Bidslab51/1": {
+      "files": 4,
+      "logical_bytes": 183014259
+    },
+    "Bidslab51/2": {
+      "files": 4,
+      "logical_bytes": 78568337
+    },
+    "Bidslab51/3": {
+      "files": 4,
+      "logical_bytes": 190601417
+    },
+    "Bidslab51/4": {
+      "files": 4,
+      "logical_bytes": 111470385
+    },
+    "Bidslab52/1": {
+      "files": 4,
+      "logical_bytes": 230669453
+    },
+    "Bidslab52/2": {
+      "files": 4,
+      "logical_bytes": 109121790
+    },
+    "Bidslab52/3": {
+      "files": 4,
+      "logical_bytes": 213207598
+    },
+    "Bidslab52/4": {
+      "files": 4,
+      "logical_bytes": 111520066
+    },
+    "Bidslab52/5": {
+      "files": 4,
+      "logical_bytes": 217410796
+    },
+    "Bidslab52/6": {
+      "files": 4,
+      "logical_bytes": 114550516
+    },
+    "Bidslab53/1": {
+      "files": 4,
+      "logical_bytes": 96251687
+    },
+    "Bidslab53/2": {
+      "files": 4,
+      "logical_bytes": 117605727
+    },
+    "Bidslab53/3": {
+      "files": 4,
+      "logical_bytes": 124934081
+    },
+    "Bidslab53/4": {
+      "files": 4,
+      "logical_bytes": 120326719
+    },
+    "Bidslab55/1": {
+      "files": 4,
+      "logical_bytes": 85881925
+    },
+    "Bidslab55/2": {
+      "files": 4,
+      "logical_bytes": 129722116
+    },
+    "Bidslab55/3": {
+      "files": 4,
+      "logical_bytes": 114047828
+    },
+    "Bidslab55/4": {
+      "files": 4,
+      "logical_bytes": 98808185
+    },
+    "Bidslab56/1": {
+      "files": 4,
+      "logical_bytes": 124233420
+    },
+    "Bidslab56/2": {
+      "files": 4,
+      "logical_bytes": 105142307
+    },
+    "Bidslab56/3": {
+      "files": 4,
+      "logical_bytes": 101221820
+    },
+    "Bidslab56/4": {
+      "files": 4,
+      "logical_bytes": 88208583
+    },
+    "Bidslab56/5": {
+      "files": 4,
+      "logical_bytes": 91542556
+    },
+    "Bidslab60/1": {
+      "files": 4,
+      "logical_bytes": 37223547
+    },
+    "Bidslab60/2": {
+      "files": 4,
+      "logical_bytes": 124697915
+    },
+    "Bidslab60/3": {
+      "files": 4,
+      "logical_bytes": 106382958
+    },
+    "Bidslab60/4": {
+      "files": 4,
+      "logical_bytes": 127285140
+    },
+    "Bidslab60/5": {
+      "files": 4,
+      "logical_bytes": 103206738
+    },
+    "Bidslab60/6": {
+      "files": 4,
+      "logical_bytes": 118460867
+    },
+    "Bidslab60/7": {
+      "files": 4,
+      "logical_bytes": 148511846
+    },
+    "Bidslab62/1": {
+      "files": 4,
+      "logical_bytes": 86321301
+    },
+    "Bidslab62/2": {
+      "files": 4,
+      "logical_bytes": 101262450
+    },
+    "Bidslab62/3": {
+      "files": 4,
+      "logical_bytes": 103651966
+    },
+    "Bidslab62/4": {
+      "files": 4,
+      "logical_bytes": 85538020
+    },
+    "Bidslab62/5": {
+      "files": 4,
+      "logical_bytes": 86693938
+    },
+    "Bidslab63/1": {
+      "files": 4,
+      "logical_bytes": 95483023
+    },
+    "Bidslab63/2": {
+      "files": 4,
+      "logical_bytes": 83995949
+    },
+    "Bidslab63/3": {
+      "files": 4,
+      "logical_bytes": 85427713
+    },
+    "Bidslab64/1": {
+      "files": 4,
+      "logical_bytes": 115830480
+    },
+    "Bidslab64/2": {
+      "files": 4,
+      "logical_bytes": 104667559
+    },
+    "Bidslab64/3": {
+      "files": 4,
+      "logical_bytes": 98673094
+    },
+    "Bidslab64/4": {
+      "files": 4,
+      "logical_bytes": 84796106
+    },
+    "Bidslab64/5": {
+      "files": 4,
+      "logical_bytes": 98037060
+    },
+    "Bidslab65/1": {
+      "files": 4,
+      "logical_bytes": 126941270
+    },
+    "Bidslab65/2": {
+      "files": 4,
+      "logical_bytes": 67572104
+    },
+    "Bidslab65/3": {
+      "files": 4,
+      "logical_bytes": 68788230
+    },
+    "Bidslab65/4": {
+      "files": 4,
+      "logical_bytes": 85143601
+    },
+    "Bidslab66/1": {
+      "files": 4,
+      "logical_bytes": 103286067
+    },
+    "Bidslab66/2": {
+      "files": 4,
+      "logical_bytes": 94702130
+    },
+    "Bidslab66/3": {
+      "files": 4,
+      "logical_bytes": 85477682
+    },
+    "Bidslab66/4": {
+      "files": 4,
+      "logical_bytes": 83692512
+    },
+    "Bidslab66/5": {
+      "files": 4,
+      "logical_bytes": 113712027
+    },
+    "Bidslab68/1": {
+      "files": 4,
+      "logical_bytes": 221756821
+    },
+    "Bidslab68/2": {
+      "files": 4,
+      "logical_bytes": 108257644
+    },
+    "Bidslab68/3": {
+      "files": 4,
+      "logical_bytes": 190210104
+    },
+    "Bidslab68/4": {
+      "files": 4,
+      "logical_bytes": 93934212
+    }
+  },
+  "proposed_subset_participants": {
+    "train": [
+      "Bidslab55",
+      "Bidslab49",
+      "Bidslab06",
+      "Bidslab18",
+      "Bidslab13",
+      "Bidslab30"
+    ],
+    "validation": [
+      "Bidslab11",
+      "Bidslab14"
+    ],
+    "test": [
+      "Bidslab07",
+      "Bidslab56"
+    ]
+  },
+  "selection_policy": "6/2/2 from existing participant splits; deterministic greedy label-distribution/coverage selection; size only breaks ties; quality validated separately by the existing adapter before hard-linking"
+}
